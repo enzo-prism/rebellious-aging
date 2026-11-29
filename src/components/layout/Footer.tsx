@@ -45,6 +45,15 @@ const footerLinkClass = 'inline-flex min-h-11 items-center py-2 text-gray-600 tr
 const Footer = () => (
   <footer className="border-t border-teal/10 bg-[#f6f8f5] pb-8 pt-12 sm:pt-16">
     <div className="container mx-auto px-4 sm:px-6">
+      {/* Seasonal layer: plain markup, hidden unless <html data-ra-season> is set (src/seasonal.css). */}
+      <p className="ra-season-only ra-show-flex ra-footer-greeting mb-10 rounded-2xl border border-coral/15 bg-white px-5 py-4 text-base leading-relaxed text-gray-700 shadow-sm">
+        <span aria-hidden="true" className="ra-art ra-art-berries h-9 w-10" />
+        <span>
+          <strong className="font-semibold text-coral-dark">Merry Christmas and happy holidays</strong> from Suz and the
+          whole community. Here’s to a bold, joyful new year.
+        </span>
+        <span aria-hidden="true" className="ra-art ra-art-citrus ml-auto hidden h-8 w-8 sm:block" />
+      </p>
       <div className="mb-10 flex flex-col gap-6 border-b border-teal/10 pb-8 md:flex-row md:items-center md:justify-between">
         <div className="max-w-xl">
           <h2 className="text-2xl font-bold text-teal">Rebellious Aging</h2>

@@ -414,6 +414,7 @@ GitHub Actions mirrors the release gate in [`.github/workflows/ci.yml`](.github/
   - Contact Typeform loads on user interaction.
   - Video cards use placeholder thumbnails before mounting YouTube iframes.
 - Add new third-party scripts behind user intent and avoid broad global loading in `layout`.
+- The seasonal layer (Christmas 2026, Nov 27 – Dec 31 Pacific) is one tiny inline head script plus attribute-gated CSS and SVG art; nothing loads out of season. Preview with `?season=christmas`, opt out with `?season=off`, reset with `?season=auto`. See "Seasonal Layer" in `AGENTS.md`.
 
 ---
 

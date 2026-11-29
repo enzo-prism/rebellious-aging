@@ -18,6 +18,8 @@ import PageShareButton from '@/components/share/PageShareButton';
 import FaqSection from '@/components/seo/FaqSection';
 import { homeFaqs } from '@/data/faqs';
 import { hatImageSrcSet, hatPairImage } from '@/data/hats';
+import { HeroWreath, JoyBand, LightsGarland, SeasonalGreeting } from '@/components/seasonal/HomeSeasonal';
+import { HeroWrapUp } from '@/components/seasonal/SeasonalClient';
 
 const heroImages = [
   'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png',
@@ -76,9 +78,10 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
 
   return (
     <>
-      <section className="px-4 py-6 sm:px-6 sm:py-10 lg:py-14">
+      <section className="ra-hero relative px-4 py-6 sm:px-6 sm:py-10 lg:py-14">
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-14">
           <div className="space-y-5 lg:space-y-6">
+            <SeasonalGreeting />
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-sm font-semibold tracking-wide text-teal">A community for women</p>
               <PageShareButton />
@@ -101,7 +104,8 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
               Read Suz’s welcome letter <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
-          <div className="mx-auto w-full max-w-2xl lg:max-w-none">
+          <div className="relative mx-auto w-full max-w-2xl lg:max-w-none">
+            <HeroWreath />
             <Carousel setApi={setApi} aria-label="Life with Suz" opts={{ align: 'start', loop: true }}>
               <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
                 <CarouselContent className="ml-0">
@@ -144,11 +148,13 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
             </Carousel>
           </div>
         </div>
+        <HeroWrapUp />
       </section>
 
       <WallOfLoveSection />
 
-      <section id="library-section" className="border-y border-teal/10 bg-[#f5f9f8] px-4 py-12 sm:px-6 lg:py-16">
+      <section id="library-section" className="relative border-y border-teal/10 bg-[#f5f9f8] px-4 py-12 sm:px-6 lg:py-16">
+        <LightsGarland />
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 max-w-2xl">
             <p className="mb-3 text-sm font-semibold tracking-wide text-teal">Make yourself at home</p>
@@ -210,6 +216,8 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
           </Link>
         </div>
       </section>
+
+      <JoyBand />
 
       <section className="px-4 py-12 sm:px-6 lg:py-16">
         <div className="mx-auto max-w-7xl">

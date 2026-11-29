@@ -86,11 +86,15 @@ const Header = () => {
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <Link href="/" className="flex min-w-0 items-center gap-2.5" aria-label="Rebellious Aging home">
-          <img 
-            src="/lovable-uploads/996bea95-9371-4561-b396-1e00f4198ca3.png" 
-            alt=""
-            className="h-10 w-10 shrink-0 rounded-lg object-contain sm:h-12 sm:w-12"
-          />
+          <span className="relative shrink-0">
+            <img 
+              src="/lovable-uploads/996bea95-9371-4561-b396-1e00f4198ca3.png" 
+              alt=""
+              className="h-10 w-10 rounded-lg object-contain sm:h-12 sm:w-12"
+            />
+            {/* Seasonal layer: hidden unless <html data-ra-season> is set (src/seasonal.css). */}
+            <span aria-hidden="true" className="ra-season-only ra-art ra-art-hat ra-logo-hat pointer-events-none" />
+          </span>
           <span className="text-base font-bold leading-tight tracking-tight text-teal sm:text-lg">Rebellious<br className="sm:hidden" /> Aging</span>
         </Link>
 

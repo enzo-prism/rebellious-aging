@@ -5,10 +5,12 @@ import type { ReactNode } from 'react';
 import { Analytics as VercelAnalytics } from '@vercel/analytics/next';
 
 import '@/index.css';
+import '@/seasonal.css';
 import AppProviders from '@/App';
 import Ga4LeadTracker from '@/components/analytics/Ga4LeadTracker';
 import Layout from '@/components/layout/Layout';
 import Seo from '@/components/seo/Seo';
+import SeasonScript from '@/components/seasonal/SeasonScript';
 import { buildOrganizationJsonLd, buildPersonJsonLd, buildWebSiteJsonLd } from '@/lib/structuredData';
 import { siteMetadata } from '@/lib/siteMetadata';
 
@@ -115,7 +117,12 @@ const AnalyticsScripts = () => {
 
 const RootLayout = ({ children }: { children: ReactNode }) => {
   return (
-    <html lang="en">
+    // The inline season script sets data-ra-season (and its helpers) on
+    // <html> before hydration; see src/lib/seasonal.ts.
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <SeasonScript />
+      </head>
       <body className={inter.className}>
         <Seo jsonLd={[buildOrganizationJsonLd(), buildWebSiteJsonLd(), buildPersonJsonLd()]} />
         <noscript><style>{`

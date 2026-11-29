@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import Seo from '@/components/seo/Seo';
 import { getSeoRouteByPath } from '@/data/seoRoutes';
+import { NotFoundGift } from '@/components/seasonal/HomeSeasonal';
 
 const NotFound = () => {
   const seoConfig = getSeoRouteByPath('/404');
@@ -18,6 +19,7 @@ const NotFound = () => {
         />
       )}
       <div className="text-center max-w-md">
+        <NotFoundGift />
         <h1 className="text-6xl font-bold text-teal mb-4">404</h1>
         <h2 className="text-2xl font-semibold mb-4">Page Not Found</h2>
         <p className="text-gray-600 mb-8">
