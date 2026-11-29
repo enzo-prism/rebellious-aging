@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 24 24">
+<!-- Rebellious Aging · Christmas 2026: soft gold sparkle sprite for the New Year particles -->
+<defs><radialGradient id="s"><stop offset="0" stop-color="#FFF4CF"/><stop offset=".3" stop-color="#FFD98A" stop-opacity=".8"/><stop offset=".7" stop-color="#F2B33D" stop-opacity=".2"/><stop offset="1" stop-color="#F2B33D" stop-opacity="0"/></radialGradient></defs>
+<circle r="12" fill="url(#s)"/>
+<path d="M0-10C.7-3 3-.7 10 0 3 .7.7 3 0 10-.7 3-3 .7-10 0-3-.7-.7-3 0-10Z" fill="#FFE7A1"/>
+</svg>

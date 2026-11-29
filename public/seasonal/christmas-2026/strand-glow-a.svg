@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 52">
+<!-- Rebellious Aging · Christmas 2026: pre-rendered halos for strand.svg (odd bulbs) -->
+<defs><radialGradient id="g0"><stop offset="0" stop-color="#FFF7DE" stop-opacity=".95"/><stop offset=".14" stop-color="#FFC4B2" stop-opacity=".85"/><stop offset=".4" stop-color="#E4513F" stop-opacity=".34"/><stop offset=".72" stop-color="#E4513F" stop-opacity=".09"/><stop offset="1" stop-color="#E4513F" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#FFF7DE" stop-opacity=".95"/><stop offset=".14" stop-color="#A8F2E8" stop-opacity=".85"/><stop offset=".4" stop-color="#1BA39C" stop-opacity=".34"/><stop offset=".72" stop-color="#1BA39C" stop-opacity=".09"/><stop offset="1" stop-color="#1BA39C" stop-opacity="0"/></radialGradient></defs>
+<circle cx="23.3" cy="31.6" r="21" fill="url(#g0)"/><circle cx="103.3" cy="31.6" r="21" fill="url(#g2)"/>
+</svg>

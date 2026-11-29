@@ -1,13 +1,27 @@
 'use client';
 
-import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react';
+import {
+  type CSSProperties,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react';
 import {
   SEASON_HERO_PLAYED_ATTRIBUTE,
+  SEASON_PAUSED_ATTRIBUTE,
+  SEASON_PAUSE_KEY,
   activeSeason,
   heroPlayedStorageKey,
   seasonIsOn,
+  seasonPaused,
   seasonalMotionAllowed,
 } from '@/lib/seasonal';
+
+// useLayoutEffect warns during the static export's server render.
+const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
 /*
  * Client pieces of the seasonal layer (homepage and 404 only). Everything is
@@ -149,6 +163,246 @@ export function HeroWrapUp() {
         </span>
         <span className="ra-art ra-art-bow ra-bow" />
       </span>
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ *
+ * Premium pass: the lit hero (light strand, hanging baubles, the pause
+ * control). Looping ambience is allowed only because the visitor can pause
+ * it (WCAG 2.2.2); under reduced motion or Save-Data nothing loops and the
+ * pause button is hidden (src/seasonal.css).
+ * ------------------------------------------------------------------ */
+
+/** Strand geometry, mirrored from public/seasonal/christmas-2026/strand.svg:
+ *  a 160x52 tile whose wire sags from y=5 to y=15.5 between peaks every 80. */
+const STRAND_TILE = { width: 160, height: 52, peak: 5, control: 26 } as const;
+/** How far the strand sits above the hero's top edge (src/seasonal.css). */
+const STRAND_LIFT = 14;
+const STRAND_TILES = 18;
+
+/** Tile width in CSS px at the current breakpoint (kept in step with CSS). */
+function strandTileWidth(): number {
+  return window.matchMedia('(min-width: 640px)').matches ? 160 : 120;
+}
+
+/** y of the strand's wire (relative to the hero's top edge) at hero x. */
+function wireY(x: number): number {
+  const width = strandTileWidth();
+  const scale = width / STRAND_TILE.width;
+  const half = width / 2;
+  const t = (((x % half) + half) % half) / half;
+  const y = (1 - t) * (1 - t) * STRAND_TILE.peak + 2 * (1 - t) * t * STRAND_TILE.control + t * t * STRAND_TILE.peak;
+  return y * scale - STRAND_LIFT;
+}
+
+/** Marks the hero offscreen (or the tab hidden) so its loops pause. */
+function useHeroOffscreen(node: HTMLElement | null) {
+  useEffect(() => {
+    const hero = node?.closest<HTMLElement>('.ra-hero');
+    if (!hero || !seasonIsOn() || typeof IntersectionObserver === 'undefined') return;
+    let visible = true;
+    const sync = () => {
+      if (visible && document.visibilityState !== 'hidden') hero.removeAttribute('data-ra-offscreen');
+      else hero.setAttribute('data-ra-offscreen', '');
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = Boolean(entry?.isIntersecting);
+      sync();
+    });
+    observer.observe(hero);
+    document.addEventListener('visibilitychange', sync);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener('visibilitychange', sync);
+    };
+  }, [node]);
+}
+
+/**
+ * A lit string of lights along the top edge of the homepage hero. Tap or
+ * click it and a pluck ripples out from that spot. The hit area is the
+ * strand itself (38px+ tall), which sits in the hero's top padding, clear of
+ * every control.
+ */
+export function HeroStrand() {
+  const [node, setNode] = useState<HTMLSpanElement | null>(null);
+  const [pluck, setPluck] = useState<{ at: number; n: number } | null>(null);
+  useHeroOffscreen(node);
+
+  const onPointerDown = (event: ReactPointerEvent<HTMLSpanElement>) => {
+    if (!seasonalMotionAllowed() || seasonPaused()) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const at = Math.floor((event.clientX - rect.left) / strandTileWidth());
+    setPluck((current) => ({ at, n: (current?.n ?? 0) + 1 }));
+  };
+
+  return (
+    <span ref={setNode} aria-hidden="true" className="ra-season-only ra-show-flex ra-strand" onPointerDown={onPointerDown}>
+      <span className="ra-strand-pool" />
+      {Array.from({ length: STRAND_TILES }, (_, i) => (
+        <span
+          key={i}
+          className="ra-tile"
+          data-pluck={pluck ? (pluck.n % 2 ? 'a' : 'b') : undefined}
+          style={
+            {
+              '--i': i,
+              animationDelay: pluck ? `${Math.abs(i - pluck.at) * 0.06}s` : undefined,
+            } as CSSProperties
+          }
+        >
+          <span className="ra-tile-glow ra-tile-glow-a ra-loop" />
+          <span className="ra-tile-glow ra-tile-glow-b ra-loop" />
+          <span className="ra-tile-bulbs" />
+          <span className="ra-tile-flash" />
+        </span>
+      ))}
+    </span>
+  );
+}
+
+const baubles = [
+  { id: 'coral', x: 6, y: 2, size: 40, phone: true },
+  { id: 'gold', x: 46, y: -8, size: 28, phone: true },
+  { id: 'teal', x: 92, y: 6, size: 46, phone: false },
+] as const;
+
+/**
+ * Glossy baubles hanging from the strand into the empty space beside the
+ * greeting. Their strings are measured to meet the wire exactly. Tap one and
+ * it swings; otherwise they sway gently (paused with everything else).
+ */
+export function HeroBaubles() {
+  const ref = useRef<HTMLSpanElement | null>(null);
+  const [swing, setSwing] = useState<Record<string, number>>({});
+
+  useIsoLayoutEffect(() => {
+    const box = ref.current;
+    const hero = box?.closest<HTMLElement>('.ra-hero');
+    if (!box || !hero || !seasonIsOn()) return;
+    const measure = () => {
+      const heroRect = hero.getBoundingClientRect();
+      const boxRect = box.getBoundingClientRect();
+      const top = boxRect.top - heroRect.top;
+      box.querySelectorAll<HTMLElement>('.ra-hang').forEach((hang) => {
+        const x = boxRect.left - heroRect.left + hang.offsetLeft + hang.offsetWidth / 2;
+        // String length from the wire down to the bauble's hook.
+        hang.style.setProperty('--drop', `${Math.max(12, top + hang.offsetTop - wireY(x)).toFixed(1)}px`);
+      });
+      box.setAttribute('data-ready', '');
+    };
+    measure();
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
+    observer?.observe(hero);
+    window.addEventListener('resize', measure);
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener('resize', measure);
+    };
+  }, []);
+
+  return (
+    <span
+      ref={ref}
+      aria-hidden="true"
+      className="ra-baubles"
+    >
+      {baubles.map((b) => (
+        <span
+          key={b.id}
+          className={`ra-hang ra-hang-${b.id}${b.phone ? '' : ' ra-hang-wide'}`}
+          style={{ '--x': `${b.x}px`, '--y': `${b.y}px`, '--s': `${b.size}px` } as CSSProperties}
+        >
+          <span
+            className="ra-bauble ra-loop"
+            data-swing={swing[b.id] ? (swing[b.id] % 2 ? 'a' : 'b') : undefined}
+            onAnimationEnd={(event) => {
+              if (event.animationName.startsWith('ra-swing')) setSwing((current) => ({ ...current, [b.id]: 0 }));
+            }}
+          >
+            <span className="ra-bauble-string" />
+            <span
+              className={`ra-art ra-bauble-art ra-art-bauble-${b.id}`}
+              onPointerDown={() => {
+                if (!seasonalMotionAllowed() || seasonPaused()) return;
+                setSwing((current) => ({ ...current, [b.id]: (current[b.id] ?? 0) + 1 }));
+              }}
+            />
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+}
+
+/**
+ * "Pause holiday animations": a small gold snowflake toggle on the greeting
+ * sign. It stops every looping decoration (lights, marquee, snow, sway) and
+ * remembers the choice. Hidden under reduced motion and Save-Data, where
+ * nothing loops in the first place.
+ */
+export function HolidayPauseButton() {
+  const [paused, setPaused] = useState(false);
+
+  useEffect(() => {
+    setPaused(seasonPaused());
+  }, []);
+
+  const toggle = () => {
+    const next = !seasonPaused();
+    const html = document.documentElement;
+    if (next) html.setAttribute(SEASON_PAUSED_ATTRIBUTE, '');
+    else html.removeAttribute(SEASON_PAUSED_ATTRIBUTE);
+    try {
+      if (next) window.localStorage.setItem(SEASON_PAUSE_KEY, '1');
+      else window.localStorage.removeItem(SEASON_PAUSE_KEY);
+    } catch {
+      // Storage is blocked: the choice lasts for this page view.
+    }
+    setPaused(next);
+  };
+
+  return (
+    <button
+      type="button"
+      className="ra-pause"
+      aria-pressed={paused}
+      aria-label="Pause holiday animations"
+      title={paused ? 'Play holiday animations' : 'Pause holiday animations'}
+      onClick={toggle}
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" className="ra-pause-flake">
+        <path
+          d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.6 3.9 12 6.3l2.4-2.4M9.6 20.1 12 17.7l2.4 2.4M3.3 10.1l3.3.9-.9 3.3M20.7 13.9l-3.3-.9.9-3.3M5.7 3.6l.9 3.3-3.3.9M18.3 20.4l-.9-3.3 3.3-.9"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" className="ra-pause-play">
+        <path d="M9 7.2v9.6L16.6 12Z" fill="currentColor" />
+      </svg>
+    </button>
+  );
+}
+
+/** A decorative piece that replays a small reaction when tapped (the 404
+ *  gift). It stays aria-hidden and is never focusable. */
+export function TapReplay({ className, children }: { readonly className: string; readonly children: ReactNode }) {
+  const [taps, setTaps] = useState(0);
+  return (
+    <div
+      aria-hidden="true"
+      className={className}
+      data-tap={taps ? (taps % 2 ? 'a' : 'b') : undefined}
+      onPointerDown={() => {
+        if (seasonalMotionAllowed()) setTaps((n) => n + 1);
+      }}
+    >
+      {children}
     </div>
   );
 }

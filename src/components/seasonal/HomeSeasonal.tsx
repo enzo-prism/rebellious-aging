@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import { ArrowRight, Footprints, HeartHandshake, Salad } from 'lucide-react';
-import { SeasonPlay } from './SeasonalClient';
+import { HeroBaubles, HolidayPauseButton, SeasonPlay, TapReplay } from './SeasonalClient';
 
 /*
  * Homepage and 404 pieces of the December (Christmas) seasonal layer. Every
@@ -13,13 +13,99 @@ import { SeasonPlay } from './SeasonalClient';
  * See AGENTS.md "Seasonal layer".
  */
 
-/** "Merry Christmas" chip above the hero eyebrow, with a twinkling star. */
+/** One greeting per phase of the season; CSS shows the one matching
+ *  <html data-ra-phase> (advent when unset). Greetings only: no offers. */
+const greetings = [
+  { phase: 'advent', big: 'Merry Christmas!', small: 'Age boldly, celebrate loudly.' },
+  { phase: 'eve', big: 'Merry Christmas!', small: 'Celebrate loudly, rebels!' },
+  { phase: 'newyear', big: 'Happy New Year!', small: 'Here’s to a bold, loud 2027.' },
+] as const;
+
+/**
+ * The hero greeting as a little marquee sign: gold-foil lettering on deep
+ * teal, framed by chasing bulbs, with the pause control tucked into its
+ * right end and lit baubles hanging beside it from the strand above. Same
+ * slot as the old chip, so nothing below moves.
+ */
 export function SeasonalGreeting() {
   return (
-    <p className="ra-season-only ra-show-flex ra-greeting w-fit items-center gap-2 rounded-2xl border border-coral/25 bg-[#FCEFEC] py-1.5 pl-2.5 pr-4 text-sm font-semibold text-coral-dark sm:rounded-full">
-      <span aria-hidden="true" className="ra-art ra-art-star ra-greeting-star h-4 w-4 shrink-0" />
-      Merry Christmas! Age boldly, celebrate loudly.
-    </p>
+    <div className="ra-season-only ra-show-flex ra-greet-row">
+      <div className="ra-marquee">
+        <span aria-hidden="true" className="ra-marquee-dots ra-marquee-dots-a ra-loop" />
+        <span aria-hidden="true" className="ra-marquee-dots ra-marquee-dots-b ra-loop" />
+        <span aria-hidden="true" className="ra-art ra-art-star ra-greeting-star ra-loop" />
+        <p className="ra-greet-text">
+          {greetings.map((g) => (
+            <span key={g.phase} className={`ra-when ra-when-${g.phase}`}>
+              <span className="ra-greet-big">
+                <span className="ra-foil">{g.big}</span>
+                <span aria-hidden="true" className="ra-foil ra-foil-sheen">
+                  {g.big}
+                </span>
+              </span>{' '}
+              <span className="ra-greet-small">{g.small}</span>
+            </span>
+          ))}
+        </p>
+        <HolidayPauseButton />
+      </div>
+      <HeroBaubles />
+    </div>
+  );
+}
+
+/** Settled snow along the top edge of the hero photo, and the warm pool
+ *  the wreath's lights throw onto the photo's corner (brighter after dark).
+ *  Render inside the photo column, before the carousel. */
+export function HeroPhotoDressing() {
+  return (
+    <>
+      <span aria-hidden="true" className="ra-season-only ra-art ra-wreath-lights pointer-events-none" />
+      <span aria-hidden="true" className="ra-season-only ra-snowcap pointer-events-none" />
+    </>
+  );
+}
+
+// Three depths of snow over the hero photo. x is % across, t the fall time,
+// d a negative delay so the snow is already falling at first paint, w the
+// sway in px. `m` flakes also show on phones (16 + nothing else = within the
+// 20-particle phone budget; 30 on desktop, within 40).
+const flakes = [
+  ...[4, 13, 21, 30, 38, 47, 55, 63, 71, 79, 88, 95].map((x, i) => ({ layer: 'far', x, t: 15 + (i % 4) * 1.6, d: -((i * 2.9) % 15), w: 6 + (i % 3) * 3, s: 3 + (i % 2), m: i % 2 === 0 })),
+  ...[8, 18, 27, 36, 45, 58, 67, 76, 85, 93].map((x, i) => ({ layer: 'mid', x, t: 10.5 + (i % 3) * 1.4, d: -((i * 2.3) % 10.5), w: 10 + (i % 3) * 4, s: 5 + (i % 3), m: i % 2 === 1 })),
+  ...[11, 33, 52, 70, 86, 24, 61, 97].map((x, i) => ({ layer: 'near', x, t: 7 + (i % 3) * 0.9, d: -((i * 1.9) % 7), w: 18 + (i % 2) * 8, s: 12 + (i % 3) * 3, m: i < 2 })),
+];
+
+/** Gentle three-layer snowfall clipped to the hero photo. Pure CSS, loops
+ *  only while motion is allowed and not paused, and pauses offscreen. In the
+ *  New Year week the flakes turn to gold sparkle and confetti. */
+export function HeroSnow() {
+  return (
+    <>
+      <span aria-hidden="true" className="ra-season-only ra-photo-pool pointer-events-none" />
+      <span aria-hidden="true" className="ra-season-only ra-snow pointer-events-none">
+        {flakes.map((f, i) => (
+          <span
+            key={i}
+            className={`ra-flake ra-flake-${f.layer}${f.m ? ' ra-flake-m' : ''}`}
+            style={
+              {
+                '--x': `${f.x}%`,
+                '--t': `${f.t}s`,
+                '--d': `${f.d.toFixed(2)}s`,
+                '--w': `${f.w}px`,
+                '--s': `${f.s}px`,
+                '--y0': `${(i * 37) % 100}%`,
+              } as CSSProperties
+            }
+          >
+            <span className="ra-flake-fall ra-loop">
+              <span className="ra-flake-dot ra-loop" />
+            </span>
+          </span>
+        ))}
+      </span>
+    </>
   );
 }
 
@@ -35,6 +121,7 @@ export function LightsGarland() {
   return (
     <SeasonPlay ariaHidden className="ra-season-only ra-lights pointer-events-none">
       <span className="ra-lights-glow" />
+      <span className="ra-lights-glow-b" />
       <span className="ra-lights-bulbs" />
     </SeasonPlay>
   );
@@ -82,7 +169,10 @@ export function JoyBand() {
         <div className="relative grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.6fr)] lg:items-center lg:gap-14">
           <div>
             <span aria-hidden="true" className="ra-art ra-art-wreath ra-joy-wreath block h-20 w-20 sm:h-24 sm:w-24" />
-            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.2em] text-[#FFD98A]">Merry Christmas from Suz</p>
+            <p className="mt-5 text-sm font-semibold uppercase tracking-[0.2em] text-[#FFD98A]">
+              <span className="ra-not-newyear">Merry Christmas from Suz</span>
+              <span className="ra-only-newyear">Happy New Year from Suz</span>
+            </p>
             <h2 id="ra-joy-title" className="mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl">
               Joy is a practice. <span className="ra-joy-loud">Celebrate it loudly.</span>
             </h2>
@@ -119,13 +209,14 @@ export function JoyBand() {
 }
 
 /** 404: a gift whose lid hops off and lets a butterfly out (the "R"'s
- *  butterfly). Pure CSS from first paint, since it is always on screen. */
+ *  butterfly). Pure CSS from first paint, since it is always on screen. Tap
+ *  the gift and it wiggles again while the butterfly hops. */
 export function NotFoundGift() {
   return (
-    <div aria-hidden="true" className="ra-season-only ra-gift pointer-events-none mx-auto mb-6">
+    <TapReplay className="ra-season-only ra-gift mx-auto mb-6">
       <span className="ra-art ra-art-butterfly ra-gift-butterfly" />
       <span className="ra-art ra-art-gift-lid ra-gift-lid" />
       <span className="ra-art ra-art-gift ra-gift-box" />
-    </div>
+    </TapReplay>
   );
 }

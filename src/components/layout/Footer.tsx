@@ -48,9 +48,13 @@ const Footer = () => (
       {/* Seasonal layer: plain markup, hidden unless <html data-ra-season> is set (src/seasonal.css). */}
       <p className="ra-season-only ra-show-flex ra-footer-greeting mb-10 rounded-2xl border border-coral/15 bg-white px-5 py-4 text-base leading-relaxed text-gray-700 shadow-sm">
         <span aria-hidden="true" className="ra-art ra-art-berries h-9 w-10" />
-        <span>
+        <span className="ra-not-newyear">
           <strong className="font-semibold text-coral-dark">Merry Christmas and happy holidays</strong> from Suz and the
           whole community. Here’s to a bold, joyful new year.
+        </span>
+        <span className="ra-only-newyear">
+          <strong className="font-semibold text-coral-dark">Happy New Year</strong> from Suz and the whole community.
+          Here’s to a bold, joyful, loud 2027.
         </span>
         <span aria-hidden="true" className="ra-art ra-art-citrus ml-auto hidden h-8 w-8 sm:block" />
       </p>

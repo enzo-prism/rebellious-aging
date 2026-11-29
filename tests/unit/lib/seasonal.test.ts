@@ -5,7 +5,11 @@ import { describe, expect, it } from 'vitest';
 
 import {
   SEASON_ATTRIBUTE,
+  SEASON_DAYPART_ATTRIBUTE,
   SEASON_HERO_PLAYED_ATTRIBUTE,
+  SEASON_PAUSED_ATTRIBUTE,
+  SEASON_PAUSE_KEY,
+  SEASON_PHASE_ATTRIBUTE,
   SEASON_OPT_OUT_KEY,
   SEASON_PREVIEW_KEY,
   SEASON_STILL_ATTRIBUTE,
@@ -14,7 +18,10 @@ import {
   christmas2026,
   heroPlayedStorageKey,
   isSeasonInRange,
+  seasonDaypart,
   seasonLocalDate,
+  seasonLocalMinutes,
+  seasonPhase,
   type SeasonalTheme,
 } from '@/lib/seasonal';
 
@@ -69,6 +76,7 @@ function run(theme: SeasonalTheme, options: Options) {
   const html = new FakeElement();
   const icons = options.icons ?? [];
   const observers: { callback: () => void; target: unknown }[] = [];
+  const intervals: { callback: () => void; ms: number }[] = [];
   const RealDate = Date;
   const fixed = new RealDate(options.now).getTime();
   class FixedDate extends RealDate {
@@ -109,6 +117,10 @@ function run(theme: SeasonalTheme, options: Options) {
     Date: FixedDate,
     Intl,
     URLSearchParams,
+    setInterval: (callback: () => void, ms: number) => {
+      intervals.push({ callback, ms });
+      return intervals.length;
+    },
     MutationObserver: class {
       constructor(private readonly callback: () => void) {}
       observe(target: unknown) {
@@ -117,7 +129,7 @@ function run(theme: SeasonalTheme, options: Options) {
     },
   });
 
-  return { html, icons, observers, window };
+  return { html, icons, observers, intervals, window };
 }
 
 const on = (html: FakeElement) => html.getAttribute(SEASON_ATTRIBUTE) === 'christmas';
@@ -244,6 +256,92 @@ describe('seasonal head script extras', () => {
     const script = buildSeasonScript({ ...christmas2026, icon: '/x</script><script>alert(1)</script>.svg' });
     expect(script).not.toContain('</script>');
     expect(script).toContain('\\u003c/script>');
+  });
+});
+
+describe('seasonal time arc (phase and daypart)', () => {
+  // Midnight Pacific is 08:00Z in December (PST, UTC-8).
+  it.each([
+    ['2026-11-27T08:00:00Z', 'advent'],
+    ['2026-12-24T07:59:59Z', 'advent'], // Dec 23, 11:59 pm
+    ['2026-12-24T08:00:00Z', 'eve'], // Dec 24, midnight
+    ['2026-12-26T07:59:59Z', 'eve'], // Dec 25, 11:59 pm
+    ['2026-12-26T08:00:00Z', 'newyear'], // Dec 26, midnight
+    ['2027-01-01T07:59:59Z', 'newyear'], // Dec 31, 11:59 pm
+  ])('seasonPhase(%s) is %s, and the head script agrees', (now, expected) => {
+    expect(seasonPhase(christmas2026, new Date(now))).toBe(expected);
+    expect(run(christmas2026, { now }).html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBe(expected);
+  });
+
+  it('turns everything off at local midnight on Jan 1', () => {
+    const { html } = run(christmas2026, { now: '2027-01-01T08:00:00Z' });
+    expect(on(html)).toBe(false);
+    expect(html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBeNull();
+    expect(html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBeNull();
+  });
+
+  it('a preview outside the season shows advent', () => {
+    expect(seasonPhase(christmas2026, new Date('2027-02-01T20:00:00Z'))).toBe('advent');
+    const { html } = run(christmas2026, { now: '2027-02-01T20:00:00Z', search: '?season=christmas' });
+    expect(html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBe('advent');
+  });
+
+  it('reads local minutes on the Pacific clock', () => {
+    expect(seasonLocalMinutes(new Date('2026-12-10T08:00:00Z'), 'America/Los_Angeles')).toBe(0);
+    expect(seasonLocalMinutes(new Date('2026-12-11T00:47:00Z'), 'America/Los_Angeles')).toBe(16 * 60 + 47);
+  });
+
+  // Dec 10: sunset 16:47 Pacific, so dusk runs 16:17 to 17:17 (00:17Z to 01:17Z).
+  it.each([
+    ['2026-12-11T00:16:59Z', 'day'],
+    ['2026-12-11T00:17:00Z', 'dusk'],
+    ['2026-12-11T01:16:59Z', 'dusk'],
+    ['2026-12-11T01:17:00Z', 'night'],
+    ['2026-12-10T08:00:00Z', 'night'], // midnight
+    ['2026-12-10T14:29:00Z', 'night'], // 6:29 am
+    ['2026-12-10T14:30:00Z', 'day'], // 6:30 am
+    ['2026-12-10T20:00:00Z', 'day'], // noon
+  ])('seasonDaypart(%s) is %s, and the head script agrees', (now, expected) => {
+    expect(seasonDaypart(christmas2026, new Date(now))).toBe(expected);
+    expect(run(christmas2026, { now }).html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBe(expected);
+  });
+
+  it('uses the later December sunset in the last week (16:55 on Dec 31)', () => {
+    expect(seasonDaypart(christmas2026, new Date('2027-01-01T00:24:59Z'))).toBe('day'); // 16:24:59
+    expect(seasonDaypart(christmas2026, new Date('2027-01-01T00:25:00Z'))).toBe('dusk');
+    expect(run(christmas2026, { now: '2027-01-01T00:25:00Z' }).html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBe('dusk');
+  });
+
+  it('re-checks the daypart every 10 minutes', () => {
+    const { intervals } = run(christmas2026, { now: '2026-12-10T20:00:00Z' });
+    expect(intervals.map((i) => i.ms)).toEqual([600_000]);
+  });
+
+  it('honours ?phase= and ?daypart= previews in season, and ignores bad values', () => {
+    const now = '2026-12-10T20:00:00Z';
+    const eve = run(christmas2026, { now, search: '?season=christmas&phase=eve&daypart=night' });
+    expect(eve.html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBe('eve');
+    expect(eve.html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBe('night');
+    expect(eve.intervals).toEqual([]);
+    const bad = run(christmas2026, { now, search: '?phase=halloween&daypart=noon' });
+    expect(bad.html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBe('advent');
+    expect(bad.html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBe('day');
+  });
+
+  it('ignores the previews when the season is off', () => {
+    const { html } = run(christmas2026, { now: '2026-08-01T12:00:00Z', search: '?phase=eve&daypart=night' });
+    expect(html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBeNull();
+    expect(html.getAttribute(SEASON_DAYPART_ATTRIBUTE)).toBeNull();
+    const optedOut = run(christmas2026, { now: '2026-12-10T20:00:00Z', search: '?season=off&phase=eve' });
+    expect(optedOut.html.getAttribute(SEASON_PHASE_ATTRIBUTE)).toBeNull();
+  });
+
+  it('restores a remembered pause, and only in season', () => {
+    const local = new FakeStorage();
+    local.setItem(SEASON_PAUSE_KEY, '1');
+    expect(run(christmas2026, { now: '2026-12-10T20:00:00Z', local }).html.hasAttribute(SEASON_PAUSED_ATTRIBUTE)).toBe(true);
+    expect(run(christmas2026, { now: '2026-08-01T12:00:00Z', local }).html.hasAttribute(SEASON_PAUSED_ATTRIBUTE)).toBe(false);
+    expect(run(christmas2026, { now: '2026-12-10T20:00:00Z' }).html.hasAttribute(SEASON_PAUSED_ATTRIBUTE)).toBe(false);
   });
 });
 

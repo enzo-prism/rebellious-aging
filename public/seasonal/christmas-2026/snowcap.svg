@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 22">
+<!-- Rebellious Aging · Christmas 2026: settled snow on the photo's top edge (repeat-x tile, light from above) -->
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#F7FAFB"/><stop offset="1" stop-color="#D7E3E8"/></linearGradient></defs>
+<path d="M0 16.4L120 16.4 120 18.2 0 18.2Z" fill="#1E2B27" fill-opacity=".09"/>
+<path d="M0 8.6C9 4.2 17 3.4 27 6.6 37 1.8 50 1.6 60 5.8 70 2.6 82 2.6 92 6.4 102 2.8 112 3.6 120 8.6V13.4C114.6 13.4 113.4 18.6 109.4 18.6 105.4 18.6 104.6 13.4 99.6 13.4H70.4C66.6 13.4 66.8 16.4 63.6 16.4 60.4 16.4 60.4 13.4 56.4 13.4H23C19 13.4 19.2 19.4 15 19.4 10.8 19.4 11.4 13.4 6.4 13.4H0Z" fill="url(#s)"/>
+<path d="M0 8.6C9 4.2 17 3.4 27 6.6 37 1.8 50 1.6 60 5.8 70 2.6 82 2.6 92 6.4 102 2.8 112 3.6 120 8.6" fill="none" stroke="#B9CAD2" stroke-width=".7"/>
+<g fill="#fff"><circle cx="34" cy="5" r=".9"/><circle cx="78" cy="4.4" r=".8"/><circle cx="104" cy="5.4" r=".7"/></g><g fill="#F2C35A" fill-opacity=".8"><circle cx="48" cy="4" r=".6"/><circle cx="88" cy="5.6" r=".5"/></g>
+</svg>

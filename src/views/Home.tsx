@@ -18,8 +18,8 @@ import PageShareButton from '@/components/share/PageShareButton';
 import FaqSection from '@/components/seo/FaqSection';
 import { homeFaqs } from '@/data/faqs';
 import { hatImageSrcSet, hatPairImage } from '@/data/hats';
-import { HeroWreath, JoyBand, LightsGarland, SeasonalGreeting } from '@/components/seasonal/HomeSeasonal';
-import { HeroWrapUp } from '@/components/seasonal/SeasonalClient';
+import { HeroPhotoDressing, HeroSnow, HeroWreath, JoyBand, LightsGarland, SeasonalGreeting } from '@/components/seasonal/HomeSeasonal';
+import { HeroStrand, HeroWrapUp } from '@/components/seasonal/SeasonalClient';
 
 const heroImages = [
   'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png',
@@ -79,6 +79,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
   return (
     <>
       <section className="ra-hero relative px-4 py-6 sm:px-6 sm:py-10 lg:py-14">
+        <HeroStrand />
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-14">
           <div className="space-y-5 lg:space-y-6">
             <SeasonalGreeting />
@@ -106,8 +107,9 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
           </div>
           <div className="relative mx-auto w-full max-w-2xl lg:max-w-none">
             <HeroWreath />
+            <HeroPhotoDressing />
             <Carousel setApi={setApi} aria-label="Life with Suz" opts={{ align: 'start', loop: true }}>
-              <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
+              <div className="relative overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
                 <CarouselContent className="ml-0">
                   {heroImages.map((src, index) => (
                     <CarouselItem key={src} className="basis-full pl-0">
@@ -132,6 +134,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
                     </CarouselItem>
                   ))}
                 </CarouselContent>
+                <HeroSnow />
               </div>
               <div className="mt-3 flex items-center justify-between gap-4">
                 <p className="text-sm text-gray-600">A glimpse of life with Suz</p>
