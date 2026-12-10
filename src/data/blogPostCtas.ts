@@ -736,6 +736,11 @@ export const blogPostCtas: Record<string, BlogPostCta> = {
     body: "Join the group and share one thing you would love to look back on a year from now and feel glad you tried.",
     buttonLabel: 'Join the conversation',
   },
+  'what-i-am-taking-with-me': {
+    title: "Notice where your feet are",
+    body: "Join the group and share what is working, what is taking more than you realized, or what you want more room for.",
+    buttonLabel: 'Join the conversation',
+  },
 };
 
 export const getBlogPostCta = (postId: string) => blogPostCtas[postId];

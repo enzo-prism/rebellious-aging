@@ -1388,6 +1388,16 @@ export const blogPosts: BlogPostMetadata[] = [
     readTime: '3 min read',
     blogNumber: 125,
     seoDescription: "Suz reflects on failure, gratitude, and trying something new at 84, with a year-end question about what we might be glad we finally tried."
+  },
+  {
+    id: 'what-i-am-taking-with-me',
+    title: "What I Am Taking With Me",
+    excerpt: "I can get so excited about where I am going that I forget to ask where my feet are.",
+    date: '12/10/2026',
+    dateSort: new Date('2026-12-10T08:00:00.000Z'),
+    readTime: '2 min read',
+    blogNumber: 126,
+    seoDescription: "Suz pauses before January plans to notice what is already working, what is taking more than she realized, and what she wants more room for."
   }
 ];
 
