@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-09T01:43:27.091Z",
-  "totalRoutes": 186,
-  "validRoutes": 186,
+  "generatedAt": "2026-12-10T20:03:12.405Z",
+  "totalRoutes": 187,
+  "validRoutes": 187,
   "failedRoutes": 0,
   "records": [
     {
@@ -3795,6 +3795,31 @@
         "title": "This Time Next Year",
         "description": "Suz reflects on failure, gratitude, and trying something new at 84, with a year-end question about what we might be glad we finally tried.",
         "canonical": "/blog/this-time-next-year",
+        "ogType": "article",
+        "noindex": false,
+        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+      }
+    },
+    {
+      "path": "/blog/what-i-am-taking-with-me",
+      "source": "blog",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "canonical",
+        "title",
+        "description",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "What I Am Taking With Me",
+        "description": "Three questions to ask before you plan your new year.",
+        "canonical": "/blog/what-i-am-taking-with-me",
         "ogType": "article",
         "noindex": false,
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"

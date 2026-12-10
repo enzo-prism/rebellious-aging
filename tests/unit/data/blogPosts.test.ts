@@ -7,6 +7,7 @@ import { render } from '@testing-library/react';
 import {
   blogPosts,
   getBlogPostById,
+  getBlogPostSeoDescription,
   getBlogPostSeoTitle,
   getBlogPostsByDateDesc,
   getBlogReleaseLabel,
@@ -221,6 +222,41 @@ describe('blog post data', () => {
     expect(getNextBlogPost(109, showScheduled)?.id).toBe('a-boundary-is-not-an-argument');
     expect(getNextBlogPost(110, showScheduled)?.id).toBe('are-your-boundaries-protecting-your-peace-or-protecting-your-fear');
     expect(getNextBlogPost(111, showScheduled)?.id).toBe('enough-according-to-whom');
+  });
+
+  it('preserves Suz’s wording in blog 126', () => {
+    const post = getBlogPostById('what-i-am-taking-with-me');
+    expect(post).toMatchObject({
+      title: 'What I Am Taking With Me',
+      blogNumber: 126,
+      date: '12/10/2026',
+      excerpt: 'Three questions to ask before you plan your new year.',
+      seoDescription: 'Three questions to ask before you plan your new year.',
+    });
+    expect(getBlogPostSeoDescription(post!)).toBe(
+      'Three questions to ask before you plan your new year.'
+    );
+
+    const { container, unmount } = render(blogPostContent['what-i-am-taking-with-me'].body);
+    const renderedText = container.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+    const anchors = [
+      'I can get so excited about where I am going that I forget to ask where my feet are.',
+      'Apparently I thought the couch could do the heavy lifting. It did not.',
+      'On Friday at 3:00PM, I shut down and walked out of my office with a bounce in my step.',
+      'What’s working?',
+      'What is taking more out of me than I realized?',
+      'What do I want more room for?',
+      'If you feel like writing down your answers try a sentence for each.',
+      'Fear being in the same exact place next year as you are this year.',
+      'Mine were on the couch. It was a perfectly good place to notice I was still at work.',
+      '💚 The Accidental Blogger',
+    ];
+    for (const anchor of anchors) {
+      expect(renderedText, `blog 126 is missing source text: ${anchor}`).toContain(anchor);
+    }
+    expect(container.querySelectorAll('img')).toHaveLength(0);
+    expect(container.querySelectorAll('a')).toHaveLength(0);
+    unmount();
   });
 
   it('loads blog posts with required metadata', () => {
