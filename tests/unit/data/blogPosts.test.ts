@@ -7,6 +7,7 @@ import { render } from '@testing-library/react';
 import {
   blogPosts,
   getBlogPostById,
+  getBlogPostSeoDescription,
   getBlogPostSeoTitle,
   getBlogPostsByDateDesc,
   getBlogReleaseLabel,
@@ -229,8 +230,12 @@ describe('blog post data', () => {
       title: 'What I Am Taking With Me',
       blogNumber: 126,
       date: '12/10/2026',
-      excerpt: 'I can get so excited about where I am going that I forget to ask where my feet are.',
+      excerpt: 'Three questions to ask before you plan your new year.',
+      seoDescription: 'Three questions to ask before you plan your new year.',
     });
+    expect(getBlogPostSeoDescription(post!)).toBe(
+      'Three questions to ask before you plan your new year.'
+    );
 
     const { container, unmount } = render(blogPostContent['what-i-am-taking-with-me'].body);
     const renderedText = container.textContent?.replace(/\s+/g, ' ').trim() ?? '';

@@ -1392,12 +1392,12 @@ export const blogPosts: BlogPostMetadata[] = [
   {
     id: 'what-i-am-taking-with-me',
     title: "What I Am Taking With Me",
-    excerpt: "I can get so excited about where I am going that I forget to ask where my feet are.",
+    excerpt: "Three questions to ask before you plan your new year.",
     date: '12/10/2026',
     dateSort: new Date('2026-12-10T08:00:00.000Z'),
     readTime: '2 min read',
     blogNumber: 126,
-    seoDescription: "Suz pauses before January plans to notice what is already working, what is taking more than she realized, and what she wants more room for."
+    seoDescription: "Three questions to ask before you plan your new year."
   }
 ];
 
