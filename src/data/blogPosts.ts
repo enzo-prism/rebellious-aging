@@ -1398,6 +1398,16 @@ export const blogPosts: BlogPostMetadata[] = [
     readTime: '2 min read',
     blogNumber: 126,
     seoDescription: "Three questions to ask before you plan your new year."
+  },
+  {
+    id: 'give-your-dream-a-january',
+    title: "Give Your Dream a January",
+    excerpt: "Pick one thing to make room for, and start there.",
+    date: '12/10/2026',
+    dateSort: new Date('2026-12-10T08:00:00.000Z'),
+    readTime: '2 min read',
+    blogNumber: 127,
+    seoDescription: "Pick one thing to make room for, and start there."
   }
 ];
 
