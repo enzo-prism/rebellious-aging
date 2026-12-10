@@ -259,6 +259,42 @@ describe('blog post data', () => {
     unmount();
   });
 
+  it('preserves Suz’s wording in blog 127', () => {
+    const post = getBlogPostById('give-your-dream-a-january');
+    expect(post).toMatchObject({
+      title: 'Give Your Dream a January',
+      blogNumber: 127,
+      date: '12/10/2026',
+      excerpt: 'Pick one thing to make room for, and start there.',
+      seoDescription: 'Pick one thing to make room for, and start there.',
+    });
+    expect(getBlogPostSeoDescription(post!)).toBe(
+      'Pick one thing to make room for, and start there.'
+    );
+
+    const { container, unmount } = render(blogPostContent['give-your-dream-a-january'].body);
+    const renderedText = container.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+    expect(renderedText).not.toContain('Pick one thing to make room for, and start there.');
+    const anchors = [
+      'I can make a whole year’s worth of plans over one cup of coffee.',
+      'So this year I am giving my dream a January.',
+      '“What do I/you want more room for in 2027?”',
+      '“want to walk on Saturday”?',
+      'Give January one job.',
+      'You are allowed to pivot to a coffee date.',
+      'You might make the walk or coffee a regular thing or end up inviting friends over for soup.',
+      'So before you finish your coffee, pick one thing you would love to make room for in January.',
+      'Mark it now!!',
+      '💚 The Accidental Blogger',
+    ];
+    for (const anchor of anchors) {
+      expect(renderedText, `blog 127 is missing source text: ${anchor}`).toContain(anchor);
+    }
+    expect(container.querySelectorAll('img')).toHaveLength(0);
+    expect(container.querySelectorAll('a')).toHaveLength(0);
+    unmount();
+  });
+
   it('loads blog posts with required metadata', () => {
     expect(blogPosts.length).toBeGreaterThan(0);
     const first = blogPosts[0];
