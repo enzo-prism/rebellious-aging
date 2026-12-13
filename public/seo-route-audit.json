@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T20:03:12.405Z",
-  "totalRoutes": 187,
-  "validRoutes": 187,
+  "generatedAt": "2026-12-10T20:25:16.060Z",
+  "totalRoutes": 188,
+  "validRoutes": 188,
   "failedRoutes": 0,
   "records": [
     {
@@ -3820,6 +3820,31 @@
         "title": "What I Am Taking With Me",
         "description": "Three questions to ask before you plan your new year.",
         "canonical": "/blog/what-i-am-taking-with-me",
+        "ogType": "article",
+        "noindex": false,
+        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+      }
+    },
+    {
+      "path": "/blog/give-your-dream-a-january",
+      "source": "blog",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "canonical",
+        "title",
+        "description",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Give Your Dream a January",
+        "description": "Pick one thing to make room for, and start there.",
+        "canonical": "/blog/give-your-dream-a-january",
         "ogType": "article",
         "noindex": false,
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
