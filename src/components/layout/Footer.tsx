@@ -1,5 +1,6 @@
 'use client';
 
+import PrismSignature from "./PrismSignature";
 import React from 'react';
 import Link from 'next/link';
 import { Mail, ArrowUpRight } from 'lucide-react';
@@ -88,6 +89,7 @@ const Footer = () => (
         <p className="max-w-4xl text-sm leading-relaxed text-gray-600"><strong>Medical Disclaimer:</strong> The information provided on this website is for educational purposes only and is not intended as medical advice. Always consult with a qualified healthcare professional before making significant changes to your diet or lifestyle.</p>
         <p className="text-sm text-gray-600">&copy; {new Date().getFullYear()} Rebellious Aging. All rights reserved.</p>
       </div>
+      <PrismSignature />
     </div>
   </footer>
 );
