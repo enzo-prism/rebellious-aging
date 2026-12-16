@@ -26,7 +26,7 @@ const resolveRecipeMeta = (slug: string) => {
   return {
     path,
     canonical: path,
-    title: recipe.title,
+    title: recipe.seoTitle ?? recipe.title,
     description: buildMetaDescription(recipe.description),
     image: recipe.image ?? siteMetadata.defaultSocialImage,
   };

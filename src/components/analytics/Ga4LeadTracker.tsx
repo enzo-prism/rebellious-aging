@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 
 import {
   CONTACT_TYPEFORM_ID,
+  discoveryEvent,
   isContactTypeformHref,
   isTypeformOrigin,
   isTypeformSubmitMessage,
@@ -168,7 +169,12 @@ const Ga4LeadTracker = () => {
       }
 
       const typeformLink = target.closest<HTMLAnchorElement>('a[href]');
-      if (!typeformLink || !isContactTypeformHref(typeformLink.href, window.location.origin)) {
+      if (!typeformLink) return;
+      if (process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === 'true') {
+        const eventName = discoveryEvent(typeformLink.href, new URL(window.location.href));
+        if (eventName) window.gtag?.('event', eventName);
+      }
+      if (!isContactTypeformHref(typeformLink.href, window.location.origin)) {
         return;
       }
 

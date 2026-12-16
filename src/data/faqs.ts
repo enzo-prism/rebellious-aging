@@ -7,8 +7,13 @@ export interface FaqItem {
 export const homeFaqs: FaqItem[] = [
   {
     question: 'What is Rebellious Aging?',
-    answer: 'Rebellious Aging is Suz’s community and resource library for women who want to age with confidence, curiosity, personal style, health, and gratitude. It brings together personal stories, plant-based recipes, free guides, and a private Facebook community.',
+    answer: 'Rebellious Aging is a community and resource library founded by Suzanne “Suz” Meinhardt for women who want to age with confidence, curiosity, personal style, health, and gratitude. It brings together personal stories, plant-based recipes, free guides, and a private Facebook community.',
     link: { href: '/our-story', label: 'Meet Suz and read our story' },
+  },
+  {
+    question: 'Who is Suz?',
+    answer: 'Suzanne “Suz” Meinhardt is the founder of Rebellious Aging, a writer, speaker and life and success coach. She shares stories about retirement, personal style, connection and plant-based living.',
+    link: { href: '/speaking-events', label: 'Explore Suz’s talks' },
   },
   {
     question: 'Who is Rebellious Aging for?',
@@ -22,7 +27,7 @@ export const homeFaqs: FaqItem[] = [
   },
   {
     question: 'Where should I start with plant-based living?',
-    answer: 'Start with the whole-food, plant-based nutrition guide, then explore the recipe collection and free booklets. Suz’s guide collection includes the Esselstyn Family Foundation jumpstart booklet, the Center for Nutrition Studies guide, and her own one-page starter.',
+    answer: 'Start with the whole-food, plant-based nutrition guide, then explore the recipe collection and free booklets. Suz’s guide collection includes the Esselstyn Family Foundation jumpstart booklet, the Center for Nutrition Studies guide, and her own four-page starter.',
     link: { href: '/guides', label: 'Browse the free plant-based guides' },
   },
 ];

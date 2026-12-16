@@ -1,3 +1,5 @@
+import { plantBasedTalk } from './plantBasedTalk';
+
 export interface SeoRouteConfig {
   path: string;
   title: string;
@@ -10,15 +12,16 @@ export interface SeoRouteConfig {
 export const seoRoutes: SeoRouteConfig[] = [
   {
     path: '/',
-    title: 'Rebellious Aging | Age Boldly, Live Loudly',
+    title: 'Rebellious Aging with Suz | Confidence, Style & Life After 55',
     description:
-      'A supportive community for women: explore confidence, personal style, gratitude, plant-based recipes, and stories from Suz. Age boldly, live loudly.',
+      'Join Suz and a community of women exploring life after 55. Find your rhythm after retirement, rediscover your style or try a plant-based recipe.',
   },
   {
     path: '/our-story',
     title: 'Meet Suz & the Rebellious Aging Story',
+    image: 'https://i.imgur.com/p1YPvQo.jpg',
     description:
-      'Meet Suz and discover how Rebellious Aging challenges outdated rules with science-backed lifestyle shifts rooted in compassion.',
+      'Meet Suzanne “Suz” Meinhardt, founder of Rebellious Aging. Read her story, from a vintage poster to a community of women living boldly after 55.',
   },
   {
     path: '/welcome-letter',
@@ -53,7 +56,7 @@ export const seoRoutes: SeoRouteConfig[] = [
   },
   {
     path: '/nutrition',
-    title: 'Whole-Food, Plant-Based Nutrition',
+    title: 'What Is WFPB? Whole-Food, Plant-Based Eating for Beginners',
     description:
       'Explore the what, why, and how of Whole-Food, Plant-Based (WFPB) living with protocols, benefits, recipes, and expert-backed guidance.',
   },
@@ -108,9 +111,9 @@ export const seoRoutes: SeoRouteConfig[] = [
   },
   {
     path: '/blog',
-    title: 'Aging Boldly: Confidence, Style & Life with Suz',
+    title: 'Life After 55 with Suz | Retirement, Style & Plant-Based Living',
     description:
-      'Catch up on Suz’s long-form reflections on gratitude, nourishment, style, mindset, and rebellious aging.',
+      'Read Suz’s stories about finding purpose after retirement, dressing like yourself, eating more plants and making room for joy.',
   },
   {
     path: '/recipes',
@@ -129,17 +132,23 @@ export const seoRoutes: SeoRouteConfig[] = [
   },
   {
     path: '/the-talk',
-    title: 'The Talk: Be the CEO of Your Own Health',
+    title: 'The Talk with Suz | Plant-Based Guides, Books & Films',
     description:
       'Watch Suz\'s talk on whole-food, plant-based living and rebellious aging, then get the free guides, recommended books, and documentaries she shares.',
     ogType: 'article',
-    image: 'https://i.ytimg.com/vi/vGDZRW8FTWw/maxresdefault.jpg',
+    image: plantBasedTalk.image,
+  },
+  {
+    path: plantBasedTalk.path,
+    title: plantBasedTalk.title,
+    description: plantBasedTalk.description,
+    image: plantBasedTalk.image,
   },
   {
     path: '/guides',
     title: 'Free Plant-Based Booklets & Guides',
     description:
-      'Explore free plant-based guides from the Esselstyn Family Foundation and Center for Nutrition Studies, plus Suz’s one-page starter.',
+      'Explore free plant-based guides from the Esselstyn Family Foundation and Center for Nutrition Studies, plus Suz’s four-page starter.',
   },
   {
     path: '/search',
@@ -164,6 +173,7 @@ export const seoRoutes: SeoRouteConfig[] = [
   {
     path: '/pillars/style',
     title: 'Personal Style After 55',
+    image: '/style/suz-pink-hat-denim-jacket.webp',
     description:
       'Express signature style with playful guidance, curated resources, and the Rebellious Aging style checklist.',
   },

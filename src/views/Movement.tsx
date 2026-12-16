@@ -3,6 +3,7 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import ConnectCTA from '@/components/common/ConnectCTA';
+import Link from 'next/link';
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
 import PageTopUtilityRow from '@/components/share/PageTopUtilityRow';
@@ -83,7 +84,9 @@ const Movement = () => {
             <p 
               className="text-lg lg:text-xl text-gray-700 mb-6 sm:mb-8 leading-relaxed px-2"
             >
-              Rebellious Aging is more than a lifestyle—it's a movement challenging outdated notions of what it means to grow older in today's world.
+              Suzanne “Suz” Meinhardt founded Rebellious Aging for women who are ready to question the rules about getting older. Meet Suz, explore her{' '}
+              <Link className="text-teal underline" href="/speaking-events">talks and community events</Link> and meet the{' '}
+              <Link className="text-teal underline" href="/team">photographers behind the pictures</Link>.
             </p>
           </div>
         </div>

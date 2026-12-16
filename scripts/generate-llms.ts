@@ -46,6 +46,7 @@ const keyPaths = [
   '/recipes',
   '/recipes-for-a-better-summer',
   '/video-series',
+  '/video-series/plant-based-living',
   '/facebook-group',
   '/contact',
   '/live-loud-hat',
@@ -54,7 +55,7 @@ const keyPaths = [
 export const buildLlmsText = () => [
   `# Rebellious Aging (${host})`,
   '',
-  'Rebellious Aging is a website and community for women to age boldly and live loudly through confidence, style, health, gratitude, storytelling, and plant-powered living.',
+  'Suzanne “Suz” Meinhardt founded Rebellious Aging, a community for women exploring life after 55 through retirement stories, personal style, plant-based recipes and gratitude.',
   '',
   '## Canonical site',
   `- ${toAbsoluteUrl('/')}`,

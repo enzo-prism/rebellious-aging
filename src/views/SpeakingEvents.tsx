@@ -43,7 +43,7 @@ const SpeakingEvents = () => {
                     Where Suz brings Rebellious Aging into the room
                   </h1>
                   <p className="max-w-3xl text-lg leading-relaxed text-gray-700">
-                    {speakingEventsInfo.description} This archive is designed to grow over time, one event page at a time.
+                    {speakingEventsInfo.description} <Link href="/video-series/plant-based-living" className="text-teal underline">Watch Suz’s talk on plant-based living</Link> or <Link href="/speaking-events/eat-for-the-earth-santa-cruz" className="text-teal underline">explore her Santa Cruz presentation and slides</Link>.
                   </p>
                 </div>
               </div>

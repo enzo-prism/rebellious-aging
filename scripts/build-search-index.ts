@@ -34,6 +34,7 @@ const STATIC_PATHS = new Set([
   '/starter-kit',
   '/nutrition',
   '/video-series',
+  '/video-series/plant-based-living',
   '/recipes',
   '/recipes-for-a-better-summer',
   '/blog',
@@ -170,6 +171,7 @@ const buildRecipeDocs = (): SearchDocument[] =>
       .filter(Boolean)
       .join(' ');
     const content = [
+      recipe.seoTitle ?? recipe.title,
       recipe.description,
       recipe.notes,
       recipe.category,

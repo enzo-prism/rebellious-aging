@@ -38,6 +38,7 @@ const categories = [
   { id: 'dressings', name: 'Salad Dressings', icon: '🥗' },
   { id: 'appetizers', name: 'Appetizers/Snacks', icon: '🥜' },
   { id: 'salads', name: 'Salads', icon: '🥬' },
+  { id: 'sauces', name: 'Sauces', icon: '🥣' },
   { id: 'soups', name: 'Soups', icon: '🍲' },
   { id: 'mains', name: 'Main Dishes', icon: '🍽️' },
   { id: 'baked', name: 'Muffins/Breads', icon: '🧁' },
@@ -173,7 +174,7 @@ const Recipes = () => {
             <PageShareButton />
           </div>
           <h1 className="mt-3 text-3xl sm:text-5xl font-bold leading-tight">Plant-powered recipes. More good days.</h1>
-          <p className="mt-3 text-gray-700 text-base sm:text-lg max-w-2xl">Simple, satisfying plant-based recipes. Find a favorite by ingredient, meal, or the time you have.</p>
+          <p className="mt-3 text-gray-700 text-base sm:text-lg max-w-2xl">Try the <Link className="text-teal underline" href="/recipes/super-salad">Super Salad</Link> with <Link className="text-teal underline" href="/recipes/3-2-1-salad-dressing">3-2-1 dressing</Link>. In the mood for noodles? Start with <Link className="text-teal underline" href="/recipes/lo-mein-noodle-sauce">oil-free lo mein sauce</Link>.</p>
         </div>
       </section>
 

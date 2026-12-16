@@ -30,9 +30,9 @@ const Guides = () => {
               Free Plant-Based Booklets &amp; Guides
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-gray-700">
-              The two booklets Suz refers people to most — from the Esselstyn Family Foundation and the
-              T. Colin Campbell Center for Nutrition Studies — plus her own one-page starter. All free,
-              all in one place, so you never have to hunt for the link again.
+              What’s for supper? Start with the Esselstyn bowl ideas. Curious about the whys?
+              Try the Campbell guide. For books, movies and a little poetry, pick Suz’s printable starter.
+              All three are free.
             </p>
           </div>
 

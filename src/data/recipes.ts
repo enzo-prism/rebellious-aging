@@ -1,6 +1,7 @@
 export interface Recipe {
   id: number;
   title: string;
+  seoTitle?: string;
   description: string;
   servings: string;
   source: string;
@@ -164,10 +165,11 @@ export const recipes: Recipe[] = [
     {
       id: 5,
       title: '3-2-1 Salad Dressing',
-      description: 'A simple and delicious oil-free salad dressing by Jane and Anne Esselstyn.',
+      seoTitle: 'Oil-Free 3-2-1 Salad Dressing with Balsamic & Dijon',
+      description: 'Shake up three parts balsamic vinegar, two parts Dijon mustard and one part maple syrup. That’s it. Three ingredients, two minutes and no oil.',
       servings: 'Several servings',
-      source: 'Jane and Anne Esselstyn',
-      author: 'Jane and Anne Esselstyn',
+      source: 'Jane and Ann Esselstyn',
+      author: 'Jane and Ann Esselstyn',
       category: 'dressings',
       tags: ['Quick', 'Oil-Free'],
       prepTime: '2 minutes',
@@ -252,11 +254,12 @@ export const recipes: Recipe[] = [
     {
       id: 7,
       title: 'Lo Mein Noodle Sauce',
-      description: 'A healthy version of lo mein sauce with toasted sesame seeds and walnuts, perfect with brown rice noodles.',
+      seoTitle: 'Oil-Free Lo Mein Noodle Sauce with Sesame & Walnuts',
+      description: 'Blend toasted sesame seeds, walnuts, tamari and ginger into a creamy, oil-free lo mein sauce in 10 minutes. Suz serves it with brown rice noodles.',
       author: 'Rip Esselstyn',
       servings: '1½ cups',
       source: 'plantstrong.com',
-      category: 'soups',
+      category: 'sauces',
       tags: ['Dinner', 'Quick', 'Oil-Free'],
       prepTime: '10 minutes',
       difficulty: 'Beginner',
@@ -312,6 +315,7 @@ export const recipes: Recipe[] = [
     {
       id: 9,
       title: 'Hummus',
+      seoTitle: 'Creamy Hummus with Aquafaba and Tahini',
       description: 'A classic hummus recipe with chickpeas, tahini, and aquafaba for the perfect creamy texture.',
       author: 'Ann and Jane Esselstyn',
       servings: '1¼ cups',
@@ -401,7 +405,8 @@ export const recipes: Recipe[] = [
     {
       id: 12,
       title: 'Super Salad',
-      description: 'Dr. Esselstyn\'s favorite superfood salad with kale, Napa cabbage, and Jane\'s 3-2-1 dressing.',
+      seoTitle: 'Ann Esselstyn’s Kale & Napa Cabbage Super Salad',
+      description: 'Toss ribbons of kale and Napa cabbage with edamame, blueberries and Jane’s 3-2-1 dressing. Ann Esselstyn’s Super Salad serves four to six.',
       author: 'Ann Esselstyn',
       servings: '4-6',
       source: 'Ann Esselstyn',
@@ -767,7 +772,7 @@ export const recipes: Recipe[] = [
       source: "Mary McDougall (drmcdougall.com)",
       prepTime: "20 min prep, 60 min cook",
       difficulty: "Beginner",
-      category: 'mains',
+      category: 'sauces',
       tags: ["Sauce", "Italian", "Base Recipe", "Make-Ahead"],
       ingredients: [
         "2 Tbsp water",
@@ -1054,7 +1059,7 @@ export const recipes: Recipe[] = [
       difficulty: "Beginner",
       source: "Rebellious Aging 6/12/2025",
       category: "salads",
-      tags: ['Lunch', 'Dinner', 'Oil-Free', 'Raw', 'Quick', 'High-Protein', 'Gluten-Free'],
+      tags: ['Lunch', 'Dinner', 'Oil-Free', 'Quick', 'High-Protein'],
       ingredients: [
         "BUILDING BLOCKS FOR YOUR REBEL BOWL:",
         "",
@@ -1095,6 +1100,7 @@ export const recipes: Recipe[] = [
     {
       id: 35,
       title: "Oil Free Hummus",
+      seoTitle: "Oil-Free Hummus with Nutritional Yeast and Optional Cashews",
       author: "Jill Dalton",
       source: "The Whole Food Plant Based Cooking Show - plantbasedcookingshow.com",
       description: "A creamy, oil-free hummus made with chickpeas, tahini, and nutritional yeast for a healthy plant-based dip. The optional cashews add extra creaminess.",
@@ -1132,7 +1138,7 @@ export const recipes: Recipe[] = [
       difficulty: "Beginner",
       source: "veganhuggs.com",
       category: "salads",
-      tags: ['Lunch', 'Dinner', 'Oil-Free', 'Quick', 'Gluten-Free'],
+      tags: ['Lunch', 'Dinner', 'Quick'],
       components: {
         dressing: {
           ingredients: [
@@ -1174,3 +1180,16 @@ export const recipes: Recipe[] = [
       suzNotes: "I found that ½ the amount of this delicious dressing was enough. Add dressing cautiously."
     }
   ];
+
+// Explicit pairings keep sauces, sides and variations connected across filters.
+const pairings: Record<number, [number, number]> = {
+  1: [19, 17], 2: [5, 12], 3: [28, 12], 4: [29, 30], 5: [12, 2],
+  6: [18, 31], 7: [36, 34], 8: [28, 9], 9: [35, 16], 10: [19, 5],
+  11: [9, 35], 12: [5, 2], 13: [28, 14], 14: [3, 13], 15: [8, 16],
+  16: [15, 9], 17: [33, 19], 18: [6, 4], 19: [17, 10], 20: [21, 32],
+  21: [20, 32], 28: [3, 13], 29: [4, 31], 30: [29, 4], 31: [6, 30],
+  32: [21, 20], 33: [17, 11], 34: [7, 35], 35: [9, 34], 36: [7, 1],
+};
+
+export const getRecipePairings = (recipe: Recipe) =>
+  (pairings[recipe.id] ?? []).flatMap(id => recipes.filter(other => other.id === id));

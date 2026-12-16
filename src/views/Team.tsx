@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import ConnectCTA from '@/components/common/ConnectCTA';
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
@@ -26,6 +27,7 @@ const Team = () => {
           <h1 className="text-6xl sm:text-7xl lg:text-8xl font-extralight tracking-wide mb-8 text-foreground">
             Team
           </h1>
+          <p className="text-lg text-gray-700">Meet the photographers behind Rebellious Aging and <Link href="/our-story#suz" className="text-teal underline">get to know Suz</Link>.</p>
         </div>
       </section>
       

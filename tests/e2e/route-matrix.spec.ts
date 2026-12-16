@@ -7,6 +7,7 @@ const routeMatrix = [
   '/starter-kit',
   '/nutrition',
   '/video-series',
+  '/video-series/plant-based-living',
   '/recipes',
   '/guides',
   '/blog',

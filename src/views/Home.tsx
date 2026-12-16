@@ -92,8 +92,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
               You do not have to figure this stage of life out alone.
             </p>
             <p className="max-w-xl text-lg leading-relaxed text-gray-700">
-              Rebellious Aging is a warm, supportive community for women who want to age with
-              vitality, curiosity, laughter, confidence, and connection.
+              Pull up a chair. At Rebellious Aging, <Link href="/our-story#suz" className="text-teal underline">Suzanne “Suz” Meinhardt</Link> brings women together to talk about life after 55, from what’s in the closet to what’s next after retirement.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <FacebookGroupButton size="lg" className="min-h-12 text-base">Join the Facebook Group</FacebookGroupButton>
@@ -162,7 +161,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
           <div className="mb-8 max-w-2xl">
             <p className="mb-3 text-sm font-semibold tracking-wide text-teal">Make yourself at home</p>
             <h2 className="text-3xl font-bold sm:text-4xl">What would feel good today?</h2>
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start where you are. Take what you need. There is no right order.</p>
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start with <Link href="/blog/retirement-freedom-or-identity-crisis" className="text-teal underline">life after retirement</Link>, a <Link href="/blog/what-even-is-my-style-anymore" className="text-teal underline">little closet detective work</Link> or a <Link href="/guides/esselstyn-plant-based-jumpstart" className="text-teal underline">first plant-based meal</Link>. There is no right order.</p>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             {startingPoints.map(({ title, description, href, label, icon: Icon }) => (

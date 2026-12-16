@@ -16,7 +16,7 @@ export const generateMetadata = (): Metadata => {
       path: '/guides',
       title: 'Free Plant-Based Booklets & Guides',
       description:
-        'The free plant-based booklets Suz recommends most — from the Esselstyn Family Foundation and the T. Colin Campbell Center for Nutrition Studies — plus her own one-page starter.',
+        'The free plant-based booklets Suz recommends most — from the Esselstyn Family Foundation and the T. Colin Campbell Center for Nutrition Studies — plus her own four-page starter.',
     }
   );
 };

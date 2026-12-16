@@ -1,5 +1,6 @@
 'use client';
 
+import { plantBasedTalk } from '@/data/plantBasedTalk';
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -29,11 +30,7 @@ import { siteMetadata } from '@/lib/siteMetadata';
 import { buildArticleJsonLd } from '@/lib/structuredData';
 
 const pagePath = '/the-talk';
-const youtubeId = 'vGDZRW8FTWw';
-const videoTitle =
-  'Rebellious Aging: A Whole Food Plant-Based Lifestyle Before Illness Forces a Choice';
-const watchUrl = `https://www.youtube.com/watch?v=${youtubeId}`;
-const thumbUrl = `https://i.ytimg.com/vi/${youtubeId}/maxresdefault.jpg`;
+const { videoTitle, watchUrl, image: thumbUrl, embedUrl } = plantBasedTalk;
 
 const whatItIsNot = [
   'Becoming invisible or fading into the background.',
@@ -72,7 +69,7 @@ const freeDownloads = [
     eyebrow: "Free download · From Suz",
     title: "Suz's Plant-Based Starter (PDF)",
     description:
-      'A one-page handout from Suz with the books and documentaries she recommends, the guides above, her plant-strong poem, and the words she keeps close. Made to print and stick on your fridge.',
+      'A four-page handout from Suz with the books and documentaries she recommends, the guides above, her plant-strong poem, and the words she keeps close. Made to print and stick on your fridge.',
     href: '/resources/suz-plant-based-starter.pdf',
     buttonLabel: 'Download the PDF',
     external: false,
@@ -242,7 +239,7 @@ const VideoEmbed = () => {
           <iframe
             ref={playerRef}
             tabIndex={0}
-            src={`https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1&rel=0`}
+            src={`${embedUrl}?autoplay=1&rel=0`}
             title={videoTitle}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
@@ -287,23 +284,6 @@ const TheTalk = () => {
     canonicalUrl,
     image: thumbUrl,
   });
-  const videoJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'VideoObject',
-    name: videoTitle,
-    description:
-      'Suz reflects on Dr. Seuss’s You’re Only Old Once! and makes the case for a whole-food, plant-based lifestyle as a way to age boldly and stay well.',
-    thumbnailUrl: [thumbUrl],
-    uploadDate: '2026-06-30',
-    contentUrl: watchUrl,
-    embedUrl: `https://www.youtube-nocookie.com/embed/${youtubeId}`,
-    publisher: {
-      '@type': 'Organization',
-      name: siteMetadata.name,
-      url: siteMetadata.baseUrl,
-    },
-  };
-
   return (
     <div className="min-h-screen bg-[linear-gradient(180deg,rgba(240,253,250,0.85)_0%,rgba(255,255,255,1)_28%,rgba(255,247,237,0.9)_100%)]">
       {seoConfig && (
@@ -313,7 +293,7 @@ const TheTalk = () => {
           canonicalPath={seoConfig.path}
           canonicalUrl={canonicalUrl}
           ogType="article"
-          jsonLd={[articleJsonLd, videoJsonLd]}
+          jsonLd={articleJsonLd}
         />
       )}
 
@@ -347,7 +327,7 @@ const TheTalk = () => {
             <div className="relative z-10 mx-auto mt-10 max-w-4xl">
               <VideoEmbed />
               <div className="mt-4 flex flex-col items-center justify-between gap-3 text-sm text-gray-600 sm:flex-row">
-                <p className="font-medium text-gray-700">{videoTitle}</p>
+                <Link href={plantBasedTalk.path} className="font-medium text-teal underline">{videoTitle}</Link>
                 <a
                   href={watchUrl}
                   target="_blank"
@@ -510,7 +490,7 @@ const TheTalk = () => {
           </section>
 
           {/* BOOKS */}
-          <section className="mt-12 md:mt-20">
+          <section id="books" className="scroll-mt-24 mt-12 md:mt-20">
             <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <div className="max-w-2xl">
                 <p className="text-sm font-semibold uppercase tracking-[0.3em] text-coral">Suz&apos;s bookshelf</p>
@@ -551,7 +531,7 @@ const TheTalk = () => {
           </section>
 
           {/* DOCUMENTARIES */}
-          <section className="mt-12 md:mt-20">
+          <section id="films" className="scroll-mt-24 mt-12 md:mt-20">
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-sm font-semibold uppercase tracking-[0.3em] text-teal">Press play</p>
               <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">Documentaries worth watching</h2>
@@ -604,7 +584,7 @@ const TheTalk = () => {
           </section>
 
           {/* THE POEM */}
-          <section className="mt-12 md:mt-20">
+          <section id="poem" className="scroll-mt-24 mt-12 md:mt-20">
             <div className="overflow-hidden rounded-[2.25rem] border border-coral/15 bg-gradient-to-br from-coral/10 via-white to-teal/10 px-6 py-12 shadow-sm md:px-12 md:py-16">
               <div className="mx-auto max-w-2xl text-center">
                 <Leaf className="mx-auto h-6 w-6 text-teal" />

@@ -14,10 +14,10 @@ This document describes how title tags, meta descriptions, canonicals, robots ru
 
 ## Title tag policy
 
-- Homepage: `Rebellious Aging | Age Boldly, Live Loudly`
+- Homepage uses the brand and the audience from the root entry in `seoRoutes.ts`.
 - Static pages: concise route titles from `seoRoutes.ts`, for example `Blog`, `Welcome Letter`, `Nutrition`, `Search`, `Free Plant-Based Booklets & Guides`
-- Blog posts: the post title only
-- Recipes: the recipe title only
+- Blog posts use `getBlogPostSeoTitle` while the visible article keeps its original heading.
+- Recipes may supply `seoTitle`. Only the original recipe title determines its permanent slug.
 - Guides: the guide title only (for example `Free Esselstyn Plant-Based Jumpstart Booklet`)
 - No global site-name suffix is appended to page titles
 
@@ -117,3 +117,11 @@ When changing metadata behavior:
 3. Rebuild generated assets with `npm run build`.
 4. Confirm `public/seo-route-audit.json` still reports zero failed routes.
 5. Update docs if the metadata behavior or command semantics changed.
+
+## Discovery and sharing
+
+Published articles export a 1200 × 630 PNG through `app/notes/[card]/route.ts`. The route and the article use the same publication rules. Keep gated previews on the default artwork. Add the permanent post number to an appropriate group in `src/data/readingPaths.ts` when publishing an essay. Pair new recipes by their stable IDs in `src/data/recipes.ts`. Use the recipe’s own photo and descriptive alt text only when a real dish image is available.
+
+The video page under `/video-series/plant-based-living` owns the embedded player and VideoObject. The original `/the-talk` page retains downloads and reading lists. Update both through `src/data/plantBasedTalk.ts`.
+
+The GA4 events `guide_to_recipe`, `facebook_group_click` and `substack_profile_click` measure clicks. Use confirmed submissions for leads and the destination platforms for membership and subscriptions.

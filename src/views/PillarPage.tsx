@@ -24,9 +24,11 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
   }> = {
     confidence: {
       badge: 'Keep exploring',
-      title: 'Mindset Boosts',
-      description: 'Pair your confidence work with gratitude practices and a favorite rebel blog post.',
+      title: 'Finding your feet after retirement',
+      description: 'What do you miss about work? What are you delighted to leave behind? Start with those two lists.',
       links: [
+        { to: '/blog/retirement-freedom-or-identity-crisis', label: 'Who am I after retirement?' },
+        { to: '/blog/retirement-fade-or-focus', label: 'Retirement, fade or focus?' },
         { to: '/pillars/gratitude', label: 'Visit Gratitude Pillar' },
         { to: '/blog/limiting-beliefs-not-boss', label: 'Read “Shhh… That Voice Is Not the Boss”' }
       ]
@@ -36,6 +38,10 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
       title: 'Style Fuel',
       description: 'Watch Suz riff on style and read how rebels remix their closets.',
       links: [
+        { to: '/blog/what-even-is-my-style-anymore', label: 'Try the five-step closet exercise' },
+        { to: '/blog/fashion-vs-style-at-this-stage-of-life', label: 'Fashion vs. style' },
+        { to: '/blog/thrifting-as-a-quiet-act-of-rebellion', label: 'Go thrifting with Suz' },
+        { to: '/blog/unapologetic-style-2026-stop-asking-permission', label: 'Read Unapologetic Style' },
         { to: '/video-series', label: 'Watch the Video Series' },
         { to: '/blog/the-new-classic-timeless-style', label: 'Read “The New Classic”' },
         { to: '/live-loud-hat', label: 'Request a Rebellious Aging hat' }
@@ -102,9 +108,9 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
                 <h2 className="text-3xl font-bold mb-3">{pillarRelatedLinks[pillarId].title}</h2>
                 <p className="text-gray-700">{pillarRelatedLinks[pillarId].description}</p>
               </div>
-              <div className="flex flex-col sm:flex-row gap-3">
+              <div className="flex min-w-0 flex-col flex-wrap gap-3 sm:flex-row lg:max-w-[60%]">
                 {pillarRelatedLinks[pillarId].links.map((item) => (
-                  <Button key={item.to} asChild variant="outline">
+                  <Button key={item.to} asChild variant="outline" className="h-auto whitespace-normal text-center">
                     <Link href={item.to}>{item.label}</Link>
                   </Button>
                 ))}

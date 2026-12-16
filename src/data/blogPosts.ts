@@ -3,6 +3,7 @@ import {
   type BlogVisibilityContext,
 } from '../lib/blogSchedule';
 import type { BlogListingCard, HomeBlogCard, LatestBlogCard } from './blogListing';
+import { siteMetadata } from '../lib/siteMetadata';
 import { blogSeoById } from './blogSeo';
 
 export interface BlogPostMetadata {
@@ -42,6 +43,9 @@ export const formatBlogReleaseDate = (date: Date) =>
 
 export const getBlogReleaseLabel = (post: BlogPostMetadata) =>
   post.releaseDate ? formatBlogReleaseDate(post.releaseDate) : undefined;
+
+export const getBlogShareImage = (post: BlogPostMetadata) =>
+  post.gated ? siteMetadata.defaultSocialImage : `/notes/${post.id}.png`;
 
 export const getBlogPostSeoTitle = (post: BlogPostMetadata) =>
   blogSeoById[post.id]?.seoTitle?.trim() || post.seoTitle?.trim() || post.title;

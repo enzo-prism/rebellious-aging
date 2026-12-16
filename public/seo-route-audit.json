@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T20:03:12.405Z",
-  "totalRoutes": 187,
-  "validRoutes": 187,
+  "generatedAt": "2026-12-16T18:19:47.395Z",
+  "totalRoutes": 188,
+  "validRoutes": 188,
   "failedRoutes": 0,
   "records": [
     {
@@ -12,16 +12,20 @@
       "hasDescription": true,
       "computedKeys": [
         "path",
-        "canonical",
         "title",
         "description",
-        "image"
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
       ],
       "issues": [],
       "metadata": {
-        "title": "www.rebelwithsuz.com",
-        "description": "Explore guidance for aging boldly and living vibrantly.",
+        "title": "Rebellious Aging with Suz | Confidence, Style & Life After 55",
+        "description": "Join Suz and a community of women exploring life after 55. Find your rhythm after retirement, rediscover your style or try a plant-based recipe.",
         "canonical": "/",
+        "ogType": "website",
+        "noindex": false,
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
       }
     },
@@ -43,11 +47,11 @@
       "issues": [],
       "metadata": {
         "title": "Meet Suz & the Rebellious Aging Story",
-        "description": "Meet Suz and discover how Rebellious Aging challenges outdated rules with science-backed lifestyle shifts rooted in compassion.",
+        "description": "Meet Suzanne “Suz” Meinhardt, founder of Rebellious Aging. Read her story, from a vintage poster to a community of women living boldly after 55.",
         "canonical": "/our-story",
         "ogType": "website",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "https://i.imgur.com/p1YPvQo.jpg"
       }
     },
     {
@@ -192,7 +196,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Whole-Food, Plant-Based Nutrition",
+        "title": "What Is WFPB? Whole-Food, Plant-Based Eating for Beginners",
         "description": "Explore the what, why, and how of Whole-Food, Plant-Based (WFPB) living with protocols, benefits, recipes, and expert-backed guidance.",
         "canonical": "/nutrition",
         "ogType": "website",
@@ -417,8 +421,8 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Aging Boldly: Confidence, Style & Life with Suz",
-        "description": "Catch up on Suz’s long-form reflections on gratitude, nourishment, style, mindset, and rebellious aging.",
+        "title": "Life After 55 with Suz | Retirement, Style & Plant-Based Living",
+        "description": "Read Suz’s stories about finding purpose after retirement, dressing like yourself, eating more plants and making room for joy.",
         "canonical": "/blog",
         "ogType": "website",
         "noindex": false,
@@ -492,10 +496,35 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "The Talk: Be the CEO of Your Own Health",
+        "title": "The Talk with Suz | Plant-Based Guides, Books & Films",
         "description": "Watch Suz's talk on whole-food, plant-based living and rebellious aging, then get the free guides, recommended books, and documentaries she shares.",
         "canonical": "/the-talk",
         "ogType": "article",
+        "noindex": false,
+        "image": "https://i.ytimg.com/vi/vGDZRW8FTWw/maxresdefault.jpg"
+      }
+    },
+    {
+      "path": "/video-series/plant-based-living",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Whole-Food, Plant-Based Living with Suz",
+        "description": "Watch Suzanne Meinhardt explore what goes on your plate, why she starts by adding plants and how a Dr. Seuss book got her thinking about aging.",
+        "canonical": "/video-series/plant-based-living",
+        "ogType": "website",
         "noindex": false,
         "image": "https://i.ytimg.com/vi/vGDZRW8FTWw/maxresdefault.jpg"
       }
@@ -518,7 +547,7 @@
       "issues": [],
       "metadata": {
         "title": "Free Plant-Based Booklets & Guides",
-        "description": "Explore free plant-based guides from the Esselstyn Family Foundation and Center for Nutrition Studies, plus Suz’s one-page starter.",
+        "description": "Explore free plant-based guides from the Esselstyn Family Foundation and Center for Nutrition Studies, plus Suz’s four-page starter.",
         "canonical": "/guides",
         "ogType": "website",
         "noindex": false,
@@ -622,7 +651,7 @@
         "canonical": "/pillars/style",
         "ogType": "website",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/style/suz-pink-hat-denim-jacket.webp"
       }
     },
     {
@@ -693,11 +722,11 @@
       "issues": [],
       "metadata": {
         "title": "WFPB Basics: What Is on Your Plate?",
-        "description": "Let's set the table for something deliciously different. I am excited to talk with you about something that has transformed my life - the Whole Food…",
+        "description": "Learn WFPB basics, nutrition terms, fasting types, and food labels so you can eat with clarity, confidence, and more rebellious health after 55.",
         "canonical": "/blog/rebellious-guide-what-is-on-your-plate",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/rebellious-guide-what-is-on-your-plate.png"
       }
     },
     {
@@ -718,11 +747,11 @@
       "issues": [],
       "metadata": {
         "title": "8 Thoughts on the Road to Success",
-        "description": "Eight powerful principles that pave the way to success: from hard work and patience to self-confidence and focus. Discover the mindset shifts that…",
+        "description": "Eight success thoughts on hard work, patience, discipline, focus, and self-confidence to help you build momentum on your rebellious path.",
         "canonical": "/blog/the-road-to-success-8-thoughts",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-road-to-success-8-thoughts.png"
       }
     },
     {
@@ -743,11 +772,11 @@
       "issues": [],
       "metadata": {
         "title": "Whole-Food Plant-Based Lifestyle Guide",
-        "description": "The WFPB lifestyle is NOT a diet. It is a lifestyle which promotes better health, greater energy, and a deeper connection with the way humans chose to…",
+        "description": "A beginner-friendly guide to the whole-food plant-based lifestyle, including what it is, why it works, and how it supports lasting health and energy.",
         "canonical": "/blog/wfpb-lifestyle-guide",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/wfpb-lifestyle-guide.png"
       }
     },
     {
@@ -768,11 +797,11 @@
       "issues": [],
       "metadata": {
         "title": "A Love Letter to My Closet",
-        "description": "There was a time I dressed to impress. Now? I dress to express. My closet is no longer a holding pen for solid black.",
+        "description": "A style reflection on moving from dressing to impress to dressing to express, and why your closet should reflect who you are now.",
         "canonical": "/blog/a-love-letter-to-my-closet",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/a-love-letter-to-my-closet.png"
       }
     },
     {
@@ -793,11 +822,11 @@
       "issues": [],
       "metadata": {
         "title": "Blueberries, Wrinkles, and Growing Older",
-        "description": "One bowl of wild blueberries, a casual walk out the door, and a bold little truth tucked into the confident grooves around my mouth—that was the day I…",
+        "description": "A candid story about wrinkles, wild blueberries, and the moment growing older became more about confidence, truth, and rebellion than fear.",
         "canonical": "/blog/blueberries-and-wrinkles",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/blueberries-and-wrinkles.png"
       }
     },
     {
@@ -818,11 +847,11 @@
       "issues": [],
       "metadata": {
         "title": "Gratitude and the Rebellious Soul",
-        "description": "Exploring the transformative power of gratitude in our journey toward rebellious aging. Discover how appreciation and thankfulness can reshape our…",
+        "description": "Explore how gratitude can reshape perspective, deepen joy, and strengthen the rebellious spirit as you age with more intention and appreciation.",
         "canonical": "/blog/gratitude-rebellious-soul",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/gratitude-rebellious-soul.png"
       }
     },
     {
@@ -843,11 +872,11 @@
       "issues": [],
       "metadata": {
         "title": "How to Thrive as You Age",
-        "description": "Inspired by Dr. Kerry Burnight's wisdom on aging, this blog explores the concept of \"joyspan\" - living with connection, purpose, and soul-deep…",
+        "description": "Dr. Kerry Burnight's joyspan philosophy on growth, connection, adaptability, and purpose offers a wiser, richer way to thrive later in life.",
         "canonical": "/blog/art-of-thriving-aging-expert",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/art-of-thriving-aging-expert.png"
       }
     },
     {
@@ -868,11 +897,11 @@
       "issues": [],
       "metadata": {
         "title": "A Shop Window Lesson on Aging Gracefully",
-        "description": "Who knew a shop window could deliver a life lesson? One early morning glance stopped me in my tracks and got me thinking about posture, presence, and how…",
+        "description": "A simple shop window moment becomes a lesson in posture, presence, and carrying yourself through the years with grace, confidence, and intention.",
         "canonical": "/blog/shop-window-aging-gracefully",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/shop-window-aging-gracefully.png"
       }
     },
     {
@@ -893,11 +922,11 @@
       "issues": [],
       "metadata": {
         "title": "Setting the Record Straight on WFPB",
-        "description": "Let's be honest. When you mention to other humans that you are eating mostly plants, the reactions range from curious to downright skeptical. Time to…",
+        "description": "Clear up myths around a whole-food plant-based lifestyle and learn what people get wrong about protein, nutrients, satisfaction, and everyday meals.",
         "canonical": "/blog/set-record-straight-wfpb",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/set-record-straight-wfpb.png"
       }
     },
     {
@@ -918,11 +947,11 @@
       "issues": [],
       "metadata": {
         "title": "That Inner Voice Is Not the Boss",
-        "description": "Let's get one thing straight. Those whispers in your head saying you are too old, too late, not stylish enough, they are NOT the truth. They are old…",
+        "description": "Challenge the inner critic and old scripts that say you are too old or too late, and learn how to reclaim your confidence with rebellious self-talk.",
         "canonical": "/blog/limiting-beliefs-not-boss",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/limiting-beliefs-not-boss.png"
       }
     },
     {
@@ -943,11 +972,11 @@
       "issues": [],
       "metadata": {
         "title": "What Causes Limiting Beliefs?",
-        "description": "The voices that taunt us, saying things like you are too old, or you are not enough, or you'll fail, are not a mystical curse. Here's the science behind…",
+        "description": "Understand the science behind limiting beliefs, why the brain repeats them, and how awareness helps you loosen their grip and think differently.",
         "canonical": "/blog/what-is-behind-limiting-beliefs",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-is-behind-limiting-beliefs.png"
       }
     },
     {
@@ -968,11 +997,11 @@
       "issues": [],
       "metadata": {
         "title": "Wear Who You Are: A Style Rebellion",
-        "description": "When it comes to aging and fashion, society hands us a beige cardigan and whispers \"please, just fade away.\" Well thanks, but no thank you. Here at…",
+        "description": "Reject age-fading fashion rules and learn how personal style becomes a bold act of self-expression, visibility, and confidence after 55.",
         "canonical": "/blog/wearing-who-you-are-style-rebellion",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/wearing-who-you-are-style-rebellion.png"
       }
     },
     {
@@ -993,11 +1022,11 @@
       "issues": [],
       "metadata": {
         "title": "Timeless Style With a Rebellious Twist",
-        "description": "Fashion legends like Coco Chanel, Christian Dior, and Yves Saint Laurent gave the world timeless rules for elegance. As rebels we just give these rules a…",
+        "description": "Rework timeless fashion rules from Chanel, Dior, and Saint Laurent into a more expressive, modern, rebellious style that still feels elegant.",
         "canonical": "/blog/the-new-classic-timeless-style",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-new-classic-timeless-style.png"
       }
     },
     {
@@ -1018,11 +1047,11 @@
       "issues": [],
       "metadata": {
         "title": "The Bold Truth About Whole Food Plants",
-        "description": "Who says aging gracefully has to be slow and quiet? Not me. I believe in aging rebelliously. With a plate full of vibrant colors, flavors, and life…",
+        "description": "See why a whole-food plant-based lifestyle is about vitality, flavor, healing, and aging rebelliously, not bland food or rigid diet culture.",
         "canonical": "/blog/bold-sassy-truth-wfpb",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/bold-sassy-truth-wfpb.png"
       }
     },
     {
@@ -1043,11 +1072,11 @@
       "issues": [],
       "metadata": {
         "title": "Best WFPB Books to Read Now",
-        "description": "A comprehensive collection of essential books from leading plant-based nutrition experts and doctors to guide your whole food plant-based journey.",
+        "description": "Discover essential WFPB books from trusted plant-based doctors and authors to support your health, confidence, and kitchen wisdom.",
         "canonical": "/blog/wfpb-lifestyle-book-recommendations",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/wfpb-lifestyle-book-recommendations.png"
       }
     },
     {
@@ -1068,11 +1097,11 @@
       "issues": [],
       "metadata": {
         "title": "Are Boundaries a Love Language?",
-        "description": "The Summer of 2025 has been one long crash course in awkward situations. Some mine, some borrowed from others, but all pointing to one glaring truth, I…",
+        "description": "A thoughtful reflection on boundaries, self-respect, and why saying no can be a surprisingly loving part of healthier, more grounded relationships.",
         "canonical": "/blog/boundaries-love-language",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/boundaries-love-language.png"
       }
     },
     {
@@ -1093,11 +1122,11 @@
       "issues": [],
       "metadata": {
         "title": "Ditch the Sweet Stuff",
-        "description": "Let's be honest, sugar is seductive. There is no upside to sugar. It sneaks into your morning coffee, whispers from your cookie jar, and struts through…",
+        "description": "Understand why sugar is so seductive, what it does to the body, and how letting go of it can support energy, clarity, and long-term health.",
         "canonical": "/blog/ditch-the-sweet-stuff",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/ditch-the-sweet-stuff.png"
       }
     },
     {
@@ -1118,11 +1147,11 @@
       "issues": [],
       "metadata": {
         "title": "Eat the Olive, Not the Oil",
-        "description": "Oil has a shiny reputation. Olive oil, avocado oil, coconut oil—sure, they are marketed as “healthy fats,” but the truth is oil is oil and even the…",
+        "description": "Learn why whole olives beat processed oils, and how ditching extracted fats supports weight balance, nutrition, and a more truly whole-food approach.",
         "canonical": "/blog/eat-the-olive-not-the-oil",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/eat-the-olive-not-the-oil.png"
       }
     },
     {
@@ -1143,11 +1172,11 @@
       "issues": [],
       "metadata": {
         "title": "Less Salt, More Sparkle",
-        "description": "Let's be honest: salt has been riding high on its reputation as the magic dust that makes food taste better. Very fancy marketing, but let's cut through…",
+        "description": "Cut through the hype around salt and learn how less sodium, more whole foods, and smarter seasoning can support heart health and vibrant living.",
         "canonical": "/blog/less-salt-more-sparkle",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/less-salt-more-sparkle.png"
       }
     },
     {
@@ -1168,11 +1197,11 @@
       "issues": [],
       "metadata": {
         "title": "Critical Thinking for Rebellious Aging",
-        "description": "Critical Thinking is the rebel's power move. It is the ability to pause, question, and separate truth from noise. So instead of blindly accepting what…",
+        "description": "Learn how critical thinking helps you question food noise, wellness myths, and fear-based messaging so you can age with clarity and confidence.",
         "canonical": "/blog/critical-thinking-secret-weapon-rebellious-aging",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/critical-thinking-secret-weapon-rebellious-aging.png"
       }
     },
     {
@@ -1193,11 +1222,11 @@
       "issues": [],
       "metadata": {
         "title": "The Ultra-Processed Food Trap",
-        "description": "Did you know that more than HALF of the average American diet comes from ultra-processed food? 70-73% of the U.S. food supply is classified as…",
+        "description": "Understand how ultra-processed foods drive overeating and why choosing whole foods is one of the strongest rebellions for long-term health.",
         "canonical": "/blog/ultra-processed-trap-eat-whole-live-whole",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/ultra-processed-trap-eat-whole-live-whole.png"
       }
     },
     {
@@ -1218,11 +1247,11 @@
       "issues": [],
       "metadata": {
         "title": "If Not Now, When? Start Again",
-        "description": "Have you ever scrolled through your feed when a phrase suddenly grabs you by the collar? \"If not now, when?\" stopped me cold. How many women are quietly…",
+        "description": "A reminder that new beginnings do not arrive by accident; they begin when you stop waiting, trust yourself, and decide to move now.",
         "canonical": "/blog/if-not-now-when-new-beginnings",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/if-not-now-when-new-beginnings.png"
       }
     },
     {
@@ -1243,11 +1272,11 @@
       "issues": [],
       "metadata": {
         "title": "Optimal Aging With Colleen Murphy",
-        "description": "A conversation between journalist Paul Von Zielbauer and Princeton Professor Colleen Murphy distilled the science of aging into practical, myth-busting…",
+        "description": "Explore Colleen Murphy's practical aging insights on movement, sleep, nourishment, and habits that help you age more optimally and consciously.",
         "canonical": "/blog/optimal-aging-colleen-murphy",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/optimal-aging-colleen-murphy.png"
       }
     },
     {
@@ -1268,11 +1297,11 @@
       "issues": [],
       "metadata": {
         "title": "Calorie Density for Healthy Weight Loss",
-        "description": "Managing weight doesn't have to be an uphill climb. When you choose the right foods, your body naturally regulates weight. The key is calorie density -…",
+        "description": "Learn how calorie density makes weight management gentler by helping you eat satisfying portions of foods that naturally support your health goals.",
         "canonical": "/blog/calorie-density-secret-seals-deal",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/calorie-density-secret-seals-deal.png"
       }
     },
     {
@@ -1293,11 +1322,11 @@
       "issues": [],
       "metadata": {
         "title": "Join the Rebellious Aging Facebook Group",
-        "description": "Step into a private Facebook community where women gather to share stories, support, and the courage to live vibrantly while eating powerfully, living…",
+        "description": "Join a private community for women who want support, conversation, confidence, and plant-powered inspiration for aging boldly together.",
         "canonical": "/blog/join-rebellious-aging-facebook-group",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/join-rebellious-aging-facebook-group.png"
       }
     },
     {
@@ -1318,11 +1347,11 @@
       "issues": [],
       "metadata": {
         "title": "Strength and Balance for Healthy Aging",
-        "description": "As we age, movement becomes about confidence, balance, and extending our health span; strength and steady footing keep us vibrant.",
+        "description": "Strength and balance are essential for confidence, mobility, and health span; this post explains why movement matters even more as we age.",
         "canonical": "/blog/strength-and-balance-for-the-win",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/strength-and-balance-for-the-win.png"
       }
     },
     {
@@ -1347,7 +1376,7 @@
         "canonical": "/blog/style-still-counts-make-it-yours-at-every-age",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/style-still-counts-make-it-yours-at-every-age.png"
       }
     },
     {
@@ -1372,7 +1401,7 @@
         "canonical": "/blog/following-the-science-and-your-common-sense",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/following-the-science-and-your-common-sense.png"
       }
     },
     {
@@ -1393,11 +1422,11 @@
       "issues": [],
       "metadata": {
         "title": "Graceful Maybe, Rebellious Definitely",
-        "description": "Let go of optional movement, 25-year-old eating, people pleasing, comparisons, bottled emotions, and grudges so your next decades feel bold, conscious,…",
+        "description": "Suz shares six habits to drop after 60 so you can move, nourish, feel, and say yes to yourself with a more rebellious glow.",
         "canonical": "/blog/graceful-maybe-rebellious-definitely",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/graceful-maybe-rebellious-definitely.png"
       }
     },
     {
@@ -1422,7 +1451,7 @@
         "canonical": "/blog/how-the-food-supply-stacks-the-deck-against-you",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/how-the-food-supply-stacks-the-deck-against-you.png"
       }
     },
     {
@@ -1447,7 +1476,7 @@
         "canonical": "/blog/losing-weight-without-losing-your-sparkle",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/losing-weight-without-losing-your-sparkle.png"
       }
     },
     {
@@ -1472,7 +1501,7 @@
         "canonical": "/blog/retirement-fade-or-focus",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/retirement-fade-or-focus.png"
       }
     },
     {
@@ -1497,7 +1526,7 @@
         "canonical": "/blog/plants-do-not-disappoint",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/plants-do-not-disappoint.png"
       }
     },
     {
@@ -1522,7 +1551,7 @@
         "canonical": "/blog/motion-is-not-negotiable",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/motion-is-not-negotiable.png"
       }
     },
     {
@@ -1543,11 +1572,11 @@
       "issues": [],
       "metadata": {
         "title": "The 6 Pillars of Lifestyle Medicine",
-        "description": "Explore the six Lifestyle Medicine pillars from ACLM and how simple daily habits power food-as-medicine, movement, rest, calm, community, and safer…",
+        "description": "Explore the six Lifestyle Medicine pillars and how simple daily habits support food, movement, sleep, stress, connection, and safer choices.",
         "canonical": "/blog/lifestyle-medicine-six-pillars",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/lifestyle-medicine-six-pillars.png"
       }
     },
     {
@@ -1572,7 +1601,7 @@
         "canonical": "/blog/balancing-act-why-practicing-balance-helps-you-stay-balanced",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/balancing-act-why-practicing-balance-helps-you-stay-balanced.png"
       }
     },
     {
@@ -1597,7 +1626,7 @@
         "canonical": "/blog/seven-day-balance-challenge",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/seven-day-balance-challenge.png"
       }
     },
     {
@@ -1622,7 +1651,7 @@
         "canonical": "/blog/the-pleasure-trap-why-it-is-not-your-fault",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-pleasure-trap-why-it-is-not-your-fault.png"
       }
     },
     {
@@ -1647,7 +1676,7 @@
         "canonical": "/blog/b12-the-little-vitamin-with-a-big-job",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/b12-the-little-vitamin-with-a-big-job.png"
       }
     },
     {
@@ -1672,7 +1701,7 @@
         "canonical": "/blog/the-secret-strength-of-rest-days-why-pausing-makes-you-powerful",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-secret-strength-of-rest-days-why-pausing-makes-you-powerful.png"
       }
     },
     {
@@ -1692,12 +1721,12 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "The Strength of Rest Days",
+        "title": "What Counts as a Rest Day? Suz’s Follow-Up",
         "description": "The truth that can feel counterintuitive: rest is not quitting. Learn how intentional pauses help women stay stronger, healthier, and more motivated.",
         "canonical": "/blog/the-secret-strength-of-rest-days",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-secret-strength-of-rest-days.png"
       }
     },
     {
@@ -1722,7 +1751,7 @@
         "canonical": "/blog/the-15-second-shock-why-food-matters",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-15-second-shock-why-food-matters.png"
       }
     },
     {
@@ -1747,7 +1776,7 @@
         "canonical": "/blog/the-quiet-magic-of-consistency",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-quiet-magic-of-consistency.png"
       }
     },
     {
@@ -1772,7 +1801,7 @@
         "canonical": "/blog/the-weekend-epiphany-why-resting-is-the-new-rebellion",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-weekend-epiphany-why-resting-is-the-new-rebellion.png"
       }
     },
     {
@@ -1793,11 +1822,11 @@
       "issues": [],
       "metadata": {
         "title": "Plant-Strong Thanksgiving Recipes",
-        "description": "Plantstrong Thanksgiving favorites with Ann Esselstyn’s mashed potatoes and gravy, sweet potato casserole, super salad, pumpkin pie tart, stuffing, and…",
+        "description": "Plant-strong Thanksgiving favorites including mashed potatoes, mushroom gravy, sweet potato casserole, stuffing, salad, and pumpkin pie tart.",
         "canonical": "/blog/thanksgiving-recipes-plantstrong-favorites",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/thanksgiving-recipes-plantstrong-favorites.png"
       }
     },
     {
@@ -1822,7 +1851,7 @@
         "canonical": "/blog/when-joy-and-sorrow-share-a-seat-at-the-table",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/when-joy-and-sorrow-share-a-seat-at-the-table.png"
       }
     },
     {
@@ -1847,7 +1876,7 @@
         "canonical": "/blog/passing-the-baton-thanksgiving-reflection",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/passing-the-baton-thanksgiving-reflection.png"
       }
     },
     {
@@ -1872,7 +1901,7 @@
         "canonical": "/blog/time-is-calling-are-you-listening",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/time-is-calling-are-you-listening.png"
       }
     },
     {
@@ -1897,7 +1926,7 @@
         "canonical": "/blog/the-original-rebellious-ager-diane-keaton",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-original-rebellious-ager-diane-keaton.png"
       }
     },
     {
@@ -1922,7 +1951,7 @@
         "canonical": "/blog/a-rebellious-aging-guide-to-dressing-like-you-mean-it",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/a-rebellious-aging-guide-to-dressing-like-you-mean-it.png"
       }
     },
     {
@@ -1943,11 +1972,11 @@
       "issues": [],
       "metadata": {
         "title": "When the Voice Gets Loud",
-        "description": "Limiting beliefs shout loudly at any age—learn how to move before fear freezes you, borrow courage from Brene Brown and Mel Robbins, and choose new…",
+        "description": "Limiting beliefs get loud at any age; learn how to move before fear freezes you, borrow courage, and choose thoughts that serve you.",
         "canonical": "/blog/when-the-voice-gets-loud-limiting-beliefs",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/when-the-voice-gets-loud-limiting-beliefs.png"
       }
     },
     {
@@ -1972,7 +2001,7 @@
         "canonical": "/blog/beginning-again-gentle-reminder-year-ahead",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/beginning-again-gentle-reminder-year-ahead.png"
       }
     },
     {
@@ -1997,7 +2026,7 @@
         "canonical": "/blog/meet-enzo-collaboration-across-generations",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/meet-enzo-collaboration-across-generations.png"
       }
     },
     {
@@ -2022,7 +2051,7 @@
         "canonical": "/blog/protein-panic-are-we-really-not-getting-enough",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/protein-panic-are-we-really-not-getting-enough.png"
       }
     },
     {
@@ -2047,7 +2076,7 @@
         "canonical": "/blog/unapologetic-style-2026-stop-asking-permission",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/unapologetic-style-2026-stop-asking-permission.png"
       }
     },
     {
@@ -2072,7 +2101,7 @@
         "canonical": "/blog/i-dont-need-to-be-perfect-i-just-need-to-keep-going",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/i-dont-need-to-be-perfect-i-just-need-to-keep-going.png"
       }
     },
     {
@@ -2097,7 +2126,7 @@
         "canonical": "/blog/thrifting-as-a-quiet-act-of-rebellion",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/thrifting-as-a-quiet-act-of-rebellion.png"
       }
     },
     {
@@ -2122,7 +2151,7 @@
         "canonical": "/blog/aging-myths-self-doubt-oatmeal-lessons",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/aging-myths-self-doubt-oatmeal-lessons.png"
       }
     },
     {
@@ -2147,7 +2176,7 @@
         "canonical": "/blog/what-happens-to-vegetables-after-harvest",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-happens-to-vegetables-after-harvest.png"
       }
     },
     {
@@ -2172,7 +2201,7 @@
         "canonical": "/blog/prime-not-past-it-refuse-invisibility",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/prime-not-past-it-refuse-invisibility.png"
       }
     },
     {
@@ -2192,12 +2221,12 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Livelong Women’s Conference Reflection",
+        "title": "What Suz Learned at the Livelong Women’s Conference",
         "description": "Suz reflects on the Livelong Women’s Conference, source-vetting, movement, food, connection, and becoming CEO of your own health.",
         "canonical": "/blog/what-stayed-with-me-after-livelong-womens-conference",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-stayed-with-me-after-livelong-womens-conference.png"
       }
     },
     {
@@ -2222,7 +2251,7 @@
         "canonical": "/blog/fashion-vs-style-at-this-stage-of-life",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/fashion-vs-style-at-this-stage-of-life.png"
       }
     },
     {
@@ -2242,12 +2271,12 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "What Even Is My Style Anymore?",
+        "title": "How to Rediscover Your Personal Style After 55 in 5 Steps",
         "description": "Use Suz’s five-step style exercise to rediscover what feels authentic, energized, visible, and aligned at this stage of life.",
         "canonical": "/blog/what-even-is-my-style-anymore",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-even-is-my-style-anymore.png"
       }
     },
     {
@@ -2272,7 +2301,7 @@
         "canonical": "/blog/balance-is-a-practice-not-a-test",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/balance-is-a-practice-not-a-test.png"
       }
     },
     {
@@ -2292,12 +2321,12 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Retirement: Freedom or Identity Crisis?",
-        "description": "Suz explores retirement as emotional preparation, identity redesign, purpose, contribution, and one of life’s richest seasons.",
+        "title": "Who Am I After Retirement? Finding Purpose Beyond Work",
+        "description": "Who are you when your job no longer sets the pace? Suz shares the questions that helped her rethink routine, purpose and connection after retirement.",
         "canonical": "/blog/retirement-freedom-or-identity-crisis",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/retirement-freedom-or-identity-crisis.png"
       }
     },
     {
@@ -2322,7 +2351,7 @@
         "canonical": "/blog/the-cage-was-never-locked",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-cage-was-never-locked.png"
       }
     },
     {
@@ -2347,7 +2376,7 @@
         "canonical": "/blog/signs-you-are-beginning-to-uncage",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/signs-you-are-beginning-to-uncage.png"
       }
     },
     {
@@ -2372,7 +2401,7 @@
         "canonical": "/blog/an-uncaged-woman-is-not-always-comfortable",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/an-uncaged-woman-is-not-always-comfortable.png"
       }
     },
     {
@@ -2397,7 +2426,7 @@
         "canonical": "/blog/women-are-not-men",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/women-are-not-men.png"
       }
     },
     {
@@ -2422,7 +2451,7 @@
         "canonical": "/blog/the-accidental-blogger",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-accidental-blogger.png"
       }
     },
     {
@@ -2447,7 +2476,7 @@
         "canonical": "/blog/the-class-you-cannot-take",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-class-you-cannot-take.png"
       }
     },
     {
@@ -2472,7 +2501,7 @@
         "canonical": "/blog/the-superpower-i-did-not-know-i-had",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-superpower-i-did-not-know-i-had.png"
       }
     },
     {
@@ -2497,7 +2526,7 @@
         "canonical": "/blog/consistency-the-superpower-nobody-talks-about",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/consistency-the-superpower-nobody-talks-about.png"
       }
     },
     {
@@ -2518,11 +2547,11 @@
       "issues": [],
       "metadata": {
         "title": "What If Superpowers Are Real?",
-        "description": "Suz reflects on human superpowers, why natural gifts are easy to overlook, and how noticing them can help us honor and share what makes us uniquely useful.",
+        "description": "Suz reflects on human superpowers, why natural gifts are easy to overlook, and how noticing them can help us honor and share what makes us unique.",
         "canonical": "/blog/what-if-superpowers-are-real",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-if-superpowers-are-real.png"
       }
     },
     {
@@ -2543,11 +2572,11 @@
       "issues": [],
       "metadata": {
         "title": "How Do You Discover Your Superpower?",
-        "description": "Suz shares practical clues for discovering your superpower by noticing patterns, ease, lifelong roles, outside feedback, and the activities that energize…",
+        "description": "Suz shares practical clues for discovering your superpower by noticing patterns, ease, lifelong roles, outside feedback, and what energizes you.",
         "canonical": "/blog/how-do-you-discover-your-superpower",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/how-do-you-discover-your-superpower.png"
       }
     },
     {
@@ -2572,7 +2601,7 @@
         "canonical": "/blog/the-problem-with-superpowers",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-problem-with-superpowers.png"
       }
     },
     {
@@ -2597,7 +2626,7 @@
         "canonical": "/blog/do-superpowers-change",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/do-superpowers-change.png"
       }
     },
     {
@@ -2622,7 +2651,7 @@
         "canonical": "/blog/the-superpower-epilogue",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-superpower-epilogue.png"
       }
     },
     {
@@ -2647,7 +2676,7 @@
         "canonical": "/blog/is-being-ferociously-independent-a-good-thing",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/is-being-ferociously-independent-a-good-thing.png"
       }
     },
     {
@@ -2672,7 +2701,7 @@
         "canonical": "/blog/the-gift-i-almost-forgot-to-accept",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-gift-i-almost-forgot-to-accept.png"
       }
     },
     {
@@ -2697,7 +2726,7 @@
         "canonical": "/blog/the-day-my-ankles-stole-the-show",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-day-my-ankles-stole-the-show.png"
       }
     },
     {
@@ -2722,7 +2751,7 @@
         "canonical": "/blog/curiosity-is-the-courage-to-let-your-life-surprise-you",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/curiosity-is-the-courage-to-let-your-life-surprise-you.png"
       }
     },
     {
@@ -2747,7 +2776,7 @@
         "canonical": "/blog/the-power-of-the-pivot",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-power-of-the-pivot.png"
       }
     },
     {
@@ -2772,7 +2801,7 @@
         "canonical": "/blog/looking-back",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/looking-back.png"
       }
     },
     {
@@ -2797,7 +2826,7 @@
         "canonical": "/blog/when-science-finally-caught-up-with-my-birthdays",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/when-science-finally-caught-up-with-my-birthdays.png"
       }
     },
     {
@@ -2822,7 +2851,7 @@
         "canonical": "/blog/awareness-must-precede-action",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/awareness-must-precede-action.png"
       }
     },
     {
@@ -2847,7 +2876,7 @@
         "canonical": "/blog/five-seconds",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/five-seconds.png"
       }
     },
     {
@@ -2872,7 +2901,7 @@
         "canonical": "/blog/nobody-is-thinking-about-you-as-much-as-you-think-they-are",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/nobody-is-thinking-about-you-as-much-as-you-think-they-are.png"
       }
     },
     {
@@ -2897,7 +2926,7 @@
         "canonical": "/blog/and-just-like-that",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/and-just-like-that.png"
       }
     },
     {
@@ -2922,7 +2951,7 @@
         "canonical": "/blog/the-signature-that-started-talking",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-signature-that-started-talking.png"
       }
     },
     {
@@ -2947,7 +2976,7 @@
         "canonical": "/blog/nobody-applauds-the-roots",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/nobody-applauds-the-roots.png"
       }
     },
     {
@@ -2972,7 +3001,7 @@
         "canonical": "/blog/become-her-first",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/become-her-first.png"
       }
     },
     {
@@ -2997,7 +3026,7 @@
         "canonical": "/blog/awareness-is-the-work",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/awareness-is-the-work.png"
       }
     },
     {
@@ -3022,7 +3051,7 @@
         "canonical": "/blog/the-front-is-marketing-the-back-is-information",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-front-is-marketing-the-back-is-information.png"
       }
     },
     {
@@ -3047,7 +3076,7 @@
         "canonical": "/blog/the-ship-hasnt-sailed",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-ship-hasnt-sailed.png"
       }
     },
     {
@@ -3072,7 +3101,7 @@
         "canonical": "/blog/keep-the-truth-change-the-route",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/keep-the-truth-change-the-route.png"
       }
     },
     {
@@ -3097,7 +3126,7 @@
         "canonical": "/blog/when-the-door-cracks-open",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/when-the-door-cracks-open.png"
       }
     },
     {
@@ -3122,7 +3151,7 @@
         "canonical": "/blog/the-stories-we-tell-ourselves",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-stories-we-tell-ourselves.png"
       }
     },
     {
@@ -3147,7 +3176,7 @@
         "canonical": "/blog/you-are-still-holding-the-pen",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/you-are-still-holding-the-pen.png"
       }
     },
     {
@@ -3172,7 +3201,7 @@
         "canonical": "/blog/a-marker-beside-the-road",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/a-marker-beside-the-road.png"
       }
     },
     {
@@ -3193,11 +3222,11 @@
       "issues": [],
       "metadata": {
         "title": "Stuck is a Place, Not an Identity",
-        "description": "Suz reframes stuckness as a place, not an identity, with honest questions and one small step to begin again.",
+        "description": "Suz reframes feeling stuck as a place, not an identity, and offers honest questions plus one small step to press the restart button.",
         "canonical": "/blog/stuck-is-a-place-not-an-identity",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/stuck-is-a-place-not-an-identity.png"
       }
     },
     {
@@ -3222,7 +3251,7 @@
         "canonical": "/blog/hard-is-not-the-same-as-impossible",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/hard-is-not-the-same-as-impossible.png"
       }
     },
     {
@@ -3247,7 +3276,7 @@
         "canonical": "/blog/i-forgot-how-to-weekend",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/i-forgot-how-to-weekend.png"
       }
     },
     {
@@ -3272,7 +3301,7 @@
         "canonical": "/blog/the-power-of-doing-nothing",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-power-of-doing-nothing.png"
       }
     },
     {
@@ -3297,7 +3326,7 @@
         "canonical": "/blog/you-are-not-lost-you-are-between-identities",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/you-are-not-lost-you-are-between-identities.png"
       }
     },
     {
@@ -3322,7 +3351,7 @@
         "canonical": "/blog/dont-trip-over-what-is-behind-you",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/dont-trip-over-what-is-behind-you.png"
       }
     },
     {
@@ -3347,7 +3376,7 @@
         "canonical": "/blog/birthing-your-authentic-self",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/birthing-your-authentic-self.png"
       }
     },
     {
@@ -3372,7 +3401,7 @@
         "canonical": "/blog/failure-is-an-experience-not-an-identity",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/failure-is-an-experience-not-an-identity.png"
       }
     },
     {
@@ -3397,7 +3426,7 @@
         "canonical": "/blog/the-fence-has-a-gate",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-fence-has-a-gate.png"
       }
     },
     {
@@ -3422,7 +3451,7 @@
         "canonical": "/blog/a-boundary-is-not-an-argument",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/a-boundary-is-not-an-argument.png"
       }
     },
     {
@@ -3447,7 +3476,7 @@
         "canonical": "/blog/are-your-boundaries-protecting-your-peace-or-protecting-your-fear",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/are-your-boundaries-protecting-your-peace-or-protecting-your-fear.png"
       }
     },
     {
@@ -3472,7 +3501,7 @@
         "canonical": "/blog/enough-according-to-whom",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/enough-according-to-whom.png"
       }
     },
     {
@@ -3497,7 +3526,7 @@
         "canonical": "/blog/weekending-confusion",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/weekending-confusion.png"
       }
     },
     {
@@ -3522,7 +3551,7 @@
         "canonical": "/blog/the-power-of-keeping-quiet",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/the-power-of-keeping-quiet.png"
       }
     },
     {
@@ -3547,7 +3576,7 @@
         "canonical": "/blog/is-this-worth-sharing",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/is-this-worth-sharing.png"
       }
     },
     {
@@ -3572,7 +3601,7 @@
         "canonical": "/blog/why-does-my-no-need-a-footnote",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/why-does-my-no-need-a-footnote.png"
       }
     },
     {
@@ -3597,7 +3626,7 @@
         "canonical": "/blog/how-eating-plants-uncomplicated-my-life",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/how-eating-plants-uncomplicated-my-life.png"
       }
     },
     {
@@ -3622,7 +3651,7 @@
         "canonical": "/blog/am-i-listening-or-just-waiting-for-my-turn",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/am-i-listening-or-just-waiting-for-my-turn.png"
       }
     },
     {
@@ -3647,7 +3676,7 @@
         "canonical": "/blog/what-does-it-mean-to-be-authentic",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-does-it-mean-to-be-authentic.png"
       }
     },
     {
@@ -3672,7 +3701,7 @@
         "canonical": "/blog/is-longevity-having-a-misinformation-moment",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/is-longevity-having-a-misinformation-moment.png"
       }
     },
     {
@@ -3697,7 +3726,7 @@
         "canonical": "/blog/nobody-knows-they-are-taking-your-test",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/nobody-knows-they-are-taking-your-test.png"
       }
     },
     {
@@ -3722,7 +3751,7 @@
         "canonical": "/blog/a-little-rebellion-on-purpose",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/a-little-rebellion-on-purpose.png"
       }
     },
     {
@@ -3747,7 +3776,7 @@
         "canonical": "/blog/5-classy-ways-to-rebel-against-aging",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/5-classy-ways-to-rebel-against-aging.png"
       }
     },
     {
@@ -3772,7 +3801,7 @@
         "canonical": "/blog/just-because-we-can-create-it-should-we-eat-it",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/just-because-we-can-create-it-should-we-eat-it.png"
       }
     },
     {
@@ -3797,7 +3826,7 @@
         "canonical": "/blog/this-time-next-year",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/this-time-next-year.png"
       }
     },
     {
@@ -3822,7 +3851,7 @@
         "canonical": "/blog/what-i-am-taking-with-me",
         "ogType": "article",
         "noindex": false,
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/notes/what-i-am-taking-with-me.png"
       }
     },
     {
@@ -3933,8 +3962,8 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "3-2-1 Salad Dressing",
-        "description": "A simple and delicious oil-free salad dressing by Jane and Anne Esselstyn.",
+        "title": "Oil-Free 3-2-1 Salad Dressing with Balsamic & Dijon",
+        "description": "Shake up three parts balsamic vinegar, two parts Dijon mustard and one part maple syrup. That’s it. Three ingredients, two minutes and no oil.",
         "canonical": "/recipes/3-2-1-salad-dressing",
         "ogType": "website",
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
@@ -3979,8 +4008,8 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Lo Mein Noodle Sauce",
-        "description": "A healthy version of lo mein sauce with toasted sesame seeds and walnuts, perfect with brown rice noodles.",
+        "title": "Oil-Free Lo Mein Noodle Sauce with Sesame & Walnuts",
+        "description": "Blend toasted sesame seeds, walnuts, tamari and ginger into a creamy, oil-free lo mein sauce in 10 minutes. Suz serves it with brown rice noodles.",
         "canonical": "/recipes/lo-mein-noodle-sauce",
         "ogType": "website",
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
@@ -4025,7 +4054,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Hummus",
+        "title": "Creamy Hummus with Aquafaba and Tahini",
         "description": "A classic hummus recipe with chickpeas, tahini, and aquafaba for the perfect creamy texture.",
         "canonical": "/recipes/hummus",
         "ogType": "website",
@@ -4094,8 +4123,8 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Super Salad",
-        "description": "Dr. Esselstyn's favorite superfood salad with kale, Napa cabbage, and Jane's 3-2-1 dressing.",
+        "title": "Ann Esselstyn’s Kale & Napa Cabbage Super Salad",
+        "description": "Toss ribbons of kale and Napa cabbage with edamame, blueberries and Jane’s 3-2-1 dressing. Ann Esselstyn’s Super Salad serves four to six.",
         "canonical": "/recipes/super-salad",
         "ogType": "website",
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
@@ -4485,7 +4514,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Oil Free Hummus",
+        "title": "Oil-Free Hummus with Nutritional Yeast and Optional Cashews",
         "description": "A creamy, oil-free hummus made with chickpeas, tahini, and nutritional yeast for a healthy plant-based dip. The optional cashews add extra creaminess.",
         "canonical": "/recipes/oil-free-hummus",
         "ogType": "website",
@@ -4578,7 +4607,7 @@
       "issues": [],
       "metadata": {
         "title": "Suz's Plant-Based Starter (Free PDF)",
-        "description": "Suz's one-page plant-based starter: the books, documentaries, and free guides she recommends, plus her plant-strong poem — made to print and stick on…",
+        "description": "Suz's four-page plant-based starter: the books, documentaries, and free guides she recommends, plus her plant-strong poem — made to print and stick on…",
         "canonical": "/guides/suz-plant-based-starter",
         "ogType": "article",
         "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
