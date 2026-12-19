@@ -119,3 +119,31 @@ describe('blog publish schedule', () => {
     expect(isBlogPostVisible('4/2026', { env: productionEnv, now: today })).toBe(true);
   });
 });
+
+describe('blog publish schedule formatter reuse', () => {
+  it('returns the same Pacific midnight instants when dates are checked repeatedly and interleaved', () => {
+    const expected: Array<[string, string | undefined]> = [
+      ['11/10/2026', '2026-11-10T08:00:00.000Z'], // PST
+      ['7/1/2026', '2026-07-01T07:00:00.000Z'], // PDT
+      ['3/8/2026', '2026-03-08T08:00:00.000Z'], // DST starts later that day
+      ['11/1/2026', '2026-11-01T07:00:00.000Z'], // DST ends later that day
+      ['4/2026', undefined], // month-only archive date
+    ];
+    for (let round = 0; round < 3; round += 1) {
+      for (const [date, iso] of expected) {
+        expect(getBlogPublishInstant(date)?.toISOString(), date).toBe(iso);
+      }
+    }
+  });
+
+  it('keeps the production visibility boundary exact across repeated checks', () => {
+    const justBefore = new Date('2026-07-01T06:59:59.000Z');
+    const atInstant = new Date('2026-07-01T07:00:00.000Z');
+    for (let round = 0; round < 3; round += 1) {
+      expect(isBlogPostVisible('7/1/2026', { env: productionEnv, now: justBefore })).toBe(false);
+      expect(isBlogPostVisible('11/10/2026', { env: productionEnv, now: justBefore })).toBe(false);
+      expect(isBlogPostVisible('7/1/2026', { env: productionEnv, now: atInstant })).toBe(true);
+      expect(isBlogPostVisible('11/10/2026', { env: productionEnv, now: atInstant })).toBe(false);
+    }
+  });
+});
