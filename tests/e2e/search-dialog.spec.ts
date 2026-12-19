@@ -47,3 +47,35 @@ test('typing and keyboard navigation work while the palette index is loading', a
   await expect(page).toHaveURL(/\/recipes\/?$/);
   expect(errors).toEqual([]);
 });
+
+test('new searches keep the highlighted result in view on short screens', async ({ page }) => {
+  await page.setViewportSize({ width: 640, height: 320 });
+  await page.goto('/blog');
+  await page.getByRole('button', { name: 'Open search' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Search Rebellious Aging' });
+  const input = dialog.getByRole('combobox');
+  const first = dialog.getByRole('option').first();
+  await expect(first).toBeVisible();
+
+  await input.fill('plant');
+  await expect(first).toContainText(/plant/i);
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(first).toBeInViewport({ ratio: 1 });
+  await input.press('ArrowDown');
+  await expect(dialog.getByRole('option').nth(1)).toBeInViewport({ ratio: 1 });
+
+  await dialog.getByRole('button', { name: 'Recipes', exact: true }).click();
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await input.press('ArrowDown');
+  await dialog.getByRole('button', { name: 'All', exact: true }).click();
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(first).toBeInViewport({ ratio: 1 });
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await input.fill('style');
+  await expect(first).toContainText(/style/i);
+  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(first).toBeInViewport({ ratio: 1 });
+  await dialog.getByRole('button', { name: 'Close search' }).click();
+  await expect(dialog).toBeHidden();
+});

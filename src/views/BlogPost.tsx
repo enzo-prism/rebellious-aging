@@ -127,16 +127,15 @@ const BlogPost = ({ postId }: BlogPostProps) => {
   return withSeo(
     <div className="min-h-screen bg-background px-4 py-12 max-w-3xl mx-auto">
       <PageBreadcrumbs items={[{ name: "Blog", path: "/blog" }, { name: pageTitle, path: canonicalPath }]} />
-      <Link href="/blog" className="text-sm hover:underline mb-8 inline-block">← Back to Blog</Link>
-
-      <PageTopUtilityRow>
+      <PageTopUtilityRow className="flex-wrap justify-between gap-2">
+        <Link href="/blog" className="inline-flex min-h-11 items-center text-sm hover:underline">← Back to Blog</Link>
         <PageShareButton />
       </PageTopUtilityRow>
 
       {isGated ? (
         <BlogPasswordGate releaseLabel={getBlogReleaseLabel(currentPost)}>{postBody}</BlogPasswordGate>
       ) : (
-        <article>{postBody}</article>
+        <article className="[&>h1]:break-words max-[380px]:[&>h1]:text-3xl">{postBody}</article>
       )}
     </div>
   );

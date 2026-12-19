@@ -18,8 +18,8 @@ interface GallerySectionProps {
 
 const GallerySection: React.FC<GallerySectionProps> = ({ content }) => {
   const [api, setApi] = React.useState<CarouselApi>();
-  const [current, setCurrent] = React.useState(0);
-  const [count, setCount] = React.useState(0);
+  const [current, setCurrent] = React.useState(1);
+  const count = content.galleryImages.length;
   const [requestedImages, setRequestedImages] = React.useState<Set<number>>(new Set([0]));
 
   React.useEffect(() => {
@@ -29,7 +29,6 @@ const GallerySection: React.FC<GallerySectionProps> = ({ content }) => {
 
     const handleSelect = () => {
       const selectedIndex = api.selectedScrollSnap();
-      setCount(api.scrollSnapList().length);
       setCurrent(selectedIndex + 1);
       setRequestedImages((requested) => {
         if (requested.has(selectedIndex)) {
@@ -51,12 +50,13 @@ const GallerySection: React.FC<GallerySectionProps> = ({ content }) => {
     <section className="py-16">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold mb-12 text-center">
-            gallery
+          <h2 className="text-3xl font-bold mb-8 text-center">
+            Gallery
           </h2>
           <div className="relative">
-            <Carousel 
-              className="w-full" 
+            <Carousel
+              aria-label="Gallery"
+              className="w-full"
               setApi={setApi}
               opts={{
                 align: "center",
@@ -95,39 +95,30 @@ const GallerySection: React.FC<GallerySectionProps> = ({ content }) => {
                   </CarouselItem>
                 ))}
               </CarouselContent>
-              
-              {/* Navigation buttons */}
-              <CarouselPrevious className="left-4 h-10 w-10 bg-white/90 hover:bg-white border-2 shadow-lg" />
-              <CarouselNext className="right-4 h-10 w-10 bg-white/90 hover:bg-white border-2 shadow-lg" />
-            </Carousel>
 
-            {/* Dot indicators */}
-            <div className="flex justify-center mt-8 space-x-2">
-              {content.galleryImages.map((_, index) => (
-                <button
-                  key={index}
-                  className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                    current - 1 === index
-                      ? 'bg-teal w-6'
-                      : 'bg-gray-300 hover:bg-gray-400'
-                  }`}
-                  aria-label={`Go to gallery image ${index + 1}`}
-                  aria-pressed={current - 1 === index}
-                  onClick={() => {
-                    if (api) {
-                      api.scrollTo(index);
-                    }
-                  }}
-                />
-              ))}
-            </div>
-
-            {/* Current image indicator */}
-            <div className="flex justify-center mt-4">
-              <span className="text-gray-500 text-sm">
+              <div className="mt-4 flex items-center justify-center gap-2">
+                <CarouselPrevious className="static h-11 w-11 translate-y-0 border-teal/30 text-teal" />
+                {content.galleryImages.map((image, index) => (
+                  <button
+                    key={image.src}
+                    type="button"
+                    className="group flex h-11 w-11 items-center justify-center rounded-full focus-visible:outline-teal"
+                    aria-label={`Go to gallery image ${index + 1}`}
+                    aria-pressed={current === index + 1}
+                    onClick={() => api?.scrollTo(index)}
+                  >
+                    <span className={`h-2 rounded-full transition-colors ${current === index + 1
+                      ? 'w-6 bg-teal'
+                      : 'w-2 bg-gray-500 group-hover:bg-teal'
+                    }`} />
+                  </button>
+                ))}
+                <CarouselNext className="static h-11 w-11 translate-y-0 border-teal/30 text-teal" />
+              </div>
+              <p role="status" className="mt-1 text-center text-sm text-gray-600">
                 {current} of {count}
-              </span>
-            </div>
+              </p>
+            </Carousel>
           </div>
         </div>
       </div>

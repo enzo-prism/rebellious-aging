@@ -19,12 +19,12 @@ const Team = () => {
         />
       )}
       {/* Hero Section */}
-      <section className="px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-40">
+      <section className="px-4 sm:px-6 lg:px-8 pb-12 pt-6 sm:pb-16 sm:pt-10 lg:pb-20">
         <div className="max-w-4xl mx-auto text-center">
           <PageTopUtilityRow className="mb-8">
             <PageShareButton />
           </PageTopUtilityRow>
-          <h1 className="text-6xl sm:text-7xl lg:text-8xl font-extralight tracking-wide mb-8 text-foreground">
+          <h1 className="mb-4 text-4xl font-bold tracking-tight text-foreground md:text-5xl">
             Team
           </h1>
           <p className="text-lg text-gray-700">Meet the photographers behind Rebellious Aging and <Link href="/our-story#suz" className="text-teal underline">get to know Suz</Link>.</p>
@@ -32,9 +32,9 @@ const Team = () => {
       </section>
       
       {/* Team Members Section */}
-      <section className="px-4 sm:px-6 lg:px-8 pb-24 sm:pb-32">
+      <section className="px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16 lg:pb-20">
         <div className="max-w-5xl mx-auto">
-          <div className="grid gap-16 lg:gap-24 md:grid-cols-2">
+          <div className="grid gap-10 md:grid-cols-2 md:gap-16">
             
             {/* Photographer */}
             <div className="text-center space-y-6">

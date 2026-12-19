@@ -7,6 +7,7 @@ import Link from 'next/link';
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
 import PageTopUtilityRow from '@/components/share/PageTopUtilityRow';
+import { siteMetadata } from '@/lib/siteMetadata';
 import { trustedVoiceEndorsements } from '@/data/endorsements';
 import { getSeoRouteByPath } from '@/data/seoRoutes';
 
@@ -143,9 +144,11 @@ const Movement = () => {
               <div className="order-1 lg:order-2 w-full animate-slide-right">
                 <div className="rounded-xl overflow-hidden shadow-lg mx-auto max-w-md lg:max-w-none transition-transform duration-700 hover:scale-105">
                   <img
-                    src="https://i.imgur.com/p1YPvQo.jpg"
-                    alt="Suz smiling confidently, embodying the Rebellious Aging lifestyle"
-                    className="w-full h-auto object-cover aspect-square sm:aspect-[4/5] lg:aspect-auto lg:h-full"
+                    src={siteMetadata.author.image}
+                    alt="Suz smiling and holding a book about vegetables"
+                    width={1206}
+                    height={1905}
+                    className="h-auto w-full"
                     loading="lazy"
                     decoding="async"
                   />

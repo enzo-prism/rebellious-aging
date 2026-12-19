@@ -140,7 +140,7 @@ const RecipesForBetterSummer = () => {
         />
       )}
 
-      <section className="border-b border-teal/10 bg-white px-4 pb-14 pt-28 sm:pb-16">
+      <section className="border-b border-teal/10 bg-white px-4 pb-14 pt-6 sm:pb-16 sm:pt-10">
         <div className="mx-auto max-w-6xl">
           <PageTopUtilityRow>
             <PageShareButton />

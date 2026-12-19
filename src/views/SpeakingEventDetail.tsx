@@ -43,13 +43,12 @@ const SpeakingEventDetail = ({ event }: SpeakingEventDetailProps) => {
       <section className="relative overflow-hidden border-b border-teal/10 bg-[#f8f3ea]">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(20,184,166,0.12),transparent_36%),radial-gradient(circle_at_80%_20%,rgba(251,146,60,0.14),transparent_34%)]" />
         <div className="container mx-auto px-4">
-          <div className="mx-auto max-w-6xl pb-10 pt-24 md:pb-12 md:pt-28 lg:pb-16 lg:pt-32">
-            <Link href="/speaking-events" className="inline-flex items-center gap-2 text-sm font-medium text-teal hover:underline">
-              <ArrowLeft className="h-4 w-4" />
-              Back to speaking events
-            </Link>
-
-            <PageTopUtilityRow className="mt-6">
+          <div className="mx-auto max-w-6xl pb-10 pt-6 md:pb-12 md:pt-10 lg:pb-16">
+            <PageTopUtilityRow className="flex-wrap justify-between gap-2">
+              <Link href="/speaking-events" className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-teal hover:underline">
+                <ArrowLeft className="h-4 w-4" />
+                Back to speaking events
+              </Link>
               <PageShareButton />
             </PageTopUtilityRow>
 

@@ -22,15 +22,15 @@ import { HeroPhotoDressing, HeroSnow, HeroWreath, JoyBand, LightsGarland, Season
 import { HeroStrand, HeroWrapUp } from '@/components/seasonal/SeasonalClient';
 
 const heroImages = [
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg',
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png', position: 'center 12%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png', position: 'center top' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png', position: 'center 30%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg', position: 'center 78%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg', position: 'center bottom' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg', position: '45% center' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg', position: '58% center' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg', position: 'center 30%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg', position: 'center 48%' },
 ] as const;
 
 const HERO_IMAGE_WIDTHS = [480, 768, 1080] as const;
@@ -110,7 +110,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
             <Carousel setApi={setApi} aria-label="Life with Suz" opts={{ align: 'start', loop: true }}>
               <div className="relative overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
                 <CarouselContent className="ml-0">
-                  {heroImages.map((src, index) => (
+                  {heroImages.map(({ src, position }, index) => (
                     <CarouselItem key={src} className="basis-full pl-0">
                       <AspectRatio ratio={1} className="overflow-hidden bg-stone-100">
                         {requestedImages.has(index) && (
@@ -120,7 +120,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
                             sizes="(min-width: 1280px) 608px, (min-width: 1024px) 50vw, (min-width: 640px) 672px, calc(100vw - 2rem)"
                             alt={`Vibrant aging lifestyle ${index + 1}`}
                             className="h-full w-full object-cover"
-                            style={{ objectPosition: 'center 30%' }}
+                            style={{ objectPosition: position }}
                             width={768}
                             height={768}
                             loading={index === 0 ? 'eager' : 'lazy'}

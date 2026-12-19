@@ -130,7 +130,7 @@ const DrSeussPage = () => {
       <section className="relative overflow-hidden border-b border-teal/10 bg-[#f7f1e6]">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(20,184,166,0.12),transparent_38%),radial-gradient(circle_at_80%_20%,rgba(251,146,60,0.14),transparent_34%)]" />
         <div className="container mx-auto px-4">
-          <div className="mx-auto max-w-6xl pb-10 pt-24 md:pb-12 md:pt-28 lg:pb-16 lg:pt-32">
+          <div className="mx-auto max-w-6xl pb-10 pt-6 md:pb-12 md:pt-10 lg:pb-16">
             <PageTopUtilityRow>
               <PageShareButton />
             </PageTopUtilityRow>

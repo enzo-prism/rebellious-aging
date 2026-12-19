@@ -25,11 +25,13 @@ interface CommandDialogProps extends DialogProps {
   contentClassName?: string;
   hideCloseButton?: boolean;
   shouldFilter?: boolean;
+  value?: string;
+  onValueChange?: (value: string) => void;
   onOpenAutoFocus?: React.ComponentPropsWithoutRef<typeof DialogContent>["onOpenAutoFocus"];
   onCloseAutoFocus?: React.ComponentPropsWithoutRef<typeof DialogContent>["onCloseAutoFocus"];
 }
 
-const CommandDialog = ({ children, contentClassName, hideCloseButton, shouldFilter, onOpenAutoFocus, onCloseAutoFocus, ...props }: CommandDialogProps) => {
+const CommandDialog = ({ children, contentClassName, hideCloseButton, shouldFilter, value, onValueChange, onOpenAutoFocus, onCloseAutoFocus, ...props }: CommandDialogProps) => {
   return (
     <Dialog {...props}>
       <DialogContent
@@ -38,7 +40,11 @@ const CommandDialog = ({ children, contentClassName, hideCloseButton, shouldFilt
         onOpenAutoFocus={onOpenAutoFocus}
         onCloseAutoFocus={onCloseAutoFocus}
       >
-        <Command shouldFilter={shouldFilter} className="min-h-0 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-3 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5">
+        <Command
+          shouldFilter={shouldFilter}
+          value={value}
+          onValueChange={onValueChange}
+          className="min-h-0 [&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted-foreground [&_[cmdk-group]:not([hidden])_~[cmdk-group]]:pt-0 [&_[cmdk-group]]:px-2 [&_[cmdk-input-wrapper]_svg]:h-5 [&_[cmdk-input-wrapper]_svg]:w-5 [&_[cmdk-input]]:h-12 [&_[cmdk-item]]:px-2 [&_[cmdk-item]]:py-3 [&_[cmdk-item]_svg]:h-5 [&_[cmdk-item]_svg]:w-5">
           {children}
         </Command>
       </DialogContent>

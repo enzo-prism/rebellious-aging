@@ -39,7 +39,7 @@ const Attribution = ({ comment, featured = false }: { comment: WallOfLoveComment
       />
     </span>
     <span className="min-w-0">
-      <span className={cn('block break-words font-semibold', featured ? 'text-white' : 'text-gray-900')}>
+      <span className={cn('block [overflow-wrap:anywhere] font-semibold max-[359px]:text-sm', featured ? 'text-white' : 'text-gray-900')}>
         {comment.name}
       </span>
       <span className={cn('block text-sm', featured ? 'text-white/90' : 'text-gray-600')}>
@@ -72,7 +72,7 @@ const WallOfLoveSection = () => {
           </p>
         </div>
 
-        <div className="grid gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
           <figure className="relative flex flex-col overflow-hidden rounded-3xl bg-teal p-6 text-white shadow-sm sm:p-8 md:col-span-2 lg:col-span-1 lg:row-span-2">
             <Quote
               aria-hidden="true"
@@ -92,7 +92,7 @@ const WallOfLoveSection = () => {
             <figure
               key={comment.id}
               className={cn(
-                'flex flex-col rounded-3xl border border-coral/10 bg-white p-6 shadow-sm',
+                'flex flex-col rounded-3xl border border-coral/10 bg-white p-6 shadow-sm max-[359px]:px-4',
                 // Phones show the featured quote plus two; the rest appear from the tablet layout up.
                 index >= 2 && 'hidden md:flex'
               )}

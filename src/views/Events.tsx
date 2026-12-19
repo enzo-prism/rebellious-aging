@@ -223,12 +223,12 @@ const Events = () => {
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-6xl space-y-8">
           {/* Hero */}
-          <section className="rounded-[2rem] border border-teal/20 bg-white/90 px-6 py-8 shadow-sm md:px-10 md:py-12">
+          <section className="rounded-[2rem] border border-teal/20 bg-white/90 px-4 py-8 shadow-sm sm:px-6 md:px-10 md:py-12">
             <PageTopUtilityRow>
               <PageShareButton />
             </PageTopUtilityRow>
 
-            <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <div className="space-y-5">
                 <div className="inline-flex items-center gap-2 rounded-full border border-coral/20 bg-coral/10 px-4 py-2 text-sm font-semibold text-coral">
                   <Video className="h-4 w-4" />
@@ -245,7 +245,7 @@ const Events = () => {
                 </div>
               </div>
 
-              <div className="rounded-[2rem] border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-6">
+              <div className="rounded-[2rem] border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-4 sm:p-6">
                 <div className="flex items-center gap-3">
                   <FacebookLogoMark size="md" />
                   <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#0548b8]">Members only</p>
@@ -254,7 +254,7 @@ const Events = () => {
                   These calls are free, but they happen inside our private Facebook group — that is where the Zoom link
                   is posted. Join the circle and you are in.
                 </p>
-                <FacebookGroupButton variant="primary" size="lg" className="mt-5 w-full">
+                <FacebookGroupButton variant="primary" size="lg" className="mt-5 w-full px-3 sm:px-6">
                   Join the Facebook Group
                 </FacebookGroupButton>
               </div>

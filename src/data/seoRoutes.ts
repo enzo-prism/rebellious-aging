@@ -1,3 +1,4 @@
+import { siteMetadata } from '../lib/siteMetadata';
 import { plantBasedTalk } from './plantBasedTalk';
 
 export interface SeoRouteConfig {
@@ -19,7 +20,7 @@ export const seoRoutes: SeoRouteConfig[] = [
   {
     path: '/our-story',
     title: 'Meet Suz & the Rebellious Aging Story',
-    image: 'https://i.imgur.com/p1YPvQo.jpg',
+    image: siteMetadata.author.image,
     description:
       'Meet Suzanne “Suz” Meinhardt, founder of Rebellious Aging. Read her story, from a vintage poster to a community of women living boldly after 55.',
   },

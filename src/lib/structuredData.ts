@@ -193,7 +193,7 @@ export const buildPersonJsonLd = () => ({
   '@id': siteMetadata.author.id,
   name: siteMetadata.author.name,
   alternateName: siteMetadata.author.nickname,
-  image: siteMetadata.author.image,
+  image: resolveAbsoluteUrl(siteMetadata.author.image),
   sameAs: [SUBSTACK_URL],
   url: resolveAbsoluteUrl(siteMetadata.author.path),
   description: 'Founder of Rebellious Aging, writer, and life and success coach sharing her experience of confidence, personal style, gratitude, and plant-based living with women.',

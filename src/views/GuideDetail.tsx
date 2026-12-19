@@ -61,17 +61,18 @@ const GuideDetail = ({ slug }: GuideDetailProps) => {
       <Seo jsonLd={jsonLd} />
 
       <div className="mx-auto max-w-4xl space-y-10">
-        <Link
-          href="/guides"
-          className="inline-block text-sm hover:underline focus-visible:underline focus-visible:outline-none"
-        >
-          ← Back to Free Guides
-        </Link>
-
-      <PageBreadcrumbs items={[{ name: "Free Guides", path: "/guides" }, { name: guide.title, path: canonicalPath }]} />
-        <PageTopUtilityRow className="-mt-4">
-          <PageShareButton />
-        </PageTopUtilityRow>
+        <div>
+          <PageBreadcrumbs items={[{ name: "Free Guides", path: "/guides" }, { name: guide.title, path: canonicalPath }]} />
+          <PageTopUtilityRow className="mb-0 flex-wrap justify-between gap-2 sm:mb-0">
+            <Link
+              href="/guides"
+              className="inline-flex min-h-11 items-center text-sm hover:underline focus-visible:underline focus-visible:outline-none"
+            >
+              ← Back to Free Guides
+            </Link>
+            <PageShareButton />
+          </PageTopUtilityRow>
+        </div>
 
         {/* Hero */}
         <div className="space-y-5">
