@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16T18:22:39.782Z",
+  "generatedAt": "2026-12-25T23:52:21.562Z",
   "checks": [
     {
       "name": "sitemap",
       "ok": true,
-      "details": "186 sitemap URLs generated on the canonical host."
+      "details": "187 sitemap URLs generated on the canonical host."
     },
     {
       "name": "llms",
@@ -14,12 +14,12 @@
     {
       "name": "sitemap-coverage",
       "ok": true,
-      "details": "Sitemap covers 186 expected routes."
+      "details": "Sitemap covers 187 expected routes."
     },
     {
       "name": "search-index",
       "ok": true,
-      "details": "205 search index records generated."
+      "details": "206 search index records generated."
     },
     {
       "name": "seo-route-metadata",
@@ -29,7 +29,7 @@
     {
       "name": "seo-route-audit",
       "ok": true,
-      "details": "188 routes verified with complete metadata and all 186 expected routes covered."
+      "details": "189 routes verified with complete metadata and all 187 expected routes covered."
     },
     {
       "name": "target-blank-rel",

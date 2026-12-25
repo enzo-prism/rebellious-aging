@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T16:33:29.793Z",
-  "totalRoutes": 188,
-  "validRoutes": 188,
+  "generatedAt": "2026-12-25T23:52:21.194Z",
+  "totalRoutes": 189,
+  "validRoutes": 189,
   "failedRoutes": 0,
   "records": [
     {
@@ -3852,6 +3852,31 @@
         "ogType": "article",
         "noindex": false,
         "image": "/notes/what-i-am-taking-with-me.png"
+      }
+    },
+    {
+      "path": "/blog/give-your-dream-a-january",
+      "source": "blog",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "canonical",
+        "title",
+        "description",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Give Your Dream a January",
+        "description": "Pick one thing to make room for, and start there.",
+        "canonical": "/blog/give-your-dream-a-january",
+        "ogType": "article",
+        "noindex": false,
+        "image": "/notes/give-your-dream-a-january.png"
       }
     },
     {

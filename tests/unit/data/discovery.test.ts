@@ -7,8 +7,8 @@ import { FACEBOOK_GROUP_URL, SUBSTACK_URL } from '@/lib/constants';
 
 describe('Content discovery', () => {
   it('pairs every current essay with two distinct, related public articles', () => {
-    const context = { env: { VERCEL_ENV: 'production' }, now: new Date('2026-12-16T20:00:00Z') };
-    for (const post of getPublicBlogPosts(context).filter(item => item.blogNumber <= 126)) {
+    const context = { env: { VERCEL_ENV: 'production' }, now: new Date('2026-12-25T20:00:00Z') };
+    for (const post of getPublicBlogPosts(context).filter(item => item.blogNumber <= 127)) {
       const related = readingPath(post.blogNumber, context)?.posts ?? [];
       expect(new Set([post.id, ...related.map(item => item.id)]).size, post.id).toBe(3);
       expect(getBlogShareImage(post)).toBe(`/notes/${post.id}.png`);

@@ -12,7 +12,7 @@ const seasonOf = (page: Page) => page.evaluate(() => document.documentElement.ge
 test.describe('Seasonal layer', () => {
   test('previews on the homepage without shifting layout or widening the page', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    await page.goto('/?season=christmas');
+    await page.goto('/?season=christmas&phase=advent');
     expect(await seasonOf(page)).toBe('christmas');
 
     await expect(page.locator('.ra-when-advent')).toBeVisible();
