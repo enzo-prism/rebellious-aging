@@ -142,21 +142,21 @@ export const guides: Guide[] = [
     author: 'Suz',
     eyebrow: 'Free download · From Suz',
     summary:
-      "Suz's one-page plant-based starter: the books, documentaries, and free guides she recommends, plus her plant-strong poem — made to print and stick on your fridge.",
+      "Suz's four-page plant-based starter: the books, documentaries, and free guides she recommends, plus her plant-strong poem — made to print and stick on your fridge.",
     intro:
-      'A one-page handout from Suz that gathers everything in one place — the books and documentaries she recommends, links to the free Esselstyn and Campbell guides above, her plant-strong poem, and the words she keeps close. Made to print and stick on your fridge.',
+      'A four-page handout from Suz that gathers everything in one place — the books and documentaries she recommends, links to the free Esselstyn and Campbell guides, her plant-strong poem, and the words she keeps close. Made to print and stick on your fridge.',
     whatsInside: [
       'Suz’s recommended books and documentaries',
       'Links to the free Esselstyn and Campbell guides',
       'Her plant-strong poem and the words she keeps close',
-      'A one-page format made to print and post on your fridge',
+      'A four-page format made to print and post on your fridge',
     ],
     whySuz:
-      'It is the cheat sheet Suz wishes she had at the beginning — one page that points you to everything else, so you never have to hunt for a link again.',
+      'It is the cheat sheet Suz wishes she had at the beginning — one place that points you to everything else, so you never have to hunt for a link again.',
     primaryUrl: '/resources/suz-plant-based-starter.pdf',
     primaryLabel: 'Download the PDF',
     external: false,
-    accessNote: 'Free · one-page PDF made to print',
+    accessNote: 'Free · four-page PDF made to print',
     icon: 'download',
     accent: 'coral',
     keywords: [

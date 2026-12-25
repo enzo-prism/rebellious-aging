@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { getBlogPostById, getBlogPostSeoTitle, getVisibleBlogPosts } from '../src/data/blogPosts';
+import { getBlogShareImage, getBlogPostSeoDescription, getBlogPostById, getBlogPostSeoTitle, getVisibleBlogPosts } from '../src/data/blogPosts';
 import { getBlogScheduleNow } from '../src/lib/blogSchedule';
 import { getGuideBySlug, getGuidePath, guides } from '../src/data/guides';
 import { seoRoutes } from '../src/data/seoRoutes';
@@ -115,8 +115,8 @@ const resolveBlogMeta = (postId: string): RouteMeta | undefined => {
     path: `/blog/${postId}`,
     canonical: `/blog/${postId}`,
     title: getBlogPostSeoTitle(post),
-    description: buildMetaDescription(post.seoDescription, post.excerpt),
-    image: defaultImage,
+    description: buildMetaDescription(getBlogPostSeoDescription(post), post.excerpt),
+    image: getBlogShareImage(post),
     ogType: 'article',
     noindex: post.gated === true,
   };
@@ -138,7 +138,7 @@ const resolveRecipeMeta = (slug: string): RouteMeta | undefined => {
   return {
     path: `/recipes/${slug}`,
     canonical: `/recipes/${slug}`,
-    title: recipe.title,
+    title: recipe.seoTitle ?? recipe.title,
     description: buildMetaDescription(recipe.description),
     image: recipe.image ?? defaultImage,
     ogType: 'website',
@@ -251,16 +251,6 @@ const resolveMeta = (path: string, source: RouteSource): RouteMeta | undefined =
 
   if (path.startsWith('/guides/')) {
     return resolveGuideMeta(path.replace('/guides/', ''));
-  }
-
-  if (path === '/') {
-    return {
-      path,
-      canonical: path,
-      title: new URL(siteMetadata.baseUrl).hostname,
-      description: 'Explore guidance for aging boldly and living vibrantly.',
-      image: defaultImage,
-    };
   }
 
   const staticMeta = resolveStaticMeta(path);

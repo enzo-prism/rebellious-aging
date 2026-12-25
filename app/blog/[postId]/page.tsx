@@ -7,6 +7,7 @@ import { buildMetaDescription } from '@/lib/seo';
 import { siteMetadata } from '@/lib/siteMetadata';
 import {
   getBlogPublishedDate,
+  getBlogShareImage,
   getBlogPostSeoDescription,
   getBlogPostSeoTitle,
   getBlogPostById,
@@ -36,7 +37,7 @@ const resolvePostMeta = (postId: string) => {
     canonical: path,
     title: getBlogPostSeoTitle(post),
     description: buildMetaDescription(getBlogPostSeoDescription(post), post.excerpt),
-    image: siteMetadata.defaultSocialImage,
+    image: getBlogShareImage(post),
     ogType: 'article' as const,
     publishedTime: getBlogPublishedDate(post),
     // Password-gated previews stay out of the search-engine index even though

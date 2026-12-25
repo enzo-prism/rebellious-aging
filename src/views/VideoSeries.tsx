@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { VideoCard } from '@/components/home/VideoCard';
 import { videoSeriesData, videoSeriesInfo } from '@/data/videoSeries';
 import ConnectCTA from '@/components/common/ConnectCTA';
@@ -31,6 +32,7 @@ const VideoSeries = () => {
           <p className="text-lg sm:text-xl text-muted-foreground font-light leading-relaxed max-w-3xl mx-auto">
             {videoSeriesInfo.description}
           </p>
+          <Link className="mt-4 inline-block text-teal underline" href="/video-series/plant-based-living">Watch Suz’s full talk on plant-based living</Link>
         </div>
       </section>
       

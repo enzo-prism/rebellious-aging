@@ -50,6 +50,10 @@ for (const url of urls) {
     }
     if (schema['@type'] === 'Article' && path.startsWith('/blog/')) {
       articleCount++;
+      const card = doc.querySelector('meta[property="og:image"]')?.content;
+      check(card === schema.image, path + ': article image differs from social preview');
+      if (card?.startsWith(base + '/notes/')) destinations.add(new URL(card).pathname);
+      check(schema.author.name === 'Suzanne Meinhardt', path + ': missing founder byline');
       check(Boolean(doc.querySelector('article')), `${path}: missing article landmark`);
       check(doc.querySelector('a[rel="author"]')?.getAttribute('href') === '/our-story#suz', `${path}: missing visible author link`);
       if (schema.datePublished) {
@@ -64,6 +68,10 @@ for (const url of urls) {
         const itemPath = new URL(item.url).pathname;
         check([...doc.querySelectorAll('main a[href]')].some((a) => a.getAttribute('href') === itemPath), path + ': collection item has no visible link: ' + itemPath);
       }
+    }
+    if (schema['@type'] === 'VideoObject') {
+      check(doc.querySelector('main iframe')?.src === schema.embedUrl, path + ': player missing from exported HTML');
+      check(schema.mainEntityOfPage === url, path + ': wrong watch URL');
     }
     if (schema['@type'] === 'Recipe') {
       check(schema.recipeIngredient.length > 0 && schema.recipeInstructions.length > 0, `${path}: empty recipe`);

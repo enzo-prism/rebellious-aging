@@ -16,7 +16,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Let's set the table for something deliciously different.
@@ -211,42 +210,42 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
 
         <div className="space-y-6 mb-16">
           <div>
-            <h3 className="font-semibold text-lg mb-2">Hard Work</h3>
+            <h2 className="font-semibold text-lg mb-2">Hard Work</h2>
             <p>Forget about luck, it is hard work.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Patience</h3>
+            <h2 className="font-semibold text-lg mb-2">Patience</h2>
             <p>If you lose patience you lose the battle.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Sacrifice</h3>
+            <h2 className="font-semibold text-lg mb-2">Sacrifice</h2>
             <p>If you do not sacrifice for what you want, what you want becomes the sacrifice.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Consistency</h3>
+            <h2 className="font-semibold text-lg mb-2">Consistency</h2>
             <p>Transforms average to extraordinary.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Discipline</h3>
+            <h2 className="font-semibold text-lg mb-2">Discipline</h2>
             <p>Motivation gets you going but discipline keeps you going.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Self Confidence</h3>
+            <h2 className="font-semibold text-lg mb-2">Self Confidence</h2>
             <p>It is not about whether others like you, it is that you know you will be fine if they do not like you.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Positive Attitude</h3>
+            <h2 className="font-semibold text-lg mb-2">Positive Attitude</h2>
             <p>You will not solve every problem, but you will irritate the naysayers.</p>
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-2">Focus</h3>
+            <h2 className="font-semibold text-lg mb-2">Focus</h2>
             <p>Keep your eyes on your goals not on your obstacles.</p>
           </div>
 
@@ -262,7 +261,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             The WFPB lifestyle is NOT a diet. It is a lifestyle which promotes better health, greater energy, and a deeper connection with the way humans chose to nourish themselves. It has been proven to be better for humans, the animals and the planet.
@@ -420,7 +418,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There was a time I dressed to impress. Now? I dress to express.</p>
 
@@ -466,7 +463,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-6 mb-16">
           <p>There was no grand epiphany. No milestone birthday. Just a bowl of wild blueberries.</p>
           <p>I eat at least two cups of these lovelies every day. I love them, possibly I'm addicted. I crave them. I believe they are part of the reason I have more energy in my 80s than I did in my 40s. They were my anti-aging secret weapon...or so I thought.</p>
@@ -487,7 +483,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Yesterday when Enzo and I were recording a video about the three pillars of Rebellious Aging, I blurted out, I must include a fourth pillar, gratitude. Enzo agreed and so of course a blog about gratitude must follow my outburst.</p>
 
@@ -537,7 +532,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             I came across an article in the{' '}
@@ -682,7 +676,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Who knew a shop window could deliver a life lesson? One early morning, glance, stopped me in my tracks and got me thinking about posture, presence, and how we carry ourselves through the years. A gentle nudge for all of us Rebels.</p>
 
@@ -747,7 +740,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Let's be honest. When you mention to other humans that you are eating mostly plants, the reactions range from curious to downright skeptical. The first question is usually about where do you get your protein? Followed by, isn't it expensive? Followed by the statement, Sounds like a lot of work.</p>
 
@@ -788,7 +780,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Let's get one thing straight. Those whispers in your head, ya know the ones saying you are too old, too late, not stylish enough, not smart enough, unhealthy, horribly out of shape, not ready, they are NOT the truth. (For those who are interested I will dive deeper into the science of who those sneaky voices belong to.) But for now let's go with this. They are old scripts. They are "hand me down" fears. Quite frankly, they are BORING! It is time to stop letting those outdated voices run the show.</p>
 
@@ -840,7 +831,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The voices that taunt us, saying things like you are too old, or you are not enough, or you'll fail, or they are going to laugh at you, are not a mystical curse.</p>
 
@@ -876,7 +866,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Let's be honest. When it comes to aging and fashion, society tends to hand us a beige cardigan and a pair of sensible shoes and whispers, "Please, just fade away". Gracefully, of course.</p>
 
@@ -916,7 +905,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Who says aging gracefully has to be slow and quiet? Not me. I believe in aging rebelliously. With a plate full of vibrant colors, flavors, and life giving nutrients. A WFPB lifestyle isn't just about "rabbit food." Instead it is a delicious rebellion against disease, fatigue, and mediocrity. And guess what? Science is on our side. Let's take a look at what the research says about eating plants and living brilliantly.</p>
 
@@ -957,7 +945,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Fashion legends like Coco Channel, Christian Dior, and Yves St Laurent gave the world timeless rules for elegance. As rebels we just give these rules a wink and twist them into something uniquely ours. We have lived long enough to know that style is more than clothes. Style is about attitude, confidence, and a refusal to fade quietly into the background.</p>
 
@@ -1028,7 +1015,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-6 mb-16">
           <div className="space-y-2">
             <p><strong>Dr. T Colin Campbell</strong></p>
@@ -1095,7 +1081,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The Summer of 2025 has been one long crash course in awkward situations. Some mine, some borrowed from others, but all pointing to one glaring truth, I NEED BOUNDARIES. Watching people I care about struggle to set them, and knowing my own anxiety as I tried and sometimes succeeded but more often than not I failed miserably, showed me just how messy and necessary this work really is. Then on my morning walk today, a thought hit me, what if boundaries are actually a love language? Rather than walls to shut people out, but bridges to keep love, respect and sanity flowing.</p>
           
@@ -1145,7 +1130,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Let's be honest, sugar is seductive. There is no upside to sugar.
@@ -1257,7 +1241,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Let's be honest: salt has been riding high on its reputation as the magic dust that makes food taste better. It's in shakers on your table, sprinkled across Instagram food shots, and dressed up as "Himalayan pink" or "sea harvested artisan crystals." Very fancy marketing, but let's cut through the hype, Salt is Salt. If you crave vitality, not sluggishness, it is time to ask the tough question, what's all that sprinkling doing to your sparkle?
@@ -1328,7 +1311,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Critical Thinking is the rebel's power move. It is the ability to pause, question, and separate truth from noise. So instead of blindly accepting what you are told, ask: What's the evidence? Who benefits if I believe this? That is where the freedom and sparkle live.
@@ -1381,7 +1363,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Did you know that more than HALF of the average American diet comes from ultra-processed food(UPF), (junk food?)</p>
 
@@ -1445,7 +1426,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Have you ever scrolled through your feed, half distracted, when a phrase suddenly leaps out and grabs you by the collar? That is what happened to me the other day with these four words, "If not now, when?"</p>
 
@@ -1507,7 +1487,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>If you have been following me for a while you know I refuse to age quietly. For me aging is intentional, aging is active, and if you let 'it', downright sparkly. Recently I stumbled on a conversation between journalist Paul Von Zielbauer and Colleen Murphy, author of How We Age. (How We Age on Amazon | Amazon.com® Official Site) Their exchange distilled the science of aging into practical, surprising and sometimes, myth busting tips. To me it felt like a roadmap for rebels who refuse to coast into their later years on autopilot.</p>
           
@@ -1636,7 +1615,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             There is something special about women coming together to share stories, laughter, and encouragement as we define what it means to age.
@@ -1710,7 +1688,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             As we age, exercise stops being about burning calories and becomes about building confidence, balance, and health span.
@@ -1773,7 +1750,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Some people want us to believe that after a certain age, women simply fade into the background. That attractiveness is a function of fertility. Wait a second!
@@ -1848,7 +1824,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Science is ever changing. That is what makes it so exciting—and also so confusing. Every week there seems to be
@@ -1901,7 +1876,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Every now and then an article comes along that clicks. When I read Farley Ledgerwood’s piece on aging gracefully, I
@@ -1993,7 +1967,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             We have long been told that if our waistlines expand, the culprit is willpower or personal discipline. A growing body
@@ -2054,7 +2027,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             We have all seen the headlines promising a “miracle weight loss diet” or a “magic fix.” But the truth? Most weight loss
@@ -2141,7 +2113,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Retirement carries a shimmering promise of free time and fresh adventures, yet it can also stir up foggier emotions:
@@ -2265,7 +2236,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             If there’s one thing I have learned in decades of living, reading, researching, cooking, and experimenting, it’s this:
@@ -2338,7 +2308,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
 
           <p>
@@ -2430,7 +2399,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             If aging has taught us anything, it is that we do not need complicated rules. We need simple truths, good habits, and a
@@ -2600,7 +2568,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Balance is confidence. It is freedom. And like every other part of rebellious aging, it is built through small daily reps.
@@ -2647,7 +2614,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             If you ever wondered why sticking to healthy habits feels so hard, especially in a world packed with shiny
@@ -2732,7 +2698,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Vitamin B12 may be tiny, but it plays a massive role in how well we age. It fuels energy production, protects nerve
@@ -2862,17 +2827,17 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
 
           <p>Sparkle on,</p>
           <p><strong>***Suz</strong></p>
+          <p><Link className="text-teal underline" href="/blog/the-secret-strength-of-rest-days">Read Suz’s follow-up on what counts as a rest day</Link>.</p>
         </div>
       </>
     ),
   },
   'the-secret-strength-of-rest-days': {
     heading: (
-      <h1 className="text-4xl font-bold mb-8">The Secret Strength of Rest Days, Why Pausing Makes You Powerful</h1>
+      <h1 className="text-4xl font-bold mb-8">What Counts as a Rest Day? Suz’s Follow-Up</h1>
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             If there is one myth women are finally breaking, it is the idea that we must push harder every day to stay strong.
@@ -2913,7 +2878,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             I was sitting quietly watching the news, when a TV ad from the American Cancer Society nearly knocked me off my chair. It
@@ -3006,7 +2970,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             I recently heard Dr. Brooke Goldner on Instagram say something so simple, so clear, so piercingly true that I stopped
@@ -3144,7 +3107,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>For nine years now, I have lived alone with my best pal Gabe.</p>
 
@@ -3301,11 +3263,10 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I am getting many requests for my Thanksgiving recipes. Here are a few of my plantstrong favorites and I will be making these again this Thanksgiving.</p>
 
-          <h3>Good Garlicky Mashed Potatoes (Ann Esselstyn, Pg. 138, The Prevent and Reverse Heart Disease Cookbook)</h3>
+          <h2>Good Garlicky Mashed Potatoes (Ann Esselstyn, Pg. 138, The Prevent and Reverse Heart Disease Cookbook)</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>6 medium gold potatoes</li>
             <li>6 tablespoons nutritional yeast</li>
@@ -3322,7 +3283,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>Ann recommends folding in 1-2 cups of finely chopped cooked kale. I may try that this year.</li>
           </ol>
 
-          <h3>Ann Esselstyn's Mommy's Mushroom Gravy</h3>
+          <h2>Ann Esselstyn's Mommy's Mushroom Gravy</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>1 onion, chopped</li>
             <li>2-3 garlic cloves, minced</li>
@@ -3342,7 +3303,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>Cook down the mix to your liking and finish with black pepper.</li>
           </ol>
 
-          <h3>Sweet Potato Casserole (eatplant-based.com)</h3>
+          <h2>Sweet Potato Casserole (eatplant-based.com)</h2>
           <p>Base:</p>
           <ul className="list-disc pl-6 space-y-1">
             <li>5 sweet potatoes</li>
@@ -3378,7 +3339,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>Storage: store leftovers in an airtight container in the fridge for 5-7 days.</li>
           </ul>
 
-          <h3>Super Salad with Balsamic Dressing (EatPlant-Based)</h3>
+          <h2>Super Salad with Balsamic Dressing (EatPlant-Based)</h2>
           <p>Salad:</p>
           <ul className="list-disc pl-6 space-y-1">
             <li>1 bunch of kale, stripped off stems</li>
@@ -3398,7 +3359,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           </ul>
           <p>Toss salad in dressing and serve.</p>
 
-          <h3>Pumpkin Pie Tart (Forks Over Knives)</h3>
+          <h2>Pumpkin Pie Tart (Forks Over Knives)</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>1 1/2 cups rolled oats (gluten-free works)</li>
             <li>1/4 cup flaxseed meal, divided</li>
@@ -3421,11 +3382,11 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>Bake 50-55 minutes or until the filling is set. Cool on a wire rack for 30 minutes, then chill 2-8 hours. Serve.</li>
           </ol>
 
-          <h3>Stuffing</h3>
+          <h2>Stuffing</h2>
           <p>I wing this using a seasoned stuffing mix (gluten-free works). Follow the directions for the mix.</p>
           <p>I always include sauteed onions, celery, kale, mushrooms, and carrots. Combine everything and toss in some unsweetened dried cranberries (not too many). Bake in a 350-375 oven until heated through and a bit crunchy on top.</p>
 
-          <h3>Corn Muffins</h3>
+          <h2>Corn Muffins</h2>
           <p>Serve with maple syrup sweetened honey butter. (There is a recipe in the recipe file on the website.)</p>
 
           <p>
@@ -3450,8 +3411,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The holidays have a way of stirring up memories. Some sweet, some painful and some so intertwined that they make us laugh and tear up in the same breath.</p>
 
@@ -3521,8 +3480,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Thanksgiving has always been my favorite holiday, simple, heartfelt, and overflowing with gratitude. My sweet momma was the
@@ -3591,8 +3548,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             There comes a point in life, often quietly, sometimes all at once, when all of a sudden we become aware of time in a new way. No,
@@ -3675,8 +3630,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             I am sure we are all in agreement that we have lots to learn from this fabulous lady. She was definitely a woman who made being
@@ -3752,8 +3705,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             I could be wrong here, but I believe there comes a moment in a woman’s life, somewhere between wisdom gained and patience lost,
@@ -3816,8 +3767,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             Lately I have been wrestling greatly with those sneaky, "sketch", familiar whispers that tell me to stay small. Ya know the ones,
@@ -3890,8 +3839,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>January has a way of arriving boldly.</p>
 
@@ -3961,8 +3908,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             One of the greatest gifts of this chapter of my life has been learning that meaningful work doesn&apos;t have to stay within
@@ -4019,8 +3964,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>
             If you have been listening to health conversations lately, you might think protein is in dangerously short supply.
@@ -4149,8 +4092,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>As we step into 2026, I want to make something clear:</p>
 
@@ -4258,7 +4199,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">I Don’t Need to be Perfect. I Just Need to Keep Going</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The other day, something small, but very real happened.</p>
           <p>Enzo set up a new email address for me to compliment my website, <a href="https://www.rebelwithsuz.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">rebelwithsuz.com</a>. The new address is <a href="mailto:suz@rebelwithsuz.com" className="text-primary hover:underline">suz@rebelwithsuz.com</a>.  <em>(I like things that coordinate and these two definitely do.) </em>But here is “the thing” . I am really insecure, drifting even slightly away from tried and true, and my first, and one and only, until recently, <a href="mailto:beachmom@gmail.com" className="text-primary hover:underline">beachmom@gmail.com</a>.  [Sounds like the old lady is knocking again.] I digress.</p>
@@ -4307,8 +4247,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Thrifting as a Quiet Act of Rebellion</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>In my opinion there is something beautifully subversive about thrifting. In a world constantly nudging us to buy more, faster and newer, well it all makes my head spin. On the other hand, thrifting seems to ask us to slow down, look closer, and choose intentionally.</p>
           <p>Is it trendy? I am not sure. I am sure it is thoughtful.</p>
@@ -4334,8 +4272,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Aging Myths, Self Doubt &amp; Oatmeal: Lessons From an Offhand Comment</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>A few weeks ago, during a casual conversation, someone asked me if I eat oatmeal.</p>
           <p>“Yes,” I offered.</p>
@@ -4374,8 +4310,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What Happens to Vegetables After Harvest? After You Chop Them?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p><strong>A Rebellious Aging Perspective</strong></p>
           <p>We have all heard the phrase “fresh is best.” But what does that mean when it comes to vegetables, nutrition and real life?</p>
@@ -4412,8 +4346,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There is nothing more elegant in my mind than a well put together woman of a certain age.</p>
 
@@ -4497,14 +4429,12 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What Stayed With Me After the Livelong Women’s Conference</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>A few weeks have passed since attending the Livelong Women’s Conference in San Francisco, and I’ve been reflecting on what truly stayed with me.</p>
           <p><em>Not just the speakers.<br />Not the trends.<br />Not the biohacking buzzwords.</em></p>
           <p>But the <em>feeling</em> of the event.The energy in a room filled with nearly 2,000 mostly younger women searching for ways to become their healthiest, strongest, and most vibrant selves was powerful and inspiring.</p>
           <p>I especially appreciated the many thoughtful conversations I had with bright, curious women who were open, engaged, and genuinely interested in learning and growing.</p>
-          <p>Some messages from the conference deeply resonated with me:</p>
+          <h2 className="text-lg font-semibold mt-8">Some messages from the conference deeply resonated with me:</h2>
           <ul>
             <li><em>Food is medicine.</em></li>
             <li><em>Muscle is medicine.</em></li>
@@ -4518,7 +4448,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li><em>Joy matters.</em></li>
           </ul>
           <p>One statement that especially struck me was:</p>
-          <p>“Women are not men.”</p>
+          <p>“<Link href="/blog/women-are-not-men" className="text-teal underline">Women are not men.</Link>”</p>
           <p>Simple. Obvious, perhaps. Yet somehow still overlooked in much of medicine and health research.</p>
           <p>Another strong takeaway was the importance of strength and movement as we age. Jane Fonda reminded the audience:</p>
           <p>“Do not let anyone tell you that you cannot get stronger and build muscle as you age.”</p>
@@ -4558,8 +4488,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">My Reflections About Fashion vs. Style at This Stage of Life</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p><em>Somewhere along the way many women stop dressing for themselves.</em></p>
           <p><strong>Fashion</strong> seems loud these days. Fast. Constantly changing. Forever asking women to keep up, buy more, look younger, stay current, and not become invisible.</p>
@@ -4590,7 +4518,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           <p>Perhaps personal style is not really about reinventing ourselves at all. Perhaps it is about uncaging the parts of ourselves that have quietly waited years to reappear.</p>
           <p>And honestly? I think that kind of style only deepens with age.</p>
           <p><strong>Suz xo</strong></p>
-          <p><em>In my next blog, #63, I will explore the idea of finding your personal style at this rebellious stage of life. Definitely not through rules or trends, but through curiosity, confidence, and self-expression. Because maybe “unapologetic style” is not created overnight. Just maybe it is uncovered one honest choice at a time. Sparkle on, my fair ladies.</em></p>
+          <p><em>In my next <Link href="/blog/what-even-is-my-style-anymore" className="text-teal underline">blog, #63</Link>, I will explore the idea of finding your personal style at this rebellious stage of life. Definitely not through rules or trends, but through curiosity, confidence, and self-expression. Because maybe “unapologetic style” is not created overnight. Just maybe it is uncovered one honest choice at a time. Sparkle on, my fair ladies.</em></p>
         </div>
       </>
     ),
@@ -4600,15 +4528,13 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What Even is My Style Anymore?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
-          <p>After writing my reflections about fashion versus style, I began thinking about something many women, including myself, quietly struggle with: “What even is my style anymore?”</p>
+          <p>After writing my reflections about <Link href="/blog/fashion-vs-style-at-this-stage-of-life" className="text-teal underline">fashion versus style</Link>, I began thinking about something many women, including myself, quietly struggle with: “What even is my style anymore?”</p>
           <p>After decades of dressing for work, motherhood, practicality, comfort, body changes, or simply trying not to stand out, many of us lose touch with what genuinely feels like us.</p>
           <p>But perhaps the answer is already hanging in our closets.</p>
           <p><strong>Here we go. Call to action. Are you willing?</strong></p>
 
-          <h3 className="text-lg font-semibold mt-8">Step 1. Pull Out Your Favorite Pieces</h3>
+          <h2 className="text-lg font-semibold mt-8">Step 1. Pull Out Your Favorite Pieces</h2>
           <p>Not the expensive ones. Not the aspirational ones. And definitely not the “someday when I lose 10 lbs.” pieces.</p>
           <p>Nope. I am talking your real go-tos, your favorites, your dailies.</p>
           <p>Ya know the ones:</p>
@@ -4620,7 +4546,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>The special pieces you stand taller in.</li>
           </ul>
 
-          <h3 className="text-lg font-semibold mt-8">Step 2. Look For Patterns</h3>
+          <h2 className="text-lg font-semibold mt-8">Step 2. Look For Patterns</h2>
           <p>This becomes fun and insightful. Try asking yourself these questions as you root around and through your accumulated but rarely worn pieces.</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Do you gravitate toward structure or softness?</li>
@@ -4634,7 +4560,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           </ul>
           <p>Guess what? Your style is hiding in the repetition.</p>
 
-          <h3 className="text-lg font-semibold mt-8">Step 3. Identify Feeling Words</h3>
+          <h2 className="text-lg font-semibold mt-8">Step 3. Identify Feeling Words</h2>
           <p>Instead of “What should I wear?” dare to ask, “How do I want to feel?”</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Confident</li>
@@ -4649,7 +4575,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li>Effortless</li>
           </ul>
 
-          <h3 className="text-lg font-semibold mt-8">Step 4. Notice What No Longer Fits Your Identity</h3>
+          <h2 className="text-lg font-semibold mt-8">Step 4. Notice What No Longer Fits Your Identity</h2>
           <p>Think about:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Guilt clothing</li>
@@ -4659,7 +4585,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           </ul>
           <p>Sometimes the hardest part of discovering our style is admitting we have outgrown or aged out of parts of ourselves.</p>
 
-          <h3 className="text-lg font-semibold mt-8">Step 5. Build Around Alignment, Not Rules</h3>
+          <h2 className="text-lg font-semibold mt-8">Step 5. Build Around Alignment, Not Rules</h2>
           <p>Here you will discover your signature philosophy. Own the following:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>No rigid style system.</li>
@@ -4679,8 +4605,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Balance is a Practice, Not a Test</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Somewhere along the way, many women begin to move through life cautiously. They stop trusting their footing, they grip railings tighter, they avoid uneven ground.</p>
           <p>Truth: the fear of falling is a thing. And while caution does have value, fear changes the way we move through the world.</p>
@@ -4688,7 +4612,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           <p><strong>And the good news?</strong></p>
           <p>Our bodies respond beautifully to practice. I know y’all recall the saying “practice makes perfect?”</p>
 
-          <h3 className="text-lg font-semibold mt-8">The Long Forgotten Power of Slowing Down</h3>
+          <h2 className="text-lg font-semibold mt-8">The Long Forgotten Power of Slowing Down</h2>
           <p>One of the greatest gifts I believe we can give ourselves as we age is this:</p>
           <p><strong>Move with intention.</strong></p>
           <p>No rushing. No mindless hurrying. No multitasking while walking. Just pay attention.</p>
@@ -4700,7 +4624,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           <p><strong>And suddenly</strong> you notice yourself standing steadier on one foot while you brush your teeth, walking more confidently, recovering faster from little stumbles. Improvement becomes visible.</p>
           <p>You are motivated. You are empowered. You are aging rebelliously.</p>
 
-          <h3 className="text-lg font-semibold mt-8">A Few Simple Ways to Assess Yourself</h3>
+          <h2 className="text-lg font-semibold mt-8">A Few Simple Ways to Assess Yourself</h2>
           <p>Not to judge or to shame. Simply to notice where you are starting.</p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Can you stand on one foot for 10 seconds? You may need to hold onto the counter as you begin.</li>
@@ -4711,7 +4635,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           </ul>
           <p>These little clues tell your story. And the good news is stories can change.</p>
 
-          <h3 className="text-lg font-semibold mt-8">5 Simple Balance Exercises to Begin</h3>
+          <h2 className="text-lg font-semibold mt-8">5 Simple Balance Exercises to Begin</h2>
           <p>Always use a sturdy chair or counter nearby if needed.</p>
           <ul className="list-disc pl-6 space-y-2">
             <li><strong>Single Leg Stand:</strong> Hold onto a chair lightly if needed and lift one foot slightly off the ground. Start with 5-10 seconds, working up to a minute or more. Practice both sides.</li>
@@ -4721,7 +4645,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
             <li><strong>Slow Marching:</strong> March slowly in place standing as tall as possible. Focus on posture and control. Bonus points if you smile while doing it.</li>
           </ul>
 
-          <h3 className="text-lg font-semibold mt-8">The Bigger Picture</h3>
+          <h2 className="text-lg font-semibold mt-8">The Bigger Picture</h2>
           <p>Balance is far more than avoiding falls. It is about freedom. Freedom to travel, to move more confidently, to remain active, and to trust your body. And most importantly, balance practice reminds us that improvement is possible. And at every age.</p>
           <p>You do not need perfection.</p>
           <p>You do not need athleticism.</p>
@@ -4738,14 +4662,11 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
   'retirement-freedom-or-identity-crisis': {
     heading: (
       <div>
-        <h1 className="text-4xl font-bold mb-4">Retirement</h1>
-        <h2 className="text-xl text-muted-foreground font-semibold mb-8">Freedom or a Full-Time Identity Crisis?</h2>
+        <h1 className="text-4xl font-bold mb-4">Retirement <span className="block text-xl text-muted-foreground font-semibold mt-4 mb-8">Freedom or a Full-Time Identity Crisis?</span></h1>
       </div>
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>For years society tells us to work hard, save wisely, retire happily. And somehow we are supposed to magically wake up one morning fulfilled, purposeful, energized, and blissfully content playing pickleball and organizing our sock drawer.</p>
           <p>Sooooooooooo, what exactly is retirement? And perhaps more importantly, who are we without the structure, identity, routine, purpose, and social connection our work once gave us?</p>
@@ -4761,7 +4682,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           </ul>
           <p>Without realizing it, many people spend decades preparing financially for retirement, but almost no time preparing emotionally.</p>
 
-          <h3 className="text-lg font-semibold mt-8">The Kitchen Cabinet Story</h3>
+          <h2 className="text-lg font-semibold mt-8">The Kitchen Cabinet Story</h2>
           <p>I once heard a story about a man who retired after decades of corporate, executive-style work. The very first morning after retirement, he looked at his wife and cheerfully asked her, “So, what do you want to do today?”</p>
           <p>Without missing a beat she replied, “I don’t know what you are doing today, but I am having lunch and shopping with friends.”</p>
           <p>Then she left.</p>
@@ -4778,7 +4699,7 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
           <p>Many of us do not need less purpose as we age. We need a more meaningful purpose.</p>
           <p>So maybe retirement is not about stopping. Maybe it is about choosing. Choosing what matters, where your energy goes, how you contribute, what lights you up, and most importantly who you want to become next. That takes reflection and experimentation.</p>
 
-          <h3 className="text-lg font-semibold mt-8">What If You Do Not Know Yet?</h3>
+          <h2 className="text-lg font-semibold mt-8">What If You Do Not Know Yet?</h2>
           <p>I know a gorgeous accomplished woman who retired nearly a year ago. She is searching. She travels a lot, visits with friends, reads, and knits. But beneath all of the activity I sense she is still searching for her perfect niche.</p>
           <p>And honestly I think that is okay. Great even. Because finding your next chapter is not a race.</p>
           <p>Sometimes retirement is less about immediately “finding your purpose” and more about giving yourself permission to rediscover curiosity and let what you discover reignite your spark. No matter what, you simply must stay open, walk bravely through doors that open for you, learn your lessons, and never give up.</p>
@@ -4811,8 +4732,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Cage Was Never Locked</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>For years I prayed “confidence” would arrive someday. Perhaps after I learned enough, helped enough, accomplished enough, proven enough. Surely then I would finally feel qualified to fully step forward into my own life.</p>
           <p>But lately at 83 and 11/12ths, I have begun realizing something surprising. What if the cage was never actually locked?</p>
@@ -4894,15 +4813,13 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Signs You Are Beginning to Uncage</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Uncaging rarely happens all at once. It usually begins quietly. A simple thought, a question, something you notice, a restless feeling or how about the whisper of the tiny voice in your head, “There has to be more than this.”</p>
           <p>Not necessarily more achievement, more noise, more status. Nope. Just, MORE YOU. I think many women spend years adapting themselves to fit the expectations of others. They become responsible, dependable, accommodating, agreeable, careful and appropriate. Somewhere along the way, they slowly lose touch with parts of themselves that once felt playful, curious, expressive, bold, creative, adventurous, or free. Then one day something shifts. Not dramatically.</p>
           <p><strong>Just enough to begin noticing the CAGE.</strong></p>
           <p>I repeat, not dramatically. Just enough to begin noticing the cage. And even more importantly, noticing the door. I have begun realizing that uncaging has signs. Subtle clues that a woman is beginning to reclaim herself.</p>
 
-          <h3 className="text-lg font-semibold mt-8">Signs You May Be Beginning to UNCAGE</h3>
+          <h2 className="text-lg font-semibold mt-8">Signs You May Be Beginning to UNCAGE</h2>
           <p>You begin asking yourself what YOU want. Not what is expected. Not what keeps everyone else comfortable. NOPE! How about what YOU actually want. That question alone can become revolutionary, because you stop needing everyone to understand you. Approval slowly loses some of its power. You begin realizing not everyone is meant to come with you into your next chapter. You become more honest with YOU. And you specifically become more honest regarding YOUR feelings, exhaustion, dreams, boundaries, and desires. Guess what?</p>
           <p><strong>You stop performing “FINE” all the time.</strong></p>
           <p>You feel restless in places that once fit perfectly. Now conversations feel shallow, roles feel tight, old versions of yourself feel outdated. None of this is wrong. Nope. Just not fully aligned. Best of all, you become willing to be a beginner again.</p>
@@ -4930,8 +4847,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">An Uncaged Woman is Not Always Comfortable</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>WHY? Because “Uncaging” is not glitter, confidence, empowerment quotes and dramatic breakthroughs. Sometimes it is really awkward, sketchy, messy, and unfamiliar cuz it is the consequence of change, growth, recalibration and deeper truth.</p>
           <p><strong>Are You THINKING…</strong></p>
@@ -4957,8 +4872,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Women Are NOT Men</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>One sentence from the 2026 Women’s Livelong Conference in San Francisco has refused to leave my thoughts for weeks, “Women Are NOT Men.”</p>
           <p>At first it seemed so obvious, almost silly, but finally annoying. The more I sat with it, the more I realized why it struck such a deep chord with me. Because for much of my medical history, women have often been treated as though we are simply smaller versions of men.</p>
@@ -4996,8 +4909,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Accidental Blogger</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>If you had told me 10 years ago that at 83 years old I would be writing blogs, moderating events, coaching, speaking publicly, building a website and FB group, launching a Substack, and encouraging women to uncage themselves, I would have belly laughed. Because none of this was part of some grand strategic plan.</p>
           <p>I definitely did not sit down one day and announce, “I shall now become a blogger.” I doubt I even understood what a blog was.</p>
@@ -5041,8 +4952,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Class You Cannot Take</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have taken a lot of classes and certifications over the years. Most recently (the last 6 years), Plant-Based Nutrition Certification, Food and Sustainability Certification, Lifestyle Coaching Certification, Speaker Training, webinars, workshops, conferences and more. Each taught me so much, it all makes my head spin.</p>
           <p>But, looking back, I realize the most important lesson I ever learned was NOT taught in a classroom. I have learned that at some point you have to stop preparing and begin. No course taught me how to publish my first blog. No cert. taught me how to moderate my first community meeting. No workshop taught me how to launch Rebellious Aging. None of the above taught me how to believe in myself. Those lessons arrived only after I started.</p>
@@ -5059,8 +4968,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Superpower I Did Not Know I Had</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>For the past few weeks, I have been reflecting on my journey. Not because I planned to. Not because I was searching for answers. But because certain thoughts kept rattling around in my head, refusing to leave me alone. How did I get here? How did a woman who simply wanted to improve her health end up in the last 6 years earning her Plant-Based Nutrition Certificate through e-Cornell, a Food and Sustainability Certificate, became an accredited Lifestyle Coach, and a moderator at the Center for Nutrition Studies, built a website, created a private FB group and somehow became The Accidental Blogger?</p>
           <p>The answer shocked me. It was not intelligence, and it was not confidence and for sure it was not a perfectly crafted plan or because I always knew what I was doing. Trust me I did not. What I discovered was something far less exciting and far more powerful. What was it you ask? So simple but so hard. I just kept showing up one day after another. One class. One book. One meeting. One conversation. One blog. Yes I did. Think one scary, uncomfortable step after another. At the time, none of those individual actions felt particularly significant. Some felt small, some awkward, and most downright terrifying.</p>
@@ -5083,8 +4990,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Consistency, The Superpower Nobody Talks About</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>If I could choose one superpower, it would not be flying. It would not be reading people's minds. It would not even be confidence. It would be CONSISTENCY. Not very exciting, is it? Consistency does not get much attention. It is not flashy. It does not make headlines. No one ever wakes up and says, "I hope I become more consistent today!"</p>
           <p>And yet I believe because of my own personal experiences it (CONSISTENCY) is one of the most powerful forces in the world. Recently I found myself reflecting on the past six years. All of the things I accomplished from certifications, speaker training, starting a website and private FB group, blogging, conversations, experiments, mistakes, lessons, terror, fear, striving for more and more, I noticed that one step led to another, one idea led to another. One opportunity led to another. And somehow six years have passed in a wink.</p>
@@ -5104,8 +5009,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What If Superpowers Are Real?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>A few years ago, during a moderator meeting, the facilitator asked each person to share their superpower. My immediate reaction? Sheer panic. Is that even a thing outside of comic books? I recalled thinking, like a real thing? I was the proverbial "deer in the headlights".</p>
           <p>Superpower?</p>
@@ -5133,8 +5036,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">How Do You Discover Your Superpower?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>After writing my last blog #74 I find superpowers still rattling around in my head. So, if they are real how do we discover them? The more I thought about it, the more I realized something surprising. Most people do not find their superpower. Other people find it first.</p>
           <p>WHY?</p>
@@ -5180,8 +5081,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Problem With Superpowers</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Who knew, right? The problem with superpowers is that we think bigger is better, if a little is enough a lot is better and onward we march. We look at someone who can fill a stadium, run a company, write a best selling book, or change the world and think, "<strong>Now, that is a superpower.</strong>"</p>
           <p><strong>Meanwhile,</strong> we completely overlook the woman who quietly changes the lives of everyone around her by listening well. Or how about the women we know and love who are encouragers, or who always show up or the fabulous ladies who make others feel seen. <em>What I think we do is compare our inside to someone else's outside.</em> And then guess what happens? <strong>Suddenly our own superpower no longer seems very super.</strong></p>
@@ -5206,8 +5105,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Do Superpowers Change?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>After spending several weeks thinking about superpowers, one question keeps rattling around in my head.</p>
           <p>Do superpowers change?</p>
@@ -5229,8 +5126,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Superpower Epilogue</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>When I started writing about superpowers, I thought I was going to discover mine. Instead, I discovered something much more interesting. In fact I am not sure I believe in superpowers or ever have believed in them. At least not in the way people usually talk about them. I don't think, try as I might, that one magical gift explains a person's life. I think lives are built differently.</p>
           <p>They are built on one conversation, habit, decision and on one ordinary day at a time.</p>
@@ -5250,8 +5145,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Is Being Ferociously Independent a Good Thing?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have always considered my independence one of my greatest strengths. If I can do it myself, I usually do. Need groceries loaded into the car? “No thanks, I’ve got it.” A heavy bag of dog food? “I am fine.”</p>
           <p>Move the couch? “How far?” Yikes, and then a few minutes later, I quietly wonder if I have gotten myself into a situation that I can't actually manage. If you are smiling perhaps you have done the same thing.</p>
@@ -5279,8 +5172,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Gift I Almost Forgot to Accept</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Something happened this week that has me thinking. Yesterday I wrote about being ferociously independent. Little did I know that shortly I was about to see myself, standing in someone else’s shoes.</p>
           <p>My Best Beach Buddie had a terrible accident about 18 months ago. She fell on cement stairs and broke her leg badly. Her recovery has been long, painful and exhausting. She has been an amazing patient and is healing but she is not quite 100%.</p>
@@ -5308,8 +5199,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Day My Ankles Stole the Show</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I recently attended a family Father’s Day gathering wearing a gorgeous new satin skirt in the most beautiful shade of rose. The skirt was new. The color was stunning. I felt good, confident, and perhaps a little bit elegant. And for sure, in my opinion, said skirt deserved attention.</p>
           <p><strong>Side note:</strong> As I have gotten older, my skin seems to have morphed into a pasty white color much different than the light golden brown that had served me well most of my life. So what’s a girl to do? Pasty white just seems dreary, pale, and lifeless, so I have been known, for special occasions, to commit a small act of vanity and apply a self-tanning lotion.</p>
@@ -5346,8 +5235,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Curiosity is the Courage to Let Your Life Surprise You</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Lately I’ve been thinking about curiosity. Not the kind that wins trivia contests. Nope. The kind that changes lives. For most of my life I believed confidence came first. Then I started trying a bunch of new things. Now I think I had it backwards.</p>
           <p>I discovered that curiosity comes first and confidence follows.</p>
@@ -5374,8 +5261,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Power of the Pivot</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Curiosity opens the door. The pivot is having the courage to walk through it.</p>
           <p>I have noticed something interesting. Almost none of the best things in my life happened according to plan. They happened because I changed direction. Not because the first idea failed. Nope. Because the next idea fit better.</p>
@@ -5401,8 +5286,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Looking Back</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
-
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Have you ever noticed that life only makes sense in reverse? While we are living it, everything feels random. Right? One decision here. A chance meeting there. A book someone recommended. A conversation you almost didn’t have. A class you almost didn’t take. A path you never intended to walk. At the time, none of it seems connected. It’s only later, when we look over our shoulder, that the dots begin to join.</p>
           <p>I certainly couldn’t see it while I was living it. I didn’t know becoming vegetarian 20+ years ago would eventually lead me to whole-food, plant-based nutrition. I didn’t know that decision would send me back to school. Or that school would lead me to coaching. Or that writing would accidentally turn me into... well... The Accidental Blogger. On and on it went over the last 7 years. (Truth be known, over the last 84, but who’s counting?)</p>
@@ -5422,7 +5305,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">When Science Finally Caught Up With My Birthdays</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Birthdays have never bothered me. The numbers got bigger, but I always felt like me. People often ask, “So how does 20 feel?” or “How does 60 feel?” Honestly for me the answer has always been pretty much like 19 or 59.</p>
           <p className="text-center font-bold">Until…</p>
@@ -5448,7 +5330,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Awareness Must Precede Action</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Lately I have been noticing a simple thought.</p>
           <p><strong>“Just because you can does not mean you should.”</strong></p>
@@ -5472,7 +5353,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Five Seconds</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There are moments in life that take years to understand.</p>
           <p>For me, one of them lasted only five seconds.</p>
@@ -5503,7 +5383,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Nobody is Thinking About You (As Much As You Think They Are)</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>So, there. I said it.</p>
           <p>It sounds almost rude. But what if it is one of the most freeing truths you will ever hear?</p>
@@ -5537,7 +5416,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">And Just Like That…</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Lately I have noticed people using the phrase, “And just like that…” At first it just sounded like another catchy expression. But the more I heard it, the more I found myself thinking.</p>
           <p>Does anything really happen, just like that?</p>
@@ -5567,7 +5445,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Signature That Started Talking</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The other day I stumbled across several articles about handwriting. Not because I was looking for them. Nope. But I had been noticing something. My handwriting was not at all what it once was. For years I made excuses. I blamed the pen. Or the paper. Or the fact that I was in a hurry.</p>
           <p>But if I were to be honest…</p>
@@ -5611,7 +5488,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Nobody Applauds the Roots</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Recently I have been thinking a lot about how easily people give up.</p>
           <p>I don’t think they give up because they are lazy, or because they lack talent. Nope. I think they give up because they expect visible results far sooner than nature ever intended.</p>
@@ -5655,7 +5531,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Become “HER” First</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>One of the questions I hear most often from people in transition is this: “I don’t know what I want to do next.”</p>
           <p>Usually they are leaving a job, thinking about retiring, starting over after a divorce, or they are burned out, restless or simply waking up one morning realizing, “This isn’t me anymore.”</p>
@@ -5701,7 +5576,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     ),
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>In my last blog, I suggested that perhaps we are asking the wrong question during times of transition.</p>
           <p>Instead of asking,</p>
@@ -5791,7 +5665,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Front is Marketing. The Back is Information.</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>A client recently told me she was looking for a no-sugar dark chocolate. Then she found one. Or at least she thought she did. The words NO SUGAR were right there on the front of the package. That sounded reassuring. Almost virtuous. This must be a healthy choice, she thought. When she turned the package around she found allulose in the ingredient list.</p>
           <p>Allulose is a sweetener. It is sometimes called a rare sugar because it occurs naturally in very small amounts in dried figs, raisins, jackfruit and kiwi. It has far fewer calories than ordinary sugar and generally has little effect on blood sugar. Under current guidelines, it does not have to be counted as total sugar or added sugar on the Nutrition Facts panel. So the claim on the front was technically true. But it was not the whole story.</p>
@@ -5829,7 +5702,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Ship Hasn’t Sailed</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There is a familiar phrase that has been rattling around in my head: “That ship sailed long ago.” We say it about opportunities we missed, abilities we have lost and things we assume we can no longer do.</p>
           <p>Sometimes we may say it with a laugh. Sometimes with regret. And sometimes with such certainty that we never stop to question it. Has the ship really sailed?</p>
@@ -5859,7 +5731,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Keep the Truth. Change the Route.</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I was recently revising a piece of writing when I realized something important. The message was right. But the way I was delivering it was not. The truth did not need to be abandoned. It simply needed a kinder, wiser way forward. Then, out of the blue, six words appeared in my mind.</p>
           <p className="text-center font-bold">Keep the Truth. Change the Route.</p>
@@ -5883,7 +5754,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">When the Door Cracks Open</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There is a quote hanging on my fridge, in my office and on my phone. I do not keep it in three places simply because it sounds good. NOPE! I keep it there because it changed the way I walk through doors.</p>
           <blockquote>
@@ -5920,7 +5790,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Stories We Tell Ourselves</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>We all tell stories about ourselves to ourselves. Some are encouraging, some amusing, some remind us of what we survived and what we are capable of, and some quietly keep us from becoming the person we might still become. I hear these stories often in my coaching conversations. They go like this:</p>
           <p>“I am too old.”</p>
@@ -5963,7 +5832,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">You Are Still Holding The Pen</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>In Blog 98, we began listening for stories we tell ourselves. The familiar declarations sound like this: I am too old, not qualified, always quit, not confident, I could never do that, that’s just who I am, I don’t know. Perhaps you recognized one of your own. Now what? Recognizing an old story is important, but awareness is not the end of the work. It is the beginning.</p>
           <p>Once we see the story, we have no choice: we either keep repeating it or decide whether it still deserves to shape our future. That does not mean we simply paste a cheerful affirmation over something painful and declare ourselves transformed. A useful new narrative is not a comfortable lie. It is a fuller truth. It acknowledges what happened without allowing what happened to become everything we are.</p>
@@ -6001,7 +5869,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">A Marker Beside The Road</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I did not begin with a plan to write 100 blogs. Actually, I did not begin with much of a plan. I noticed something. Then I noticed something else. A thought stayed with me long enough to become a nudge. The nudge became a few words. The words became a blog. And somehow, one blog became 100.</p>
           <p className="text-center font-bold">One Hundred.</p>
@@ -6030,17 +5897,16 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Stuck is a Place Not an Identity</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Lately I have talked with several people who feel stuck. Not a little delayed or undecided. Stuck enough that they are beginning to wonder whether they will ever move forward. I recognize that feeling and it is nearly debilitating and it can require professional help. (No shame here at all.) We arrive there after a loss, a huge disappointment, a change we did not choose, or a plan that didn’t work. Sometimes it can be as simple or as complex as just being tired.</p>
           <p>Perhaps we meant to pause for a moment and when we look up, we discover we have been sitting in the same place for quite awhile. Here is the heavy “thing” : the longer we wait, the bigger the first step seems.</p>
           <p>Perhaps we don’t know which direction to go or we are afraid of making the wrong move. Sometimes we imagine that restarting requires a surge of confidence and a complete plan. Since we have neither, we wait.</p>
           <p>You must know being stuck is not always a failure of effort. Sometimes it is a sign that something in your life needs your attention. Maybe you are grieving something you have not had time to name. Maybe the path you were following never or no longer fits. Here is a big one, maybe you have been trying to meet everyone else’s expectations and have lost touch with your own. Before you rush to fix the feeling, it may help to listen to it.</p>
-          <h3 className="text-xl font-semibold mt-8">Stuck is a Place, Not an Identity</h3>
+          <h2 className="text-xl font-semibold mt-8">Stuck is a Place, Not an Identity</h2>
           <p>The longer you sit in a place, the more familiar it becomes. (Familiar is not the same as permanent).</p>
           <p>Being stuck describes where you are right now. It does not describe who you are, and it does not describe where you will be next. A restart does not require you to become a different person OR solve everything all at once. It begins with noticing what is true and choosing one manageable next step.</p>
           <p className="text-center font-bold">Soooooooooooooooooo</p>
-          <h3 className="text-xl font-semibold mt-8">Start with Honest Questions</h3>
+          <h2 className="text-xl font-semibold mt-8">Start with Honest Questions</h2>
           <p>Ask yourself: What feels stuck? What is this feeling trying to tell me? Am I waiting to feel motivated to take any action? What is one small step to take today? Who could I talk to instead of trying to figure this out alone? You do not have to answer every question. Notice which makes you pause. That may be your nudge.</p>
           <p>Then try something small. Open a notebook, make a call, take a walk. Spend 5 minutes on the project you are avoiding. You are not signing a contract to finish everything. You are giving yourself a chance to begin.</p>
           <p>A small step does not have to solve the entire problem, its purpose may simply be to remind you that you still have choices. Progress may not look dramatic. It may look like getting out of bed in the morning, answering one message, making an appointment, setting one boundary, or admitting that you need help. Do not minimize this. These things count, even when no one else can see it.</p>
@@ -6057,7 +5923,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Hard is NOT the Same as Impossible</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Most of us do not go looking for hard things. We prefer comfortable, familiar and of course predictable. We like knowing what we are doing. We like feeling capable and we especially like situations that do not make our stomach flutter or expose the uncomfortable truth that we may not be very good at something, at least yet.</p>
           <p>I believe all of the above.</p>
@@ -6085,7 +5950,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">I Forgot How to Weekend</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p className="font-bold"><em>I was so dedicated to my plan to “become” that I did not notice that I no longer </em>WEEKENDED.</p>
           <p>That is not a typo.</p>
@@ -6126,7 +5990,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Power of Doing Nothing</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I am experimenting with something rather radical for me.</p>
           <p className="font-bold"><em>DOING NOTHING!</em></p>
@@ -6160,7 +6023,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">You Are Not Lost, You Are Between Identities</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>There are seasons in life when the familiar answers do not fit familiar questions.. Who are you? What do you do? What comes next? All questions that once had easy answers suddenly leave us staring into space. The job has ended. The kids no longer need us in the same way. A relationship has changed. A long chapter as a caregiver is over. Our health, priorities, or circumstances have shifted.</p>
           <p><strong>Or perhaps nothing dramatic at all has happened.</strong> We have simply become aware that the person we have been, no longer feels exactly like the person we are becoming. Clearly this can be unsettling.</p>
@@ -6202,7 +6064,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Don’t Trip Over What Is Behind You</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>The past deserves to be acknowledged. It deserves to be understood. It may even deserve to be grieved. <strong>But it DOES NOT DESERVE</strong> unlimited authority over what happens next.</p>
           <p>Most of us have something lying behind us that we continue to trip over. A mistake we keep reworking in our minds. A decision we would make differently today. Something another person said that knocked us off balance. A relationship that ended. An opportunity missed. A former identity that no longer fits. Or how about shame over what we did before we knew what we know now. <strong>We can not change what happened. But we can change what we continue to carry.</strong></p>
@@ -6218,7 +6079,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Birthing Your Authentic Self</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Who is your authentic self? <strong>And NOPE, </strong>she is not necessarily the person you have always been. And on top of that, she is not a new identity, selected to replace the old one.<strong><em> Your authentic self is who you</em></strong> <strong><em>are when your outward choices begin to align with your inner values, and definitely not align with the expectations, roles, or approval of other people. </em></strong></p>
           <p>Authentic does not mean unfiltered. It does not mean saying every thought aloud, refusing to compromise, or telling everyone everything. It means being aligned. <strong><em>It means you are no longer abandoning yourself to make everyone feel comfortable. </em></strong></p>
@@ -6239,7 +6099,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Failure Is An Experience, Not an Identity</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p><strong>FAILURE!!!!!!</strong></p>
           <p><strong>Even the word makes us squirm. Right?</strong></p>
@@ -6278,7 +6137,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Fence Has A Gate!</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have been thinking about boundaries. Ya know, setting them, keeping them, AND what happens when someone expects us to move them.</p>
           <p>So when I picture my boundaries, I see myself standing in a beautiful open field, with a low fence around me. NOPE, it is NOT an enormous wall. I am not at all hiding from the world. I can and want to see everything on the other side. I can even talk to people. I can love them, help them and remain connected to them. (<em>I think this is really important.) But, know this, my fence is solid).</em></p>
@@ -6309,7 +6167,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">A Boundary is NOT An Argument</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I recently stated a boundary that made perfect sense to me. Apparently it did not make perfect sense to everyone else. Here is the scoop: two of us had offered to drive several neighbors to a social event. On the morning of said event, the other driver woke up feeling ill and asked if I could take over the driving. “No problem at all,” I told her. In the next breath I added: “As much as I love you, I will not drive you. I do not want to be in a small, enclosed space with someone who is ill, especially when we do not know the cause”.</p>
           <p><strong><em>She chose not to attend.</em></strong></p>
@@ -6346,7 +6203,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Are Your Boundaries Protecting Your Peace or Protecting Your Fear?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have been thinking about boundaries lately. Learning to say no. Deciding what I am willing to do. Remembering that my time and energy belong to me, too. There is something wonderfully freeing about realizing we are allowed to have a boundary gate. And that we get to decide when to open it. But another question has wandered in.</p>
           <p className="font-bold">Could I sometimes be using that gate to keep myself from something I really want?</p>
@@ -6369,7 +6225,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Enough. According to Whom?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have a friend whose dad used to say, &quot;I wish you enough.” I was never quite sure how to interpret that. Enough of what? Happiness? Money? Love? Time? That little wish stayed with me. And lately, I have been thinking about another kind of “enough.”</p>
           <p>The kind we struggle to let ourselves have. Have I done enough, helped enough, accomplished enough? And sometimes under those questions, another is waiting.</p>
@@ -6402,7 +6257,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Weekending Confusion</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have a question.</p>
           <p>If I leave my upstairs office, go downstairs, settle onto my family room couch, and bring  my books and computer, am I weekending? Or have I simply relocated my office?</p>
@@ -6427,7 +6281,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">The Power of Keeping Quiet</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p><em>(Some ideas need a little privacy to grow).</em></p>
           <p>An Idea arrives. A little spark. An unexpected possibility. <strong>A nudge.</strong> Something you maybe cannot quite explain, but something you would like  to explore. And almost immediately, you want to tell someone.</p>
@@ -6452,7 +6305,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Is This Worth Sharing?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>An ordinary observation can open a meaningful conversation. Something happens. You notice a feeling, a habit, a small contradiction in your own life. It stays with you. And then you wonder,</p>
           <p><strong>Is this worth sharing?</strong></p>
@@ -6476,7 +6328,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Why Does My “NO” Need a Footnote?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have noticed something about the word <em>no.</em> It is very <em>small</em> until I say it. Once said it suddenly needs an explanation, reassuring smile, a brief or not so brief history of my circumstances, and possibly even a character witness.</p>
           <p className="text-center font-bold">Apparently, my “no” needs references.</p>
@@ -6503,7 +6354,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">How Eating Plants Uncomplicated My Life</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>People sometimes hear that I eat a whole-food, plant-based diet and imagine that achieving this must be complicated. What do you eat? How do you decide? Doesn’t it take a lot of preparation and time? <strong><em>I cannot help but smile, because this way of eating has actually uncomplicated my life, improved my health and benefited the planet and the animals.</em></strong></p>
           <p>I became vegetarian in 1995 and moved to plant-based in 2019. These days my guiding idea is simple: eat plant foods as close to their natural state as possible. That makes deciding what to eat surprisingly easy.</p>
@@ -6542,7 +6392,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Am I Listening, or Just Waiting For My Turn?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Someone is talking to me. I am looking at them. I may even be nodding. All the outward signs suggest that listening is taking place. Meanwhile in my head I am preparing an excellent response. I have had a similar experience to share. A helpful suggestion. Possibly a solution they have somehow failed to discover before speaking to me. How fortunate that I am here. <strong><em>Except, have I actually heard them?</em></strong></p>
           <p>I have been noticing how quickly my mind moves from someone else’s words to my own contribution. Sometimes it is enthusiasm. Something they say sparks a connection, and I cannot wait to share it. Sometimes it is discomfort. They are hurting and I want to make the hurt go away. Sometimes I simply have something to say and would appreciate an opening. That last one is less flattering, but it deserves a place on the list.</p>
@@ -6562,7 +6411,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What Does it Mean to Be Authentic?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>A friend recently mentioned that when she hears people use the word <em>authentic, she cringes. (My word for her reaction, not hers, I cannot remember her word.)</em></p>
           <p>I did not ask her why, but I muttered, “a bit <em>overused.”  </em>I wish I had asked her why, (she clearly did not approve and her comment stayed with me.) Perhaps authentic has been used so often that it has begun to lose its meaning. Maybe it has become one of those words people reach for because it sounds good, without stopping to consider what it “really” means. My friend probably has an entirely different reason. I won’t know until I ask her.</p>
@@ -6588,7 +6436,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Is Longevity Having a Misinformation Moment?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I have been wondering about something. Are we living through a misinformation epidemic, especially in the world of longevity? It seems everywhere I look, someone seems to have discovered a new secret to living longer, looking younger, or extending our healthspan. There are supplements, powders, devices, and routines. There are enthusiastic testimonials, confident experts, influencers, beautiful presentations, and promises that sparkle.</p>
           <p><strong>How much is supported by good evidence? How much is a good story, beautifully told? How does one being bombarded with information know the difference?</strong></p>
@@ -6621,7 +6468,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Nobody Knows They Are Taking Your Test</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I watch as people slog their way through this thing we call life, and sometimes I think we are making it harder than it needs to be. Especially when it comes to other people.</p>
           <p>“She should have called.”</p>
@@ -6646,7 +6492,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">A Little Rebellion on Purpose</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I think a little rebellion belongs on the to-do list. Somewhere between buying groceries and answering emails, we could pencil in: “Do something because I want to.” Imagine that. No committee meeting. No lengthy explanation. No checking whether it is appropriate. Just a small decision that belongs entirely to us.</p>
           <p>We have had a lifetime of instructions. Be sensible. Be agreeable. Dress appropriately. Don’t draw attention to yourself. Then we get older. And apparently we are supposed to begin quietly folding ourselves into smaller packages. I have no interest in becoming travel sized.</p>
@@ -6668,7 +6513,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">5 Classy Ways to Rebel Against Aging</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>At 84, I am taking line dancing lessons. If you are wondering whether I always turn in the right direction, the answer is NO. There is something wonderfully freeing about being a beginner at an age when people assume you have already decided what you are good at. There are all sorts of unwritten rules about aging. Wear something subdued. Be agreeable. Leave the dance floor to somebody younger. Funny how nobody can tell me who wrote those rules.</p>
           <p>Here are five classy ways I like to rebel.</p>
@@ -6692,7 +6536,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Just Because We Can Create It, Should We Eat It?</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>Humans are smart enough to make a potato or a can of beans taste like a cheeseburger. And I am curious enough to turn the package over and see how they pulled that off. Then the Professional Noticer in me pipes up. <strong><em>What did the potato or beans ever do to deserve this? </em></strong></p>
           <p>I admire ingenuity. I am happy somebody figured out how to freeze blueberries. I am especially glad that somebody puts black beans in a can so I can open it at five o’clock and have dinner underway in 2 minutes or less. Convenience has definitely earned its place in my kitchen.</p>
@@ -6711,7 +6554,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">This Time Next Year</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I came across a quote that made me stop scrolling. </p>
           <p><strong>“Don’t fear failure. Fear being in the same place next year as you are today.” Author Unknown</strong></p>
@@ -6735,7 +6577,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">What I Am Taking With Me</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I can get so excited about where I am going that I forget to ask where my feet are.</p>
           <p>Take weekends for example. I decided I wanted to take a break from work. On one of my early attempts, I moved from my office to the family room couch. My books came with me. So did my computer. I was quite comfy. I was also still working. Apparently I thought the couch could do the heavy lifting. It did not.</p>
@@ -6755,7 +6596,6 @@ export const blogPostContent: Record<string, BlogPostContentEntry> = {
     heading: <h1 className="text-4xl font-bold mb-4">Give Your Dream a January</h1>,
     body: (
       <>
-        <p className="italic mb-8">By Suzanne</p>
         <div className="prose max-w-none space-y-4 mb-16">
           <p>I can make a whole year’s worth of plans over one cup of coffee. By the time I get to the bottom of the cup, I have given myself enough to do that I could use a nap.</p>
           <p>So this year I am giving my dream a January. So I ask, “What do I/you want more room for in 2027?” That is a great place to begin.</p>

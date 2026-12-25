@@ -41,7 +41,7 @@ const FacebookGroup = () => {
   const seoConfig = getSeoRouteByPath('/facebook-group');
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white via-teal/5 to-white pt-24">
+    <div className="min-h-screen bg-gradient-to-b from-white via-teal/5 to-white">
       {seoConfig && (
         <Seo
           title={seoConfig.title}
@@ -50,7 +50,7 @@ const FacebookGroup = () => {
         />
       )}
       {/* Hero */}
-      <section className="py-12 sm:py-16 lg:py-20">
+      <section className="pb-12 pt-6 sm:pb-16 sm:pt-10 lg:pb-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center space-y-6">
             <PageTopUtilityRow className="mb-2">

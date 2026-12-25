@@ -1,3 +1,4 @@
+import { MoreFromSuz } from '@/components/blog/MoreFromSuz';
 import PageBreadcrumbs from '@/components/seo/PageBreadcrumbs';
 import React from 'react';
 import Link from 'next/link';
@@ -11,6 +12,7 @@ import { blogPostContent } from '@/data/blogPostContent';
 import { getBlogPostCta } from '@/data/blogPostCtas';
 import {
   getBlogPostById,
+  getBlogShareImage,
   getBlogPublishedDate,
   getBlogPostSeoDescription,
   getBlogPostSeoTitle,
@@ -20,7 +22,6 @@ import {
 } from '@/data/blogPosts';
 import { buildMetaDescription, buildSeoTitle, getCanonicalUrl, resolveSocialImage } from '@/lib/seo';
 import { buildArticleJsonLd } from '@/lib/structuredData';
-import { siteMetadata } from '@/lib/siteMetadata';
 
 interface BlogPostProps {
   postId: string;
@@ -59,7 +60,7 @@ const BlogPost = ({ postId }: BlogPostProps) => {
   const pageTitle = getBlogPostSeoTitle(currentPost);
   const metaDescription = buildMetaDescription(getBlogPostSeoDescription(currentPost), currentPost.excerpt);
   const publishedTime = getBlogPublishedDate(currentPost);
-  const socialImage = resolveSocialImage(siteMetadata.defaultSocialImage);
+  const socialImage = resolveSocialImage(getBlogShareImage(currentPost));
 
   const isGated = currentPost.gated === true;
 
@@ -100,12 +101,22 @@ const BlogPost = ({ postId }: BlogPostProps) => {
 
       {postContent.heading}
       <p className="mb-4 text-sm text-muted-foreground">
-        By <Link href="/our-story#suz" rel="author" className="text-teal underline">Suz</Link>
+        By <Link href="/our-story#suz" rel="author" className="text-teal underline">Suzanne “Suz” Meinhardt</Link>
         {' · '}<time dateTime={publishedTime}>{publishedTime ? new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(publishedTime)) : currentPost.date}</time>
         {' · '}{currentPost.readTime}
       </p>
       <p className="mb-8 border-l-4 border-teal pl-4 text-lg leading-relaxed text-gray-700">{currentPost.excerpt}</p>
       <div className="article-reading">{postContent.body}</div>
+
+      {postId === 'retirement-freedom-or-identity-crisis' && (
+        <section className="my-8 space-y-3 border-l-4 border-teal pl-4">
+          <h2 className="text-xl font-semibold">What do you miss about work?</h2>
+          <p>Try this for one week. Miss the people? Put coffee with a friend on the calendar.
+            Miss being the one someone came to for help? Offer an hour of your time.</p>
+          <p>At the end of the week, ask yourself, “What would I love to do again?”</p>
+        </section>
+      )}
+      {!isGated && <MoreFromSuz number={currentPost.blogNumber} />}
 
       <BlogPostFacebookCta cta={getBlogPostCta(currentPost.id)} />
 
@@ -116,16 +127,15 @@ const BlogPost = ({ postId }: BlogPostProps) => {
   return withSeo(
     <div className="min-h-screen bg-background px-4 py-12 max-w-3xl mx-auto">
       <PageBreadcrumbs items={[{ name: "Blog", path: "/blog" }, { name: pageTitle, path: canonicalPath }]} />
-      <Link href="/blog" className="text-sm hover:underline mb-8 inline-block">← Back to Blog</Link>
-
-      <PageTopUtilityRow>
+      <PageTopUtilityRow className="flex-wrap justify-between gap-2">
+        <Link href="/blog" className="inline-flex min-h-11 items-center text-sm hover:underline">← Back to Blog</Link>
         <PageShareButton />
       </PageTopUtilityRow>
 
       {isGated ? (
         <BlogPasswordGate releaseLabel={getBlogReleaseLabel(currentPost)}>{postBody}</BlogPasswordGate>
       ) : (
-        <article>{postBody}</article>
+        <article className="[&>h1]:break-words max-[380px]:[&>h1]:text-3xl">{postBody}</article>
       )}
     </div>
   );

@@ -69,7 +69,7 @@ const Blog = ({ posts }: BlogProps) => {
       <header className="mb-8 max-w-2xl">
         <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-teal">Notes from Suz</p>
         <h1 className="text-4xl sm:text-5xl font-bold mb-4">The blog for living boldly.</h1>
-        <p className="text-lg leading-relaxed text-gray-700">Explore the blog for fresh perspectives on aging, plant-based living, and finding more joy in the everyday.</p>
+        <p className="text-lg leading-relaxed text-gray-700">New here? Start with <Link className="text-teal underline" href="/blog/retirement-freedom-or-identity-crisis">who you are after retirement</Link>, <Link className="text-teal underline" href="/blog/what-even-is-my-style-anymore">what your closet says about you</Link> or <Link className="text-teal underline" href="/blog/rebellious-guide-what-is-on-your-plate">what’s on your plate</Link>.</p>
       </header>
       <div className="relative mb-5">
         <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-teal" aria-hidden="true" />

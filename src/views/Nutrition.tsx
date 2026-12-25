@@ -45,6 +45,13 @@ const Nutrition = () => {
       </section>
       <section className="container mx-auto px-4 pb-12">
         <div className="bg-white border border-gray-200 rounded-3xl p-6 shadow-sm">
+          <h2 className="mb-3 text-2xl font-bold">What does a plant-based lunch look like?</h2>
+          <p className="mb-4 text-gray-700">
+            Try <Link href="/recipes/super-salad" className="text-teal underline">kale and Napa cabbage with edamame</Link> and
+            a jar of <Link href="/recipes/3-2-1-salad-dressing" className="text-teal underline">oil-free 3-2-1 dressing</Link>.
+            Prefer something warm? Try <Link href="/recipes/lo-mein-noodle-sauce" className="text-teal underline">sesame lo mein sauce</Link> on brown rice noodles.
+            For more ideas, open the <Link href="/guides/esselstyn-plant-based-jumpstart" className="text-teal underline">free Esselstyn Jumpstart booklet</Link>.
+          </p>
           <p className="text-gray-700">
             Pair this guide with the{' '}
             <Link href="/pillars/health" className="text-teal font-semibold hover:underline">

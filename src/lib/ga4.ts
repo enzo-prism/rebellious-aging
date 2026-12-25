@@ -1,3 +1,5 @@
+import { FACEBOOK_GROUP_URL, SUBSTACK_URL } from './constants';
+
 export const CONTACT_TYPEFORM_ID = 'DbY1YJrs';
 
 export const generateLeadMethods = {
@@ -229,4 +231,15 @@ export function recordFormLead(params: GenerateLeadParams): void {
   }
 
   trackGenerateLead(params);
+}
+
+// Measure intent only. Never turn an outbound click into a lead or pass a URL,
+// a query string or free-form link text into an event parameter.
+export function discoveryEvent(href: string, page: URL) {
+  const target = new URL(href, page.origin);
+  if (target.origin === page.origin && page.pathname.startsWith('/guides/') &&
+      target.pathname.startsWith('/recipes/')) return 'guide_to_recipe';
+  const destination = (target.origin + target.pathname).replace(/\/$/, '');
+  if (destination === FACEBOOK_GROUP_URL.replace(/\/$/, '')) return 'facebook_group_click';
+  if (destination === SUBSTACK_URL) return 'substack_profile_click';
 }

@@ -39,8 +39,8 @@ export const pillarContent: Record<string, PillarContent> = {
     ],
   },
   style: {
-    title: "Style - Dazzle",
-    description: "Style is not superficial—it is soulful, it is how you tell the world who you are without saying a word. Whether it is bright red lips, a daring scarf, or the perfect pair of vintage shoes and matching purse, style at Rebellious Aging is about expressing your true self—-bold, bright and unapologetically you. The time is now, so sparkle and shine with personality, play, panache and let your style dreams emerge.",
+    title: "Personal Style After 55",
+    description: "Dazzle is Suz’s word for personal style. Style is not superficial—it is soulful, it is how you tell the world who you are without saying a word. Whether it is bright red lips, a daring scarf, or the perfect pair of vintage shoes and matching purse, style at Rebellious Aging is about expressing your true self—-bold, bright and unapologetically you. The time is now, so sparkle and shine with personality, play, panache and let your style dreams emerge.",
     checklistTitle: "The Rebellious Style Essentials Checklist",
     checklistUrl: "https://drive.google.com/file/d/1oa-nYeacG8s1A0qABH86tO3A7f1gWK37/view?usp=sharing",
     galleryImages: [
@@ -57,10 +57,10 @@ export const pillarContent: Record<string, PillarContent> = {
         height: 1620
       },
       {
-        src: "/lovable-uploads/a624ace1-6dc9-4ab4-846c-176e441f514f.png",
-        description: "Timeless elegance meets modern rebellion",
-        width: 1080,
-        height: 1620
+        src: "/style/suz-pink-hat-denim-jacket.webp",
+        description: "A denim jacket, a simple black outfit and one unexpected touch. For Suz, it’s the pink hat.",
+        width: 768,
+        height: 1152
       }
     ],
   },

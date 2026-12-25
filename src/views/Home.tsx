@@ -22,15 +22,15 @@ import { HeroPhotoDressing, HeroSnow, HeroWreath, JoyBand, LightsGarland, Season
 import { HeroStrand, HeroWrapUp } from '@/components/seasonal/SeasonalClient';
 
 const heroImages = [
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg',
-  'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg',
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png', position: 'center 12%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png', position: 'center top' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png', position: 'center 30%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg', position: 'center 78%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg', position: 'center bottom' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg', position: '45% center' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg', position: '58% center' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg', position: 'center 30%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg', position: 'center 48%' },
 ] as const;
 
 const HERO_IMAGE_WIDTHS = [480, 768, 1080] as const;
@@ -92,8 +92,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
               You do not have to figure this stage of life out alone.
             </p>
             <p className="max-w-xl text-lg leading-relaxed text-gray-700">
-              Rebellious Aging is a warm, supportive community for women who want to age with
-              vitality, curiosity, laughter, confidence, and connection.
+              Pull up a chair. At Rebellious Aging, <Link href="/our-story#suz" className="text-teal underline">Suzanne “Suz” Meinhardt</Link> brings women together to talk about life after 55, from what’s in the closet to what’s next after retirement.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <FacebookGroupButton size="lg" className="min-h-12 text-base">Join the Facebook Group</FacebookGroupButton>
@@ -111,7 +110,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
             <Carousel setApi={setApi} aria-label="Life with Suz" opts={{ align: 'start', loop: true }}>
               <div className="relative overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
                 <CarouselContent className="ml-0">
-                  {heroImages.map((src, index) => (
+                  {heroImages.map(({ src, position }, index) => (
                     <CarouselItem key={src} className="basis-full pl-0">
                       <AspectRatio ratio={1} className="overflow-hidden bg-stone-100">
                         {requestedImages.has(index) && (
@@ -121,7 +120,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
                             sizes="(min-width: 1280px) 608px, (min-width: 1024px) 50vw, (min-width: 640px) 672px, calc(100vw - 2rem)"
                             alt={`Vibrant aging lifestyle ${index + 1}`}
                             className="h-full w-full object-cover"
-                            style={{ objectPosition: 'center 30%' }}
+                            style={{ objectPosition: position }}
                             width={768}
                             height={768}
                             loading={index === 0 ? 'eager' : 'lazy'}
@@ -162,7 +161,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
           <div className="mb-8 max-w-2xl">
             <p className="mb-3 text-sm font-semibold tracking-wide text-teal">Make yourself at home</p>
             <h2 className="text-3xl font-bold sm:text-4xl">What would feel good today?</h2>
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start where you are. Take what you need. There is no right order.</p>
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start with <Link href="/blog/retirement-freedom-or-identity-crisis" className="text-teal underline">life after retirement</Link>, a <Link href="/blog/what-even-is-my-style-anymore" className="text-teal underline">little closet detective work</Link> or a <Link href="/guides/esselstyn-plant-based-jumpstart" className="text-teal underline">first plant-based meal</Link>. There is no right order.</p>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             {startingPoints.map(({ title, description, href, label, icon: Icon }) => (

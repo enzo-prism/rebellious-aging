@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
 import PageTopUtilityRow from '@/components/share/PageTopUtilityRow';
-import { recipes, slugifyRecipeTitle } from '@/data/recipes';
+import { getRecipePairings, recipes, slugifyRecipeTitle } from '@/data/recipes';
 import { getAllRecipeIngredients, getAllRecipeInstructions, getRecipeSections } from '@/lib/recipeSections';
 import { buildMetaDescription, getCanonicalUrl } from '@/lib/seo';
 import { buildRecipeJsonLd } from '@/lib/structuredData';
@@ -46,6 +46,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
   }
 
   const canonicalUrl = getCanonicalUrl(canonicalPath);
+  const pairings = getRecipePairings(recipe);
   const metaDescription = buildMetaDescription(recipe.description);
 
   const instructionsForSchema = getAllRecipeInstructions(recipe);
@@ -63,7 +64,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
     prepTime: recipe.prepTime,
     cookTime: recipe.cookTime,
     totalTime: recipe.totalTime,
-    recipeYield: recipe.servings,
+    recipeYield: recipe.servings === 'Several servings' ? undefined : recipe.servings,
     recipeCategory: recipe.category,
     keywords: recipe.tags?.join(', '),
   });
@@ -73,7 +74,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
   return (
     <div className="recipe-page min-h-screen bg-background px-4 py-8 sm:py-12">
       <Seo
-        title={recipe.title}
+        title={recipe.seoTitle ?? recipe.title}
         description={metaDescription}
         canonicalPath={canonicalPath}
         canonicalUrl={canonicalUrl}
@@ -99,7 +100,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
             <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <Users className="h-4 w-4" />
-                <span>Serves {recipe.servings}</span>
+                <span>{/^\d+(-\d+)?\+?$/.test(recipe.servings) ? 'Serves ' : ''}{recipe.servings}</span>
               </div>
               {recipe.prepTime && (
                 <div className="flex items-center gap-2">
@@ -142,7 +143,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
             <div className="space-y-2 text-sm text-muted-foreground">
               <p>Category: <span className="capitalize">{recipe.category}</span></p>
               {recipe.author && <p>By {recipe.author}</p>}
-              {recipe.source && <p>Source: {recipe.source}</p>}
+              {recipe.source && recipe.source !== recipe.author && <p>Source: {recipe.source}</p>}
               {recipe.storageInstructions && <p>Storage: {recipe.storageInstructions}</p>}
             </div>
 
@@ -195,7 +196,11 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
                                 <span className="flex-shrink-0 w-7 h-7 bg-teal text-white print:bg-transparent print:text-black print:border print:border-black rounded-full flex items-center justify-center text-xs font-medium">
                                   {index + 1}
                                 </span>
-                                <span className="leading-relaxed">{step}</span>
+                                <span className="leading-relaxed">
+                                  {recipe.id === 12 && step.includes('3-2-1 dressing') ? (
+                                    <Link href="/recipes/3-2-1-salad-dressing" className="text-teal underline">{step}</Link>
+                                  ) : step}
+                                </span>
                               </li>
                             ))}
                           </ol>
@@ -208,6 +213,26 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
             })}
           </div>
         </div>
+
+        {pairings.length > 0 && (
+          <aside className="space-y-3 print:hidden">
+            <h2 className="text-xl font-semibold">More from the recipe box</h2>
+            <ul className="space-y-2">
+              {pairings.map(other => (
+                <li key={other.id}>
+                  <Link className="text-teal underline underline-offset-4" href={`/recipes/${slugifyRecipeTitle(other.title)}`}>
+                    {other.seoTitle ?? other.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            {(recipe.id === 5 || recipe.id === 12) && (
+              <Link className="inline-block text-teal underline" href="/guides/esselstyn-plant-based-jumpstart">
+                Open the free Esselstyn Jumpstart booklet
+              </Link>
+            )}
+          </aside>
+        )}
 
         <div className="flex flex-wrap gap-3 print:hidden">
             <Button asChild variant="outline" className="border-teal text-teal hover:bg-teal hover:text-white">

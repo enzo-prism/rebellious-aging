@@ -88,7 +88,9 @@ const Header = () => {
         <Link href="/" className="flex min-w-0 items-center gap-2.5" aria-label="Rebellious Aging home">
           <span className="relative shrink-0">
             <img 
-              src="/lovable-uploads/996bea95-9371-4561-b396-1e00f4198ca3.png" 
+              src="/logos/header-mark.webp"
+              width={144}
+              height={144}
               alt=""
               className="h-10 w-10 rounded-lg object-contain sm:h-12 sm:w-12"
             />

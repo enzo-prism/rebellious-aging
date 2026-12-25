@@ -67,7 +67,7 @@ Key conventions:
 - **Nutrition (`src/views/Nutrition.tsx`)** – Query-param-driven tabs that cover foundations, benefits, Dr. Esselstyn/Dr. Campbell material, “why & how,” and recipes.
 - **Blog (`/blog` + `/blog/:postId`)** – Metadata list plus long-form posts with canonical tags, share actions, and article navigation.
 - **Recipes (`/recipes` + `/recipes/:slug`)** – Plant-based recipe archive (`src/data/recipes.ts`) with individual recipe detail pages (`src/views/RecipeDetail.tsx`), plus the curated **Better Summer Recipes** page (`/recipes-for-a-better-summer`).
-- **Free Booklets & Guides (`/guides` + `/guides/:slug`)** – The free plant-based booklets Suz recommends (Esselstyn jumpstart, Campbell WFPB guide, and Suz's one-page starter), driven by `src/data/guides.ts` (`src/views/Guides.tsx` / `GuideDetail.tsx`). Each has its own shareable page and is surfaced in nav, on-site search, sitemap, and `llms.txt`.
+- **Free Booklets & Guides (`/guides` + `/guides/:slug`)** – The free plant-based booklets Suz recommends (Esselstyn jumpstart, Campbell WFPB guide, and Suz's four-page starter), driven by `src/data/guides.ts` (`src/views/Guides.tsx` / `GuideDetail.tsx`). Each has its own shareable page and is surfaced in nav, on-site search, sitemap, and `llms.txt`.
 - **Health sub-guides** – **Nutrition Guide** (`/pillars/health/nutrition-guide`, printable WFPB roadmap) and **Resource Guide** (`/pillars/health/resource-guide`, curated documentary/book/cookbook library).
 - **The Talk (`/the-talk`, `src/views/TheTalk.tsx`)** – "Be the CEO of Your Own Health" video talk plus the free guides, books, and documentaries Suz shares.
 - **Events** – **Community Events** (`/events`, live Zoom gatherings from `src/data/communityEvents.ts`) and **Speaking Events** (`/speaking-events` + `/speaking-events/:slug`, `src/data/speakingEvents.ts`).
@@ -113,9 +113,9 @@ to keep generated assets and metadata aligned.
 
 Current title-tag policy:
 
-- Homepage: `Rebellious Aging | Age Boldly, Live Loudly` (from the `/` entry in `seoRoutes.ts`)
-- Static routes: concise titles from `seoRoutes.ts` — short labels where possible (`Blog`, `Recipes`, `Welcome Letter`) and descriptive titles where clearer (e.g. `The Talk: Be the CEO of Your Own Health`, `Free Plant-Based Booklets & Guides`)
-- Blog and recipe detail routes: the content title only
+- Homepage: `Rebellious Aging with Suz | Confidence, Style & Life After 55` (from the `/` entry in `seoRoutes.ts`)
+- Static routes: concise titles from `seoRoutes.ts` — short labels where possible (`Blog`, `Recipes`, `Welcome Letter`) and descriptive titles where clearer (e.g. `The Talk with Suz | Plant-Based Guides, Books & Films`, `Free Plant-Based Booklets & Guides`)
+- Blog and recipe detail routes: the editorial search title when provided, otherwise the content title
 - No site-name suffix is appended to page titles
 
 ---

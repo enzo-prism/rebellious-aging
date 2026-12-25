@@ -101,6 +101,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.rebelwithsuz.com/video-series/plant-based-living</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.rebelwithsuz.com/guides</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1013,7 +1018,7 @@
   </url>
   <url>
     <loc>https://www.rebelwithsuz.com/blog/give-your-dream-a-january</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

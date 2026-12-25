@@ -24,7 +24,7 @@ const WelcomeLetter = () => {
         />
       )}
       <div className="container mx-auto px-4 max-w-4xl">
-        <div className="bg-white rounded-lg shadow-lg p-8 md:p-12">
+        <div className="bg-white rounded-lg shadow-lg p-5 sm:p-8 md:p-12">
           <div className="text-center mb-8">
             <PageTopUtilityRow>
               <PageShareButton />
@@ -44,7 +44,7 @@ const WelcomeLetter = () => {
               style, and sharing experiences.
             </p>
 
-            <div className="rounded-2xl border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-6 shadow-sm">
+            <div className="not-prose space-y-4 rounded-2xl border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-4 shadow-sm sm:p-6">
               <div className="mb-4 flex flex-col items-center gap-3 text-center sm:flex-row sm:text-left">
                 <FacebookLogoMark size="lg" />
                 <div>
@@ -61,7 +61,7 @@ const WelcomeLetter = () => {
                 questions and cheer one another on.
               </p>
               <div className="mt-4 flex justify-center">
-                <FacebookGroupButton size="lg">
+                <FacebookGroupButton size="lg" className="px-3 sm:px-6">
                   Continue on Facebook
                 </FacebookGroupButton>
               </div>

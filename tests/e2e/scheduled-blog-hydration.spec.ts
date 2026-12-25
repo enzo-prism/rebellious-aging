@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 
+import { blogPosts } from '../../src/data/blogPosts';
 import { NEW_BLOG_POSTS } from '../helpers/newBlogPosts';
 
 import { AT_WEBSITE_RELEASE, WEBSITE_RELEASE_POSTS } from '../helpers/scheduledBlogPosts';
@@ -7,12 +8,19 @@ import { AT_WEBSITE_RELEASE, WEBSITE_RELEASE_POSTS } from '../helpers/scheduledB
 const productionExport = process.env.PW_PRODUCTION_SERVER === 'true';
 const buildNow = new Date(process.env.BLOG_SCHEDULE_NOW ?? Date.now());
 const released = buildNow >= AT_WEBSITE_RELEASE;
-const newPostsReleased = NEW_BLOG_POSTS.filter((post) => new Date(post.publishedAt) <= buildNow);
+// Retain the independently verified October fixtures and include later issues.
+const issues = [
+  ...NEW_BLOG_POSTS,
+  ...blogPosts.filter(post => post.blogNumber > 118).map(({ id, blogNumber, dateSort }) => ({
+    id, blogNumber, publishedAt: dateSort.toISOString(),
+  })),
+];
+const newPostsReleased = issues.filter((post) => new Date(post.publishedAt) <= buildNow);
 const visibleCount = (released ? 115 : 109) + newPostsReleased.length;
 const latestNumber = visibleCount;
 const releasePosts = [
   ...WEBSITE_RELEASE_POSTS.map((post) => ({ ...post, released })),
-  ...NEW_BLOG_POSTS.map((post) => ({ ...post, released: new Date(post.publishedAt) <= buildNow })),
+  ...issues.map((post) => ({ ...post, released: new Date(post.publishedAt) <= buildNow })),
 ];
 
 test.describe('blog publication production hydration', () => {

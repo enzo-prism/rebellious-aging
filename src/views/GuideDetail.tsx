@@ -1,3 +1,4 @@
+import { siteMetadata } from '@/lib/siteMetadata';
 import PageBreadcrumbs from '@/components/seo/PageBreadcrumbs';
 import React from 'react';
 import Link from 'next/link';
@@ -49,7 +50,9 @@ const GuideDetail = ({ slug }: GuideDetailProps) => {
     inLanguage: 'en-US',
     isAccessibleForFree: true,
     learningResourceType: 'Guide',
-    author: guide.author ? { '@type': 'Person', name: guide.author } : undefined,
+    author: guide.author === 'Suz'
+      ? { '@type': 'Person', '@id': siteMetadata.author.id, name: siteMetadata.author.name }
+      : guide.author?.split(' & ').map(name => ({ '@type': 'Person', name })),
     publisher: { '@type': 'Organization', name: guide.source },
   };
 
@@ -58,17 +61,18 @@ const GuideDetail = ({ slug }: GuideDetailProps) => {
       <Seo jsonLd={jsonLd} />
 
       <div className="mx-auto max-w-4xl space-y-10">
-        <Link
-          href="/guides"
-          className="inline-block text-sm hover:underline focus-visible:underline focus-visible:outline-none"
-        >
-          ← Back to Free Guides
-        </Link>
-
-      <PageBreadcrumbs items={[{ name: "Free Guides", path: "/guides" }, { name: guide.title, path: canonicalPath }]} />
-        <PageTopUtilityRow className="-mt-4">
-          <PageShareButton />
-        </PageTopUtilityRow>
+        <div>
+          <PageBreadcrumbs items={[{ name: "Free Guides", path: "/guides" }, { name: guide.title, path: canonicalPath }]} />
+          <PageTopUtilityRow className="mb-0 flex-wrap justify-between gap-2 sm:mb-0">
+            <Link
+              href="/guides"
+              className="inline-flex min-h-11 items-center text-sm hover:underline focus-visible:underline focus-visible:outline-none"
+            >
+              ← Back to Free Guides
+            </Link>
+            <PageShareButton />
+          </PageTopUtilityRow>
+        </div>
 
         {/* Hero */}
         <div className="space-y-5">
@@ -155,6 +159,29 @@ const GuideDetail = ({ slug }: GuideDetailProps) => {
             </p>
           )}
         </div>
+
+        {guide.slug === 'suz-plant-based-starter' ? (
+          <section className="space-y-3 text-gray-700">
+            <h2 className="text-2xl font-bold text-gray-900">Rather read it right here?</h2>
+            <p>Start with Rachael J. Brown’s <em>For Fork’s Sake</em> on <Link className="text-teal underline" href="/the-talk#books">Suz’s bookshelf</Link>.
+              For movie night, try <em>Forks Over Knives</em> on the <Link className="text-teal underline" href="/the-talk#films">documentary list</Link>.</p>
+            <p>And of course, there’s <Link className="text-teal underline" href="/the-talk#poem">a poem by Suz</Link>.</p>
+          </section>
+        ) : (
+          <section className="space-y-3 text-gray-700">
+            <h2 className="text-2xl font-bold text-gray-900">What could I make tonight?</h2>
+            {guide.slug === 'esselstyn-plant-based-jumpstart' ? (
+              <p>Got a little brown rice left over? Start there. Pile on the kale, cabbage and edamame from
+                the <Link className="text-teal underline" href="/recipes/super-salad">Super Salad</Link>. No rice? Try quinoa.
+                Shake up <Link className="text-teal underline" href="/recipes/3-2-1-salad-dressing">3-2-1 dressing</Link> in a jar and give it all a toss.</p>
+            ) : (
+              <p>Pick a grain, add beans and see what vegetables are in the fridge.
+                Build <Link className="text-teal underline" href="/recipes/intro-to-a-buddha-bowl-rebel-remix">a Buddha bowl, rebel style</Link> or
+                try the <Link className="text-teal underline" href="/recipes/vegan-taco-bowl">taco bowl</Link>.</p>
+            )}
+            <Link className="inline-block text-teal underline" href="/facebook-group">Tell the group what ended up in your bowl</Link>
+          </section>
+        )}
 
         {/* Other guides */}
         {otherGuides.length > 0 && (

@@ -175,7 +175,7 @@ export const blogSeoById: Record<string, BlogSeoMeta> = {
     seoTitle: 'B12: The Little Vitamin With a Big Job',
   },
   'the-secret-strength-of-rest-days': {
-    seoTitle: 'The Strength of Rest Days',
+    seoTitle: 'What Counts as a Rest Day? Suz’s Follow-Up',
   },
   'the-15-second-shock-why-food-matters': {
     seoTitle: 'The 15-Second Shock About Food',
@@ -239,7 +239,7 @@ export const blogSeoById: Record<string, BlogSeoMeta> = {
     seoTitle: 'Prime, Not Past It',
   },
   'what-stayed-with-me-after-livelong-womens-conference': {
-    seoTitle: 'Livelong Women’s Conference Reflection',
+    seoTitle: 'What Suz Learned at the Livelong Women’s Conference',
     seoDescription:
       'Suz reflects on the Livelong Women’s Conference, source-vetting, movement, food, connection, and becoming CEO of your own health.',
   },
@@ -249,7 +249,7 @@ export const blogSeoById: Record<string, BlogSeoMeta> = {
       'Suz reflects on fashion versus style after 55, self-permission, visibility, confidence, and dressing in alignment with who you are now.',
   },
   'what-even-is-my-style-anymore': {
-    seoTitle: 'What Even Is My Style Anymore?',
+    seoTitle: 'How to Rediscover Your Personal Style After 55 in 5 Steps',
     seoDescription:
       'Use Suz’s five-step style exercise to rediscover what feels authentic, energized, visible, and aligned at this stage of life.',
   },
@@ -259,9 +259,9 @@ export const blogSeoById: Record<string, BlogSeoMeta> = {
       'Learn why balance improves with practice, how slow movement builds mastery, and five simple balance exercises for confident aging.',
   },
   'retirement-freedom-or-identity-crisis': {
-    seoTitle: 'Retirement: Freedom or Identity Crisis?',
+    seoTitle: 'Who Am I After Retirement? Finding Purpose Beyond Work',
     seoDescription:
-      'Suz explores retirement as emotional preparation, identity redesign, purpose, contribution, and one of life’s richest seasons.',
+      'Who are you when your job no longer sets the pace? Suz shares the questions that helped her rethink routine, purpose and connection after retirement.',
   },
   'the-cage-was-never-locked': {
     seoTitle: 'The Cage Was Never Locked',

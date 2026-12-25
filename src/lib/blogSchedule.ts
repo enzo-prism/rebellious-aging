@@ -8,18 +8,34 @@ export type BlogVisibilityContext = {
   env?: BlogScheduleEnv;
 };
 
-const readTimeZoneParts = (date: Date, timeZone: string) => {
-  const parts = new Intl.DateTimeFormat('en-US', {
-    timeZone,
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    hour: '2-digit',
-    minute: '2-digit',
-    second: '2-digit',
-    hourCycle: 'h23',
-  }).formatToParts(date);
+// Intl.DateTimeFormat construction dominates schedule checks, and every
+// visibility scan re-checks every post. Reuse one formatter per time zone.
+const timeZoneFormatters = new Map<string, Intl.DateTimeFormat>();
 
+const getTimeZoneFormatter = (timeZone: string) => {
+  let formatter = timeZoneFormatters.get(timeZone);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat('en-US', {
+      timeZone,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hourCycle: 'h23',
+    });
+    timeZoneFormatters.set(timeZone, formatter);
+  }
+  return formatter;
+};
+
+const readTimeZoneParts = (date: Date, timeZone: string) => {
+  const parts = getTimeZoneFormatter(timeZone).formatToParts(date);
+  return readParts(parts, timeZone);
+};
+
+const readParts = (parts: Intl.DateTimeFormatPart[], timeZone: string) => {
   const get = (type: Intl.DateTimeFormatPartTypes) => {
     const value = parts.find((part) => part.type === type)?.value;
     if (!value) {

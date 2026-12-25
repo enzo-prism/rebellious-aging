@@ -264,7 +264,7 @@ describe('blog post data', () => {
     expect(post).toMatchObject({
       title: 'Give Your Dream a January',
       blogNumber: 127,
-      date: '12/10/2026',
+      date: '12/25/2026',
       excerpt: 'Pick one thing to make room for, and start there.',
       seoDescription: 'Pick one thing to make room for, and start there.',
     });
