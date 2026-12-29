@@ -89,7 +89,8 @@ export const christmas2026: SeasonalTheme = {
 };
 
 /** The season this build knows about, or null to ship no seasonal script. */
-export const activeSeason: SeasonalTheme | null = christmas2026;
+// Keep the complete artwork available for preview. End automatic display after Christmas Day.
+export const activeSeason: SeasonalTheme | null = { ...christmas2026, endsOn: '2026-12-25' };
 
 /** sessionStorage key: the homepage wrap-up (ribbons, bow, confetti) has
  *  played this session. */

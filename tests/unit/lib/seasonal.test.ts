@@ -136,7 +136,7 @@ const on = (html: FakeElement) => html.getAttribute(SEASON_ATTRIBUTE) === 'chris
 
 describe('seasonal date gate', () => {
   it('ships Christmas 2026 on the Pacific calendar, Nov 27 to Dec 31 inclusive', () => {
-    expect(activeSeason).toBe(christmas2026);
+    expect(activeSeason).toEqual({ ...christmas2026, endsOn: '2026-12-25' });
     expect(christmas2026).toMatchObject({
       startsOn: '2026-11-27',
       endsOn: '2026-12-31',
