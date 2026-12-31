@@ -75,6 +75,17 @@ const dynamicChecks = [
 ];
 
 test.describe('Public route matrix', () => {
+  test('welcomes women of all ages on the homepage and in shared links', async ({ page }) => {
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    const title = 'Rebellious Aging | Age Boldly, Live Loudly';
+    await expect(page).toHaveTitle(title);
+    await expect(page.locator('.ra-hero')).toContainText('women of all ages');
+    for (const [attribute, prefix] of [['property', 'og'], ['name', 'twitter']]) {
+      await expect(page.locator(`meta[${attribute}="${prefix}:title"]`)).toHaveAttribute('content', title);
+      await expect(page.locator(`meta[${attribute}="${prefix}:description"]`)).toHaveAttribute('content', /women of all ages/);
+    }
+  });
+
   for (const path of routeMatrix) {
     test(`renders ${path} successfully`, async ({ page }) => {
       const response = await page.goto(path, { waitUntil: 'domcontentloaded' });

@@ -13,16 +13,16 @@ export interface SeoRouteConfig {
 export const seoRoutes: SeoRouteConfig[] = [
   {
     path: '/',
-    title: 'Rebellious Aging with Suz | Confidence, Style & Life After 55',
+    title: 'Rebellious Aging | Age Boldly, Live Loudly',
     description:
-      'Join Suz and a community of women exploring life after 55. Find your rhythm after retirement, rediscover your style or try a plant-based recipe.',
+      'Join Suz and women of all ages for honest stories about starting over, finding your style and trying something new. Pull up a chair. We saved you a seat.',
   },
   {
     path: '/our-story',
     title: 'Meet Suz & the Rebellious Aging Story',
     image: siteMetadata.author.image,
     description:
-      'Meet Suzanne “Suz” Meinhardt, founder of Rebellious Aging. Read her story, from a vintage poster to a community of women living boldly after 55.',
+      'Meet Suzanne “Suz” Meinhardt, founder of Rebellious Aging. Read her story, from a vintage poster to a community where women of all ages are welcome.',
   },
   {
     path: '/welcome-letter',

@@ -92,7 +92,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
               You do not have to figure this stage of life out alone.
             </p>
             <p className="max-w-xl text-lg leading-relaxed text-gray-700">
-              Pull up a chair. At Rebellious Aging, <Link href="/our-story#suz" className="text-teal underline">Suzanne “Suz” Meinhardt</Link> brings women together to talk about life after 55, from what’s in the closet to what’s next after retirement.
+              Pull up a chair. At Rebellious Aging, <Link href="/our-story#suz" className="text-teal underline">Suzanne “Suz” Meinhardt</Link> brings women of all ages together to talk about everything from what’s in the closet to what’s next in life.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <FacebookGroupButton size="lg" className="min-h-12 text-base">Join the Facebook Group</FacebookGroupButton>

@@ -55,7 +55,7 @@ const keyPaths = [
 export const buildLlmsText = () => [
   `# Rebellious Aging (${host})`,
   '',
-  'Suzanne “Suz” Meinhardt founded Rebellious Aging, a community for women exploring life after 55 through retirement stories, personal style, plant-based recipes and gratitude.',
+  'Suzanne “Suz” Meinhardt founded Rebellious Aging, a community where women of all ages share stories about retirement, personal style, plant-based living and gratitude.',
   '',
   '## Canonical site',
   `- ${toAbsoluteUrl('/')}`,
