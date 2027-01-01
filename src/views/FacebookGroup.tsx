@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -9,7 +7,8 @@ import { Sparkles, Users, Heart, Leaf, MessageCircle, Laugh } from 'lucide-react
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
 import PageTopUtilityRow from '@/components/share/PageTopUtilityRow';
-import { facebookGroupMonthlyHighlights } from '@/data/facebookGroupHighlights';
+import { getHomeBlogCards } from '@/data/blogPosts';
+import { getConversationStarters } from '@/data/facebookGroupHighlights';
 import { getSeoRouteByPath } from '@/data/seoRoutes';
 
 const highlightCards = [
@@ -38,6 +37,7 @@ const insideHighlights = [
 ];
 
 const FacebookGroup = () => {
+  const conversationStarters = getConversationStarters(getHomeBlogCards()[0]);
   const seoConfig = getSeoRouteByPath('/facebook-group');
 
   return (
@@ -64,7 +64,7 @@ const FacebookGroup = () => {
               Join the Rebellious Aging Circle
             </h1>
             <p className="text-lg sm:text-xl text-gray-700 leading-relaxed">
-              Aging boldly is an art, and it is better with friends. Step into a private space for women to explore vibrant health, unshakable confidence, and unapologetic style together.
+              Pull up a chair. Women of all ages are welcome here. Tell us what you’re trying, what made you laugh, or what’s been rattling around in your head.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <FacebookGroupButton size="lg" className="min-w-[240px]">
@@ -96,7 +96,7 @@ const FacebookGroup = () => {
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-teal/10 text-teal">
                     <Icon className="h-6 w-6" />
                   </div>
-                  <h3 className="text-xl font-semibold text-gray-900">{title}</h3>
+                  <h2 className="text-xl font-semibold text-gray-900">{title}</h2>
                   <p className="text-gray-600 leading-relaxed">{description}</p>
                 </div>
               ))}
@@ -120,34 +120,32 @@ const FacebookGroup = () => {
         </div>
       </section>
 
-      {/* Monthly highlights */}
+      {/* Conversation starters */}
       <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-r from-teal/10 via-white to-coral/10">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto space-y-8">
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 rounded-full border border-teal/20 bg-white px-4 py-1.5 text-sm font-semibold uppercase tracking-wide text-teal shadow-sm">
                 <Sparkles className="h-4 w-4" aria-hidden="true" />
-                Monthly Highlights
+                A question for you
               </div>
-              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gray-500">
-                {facebookGroupMonthlyHighlights.periodLabel}
-              </p>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl">
-                What We&apos;re Spotlighting
+                What’s been on your mind?
               </h2>
               <p className="text-lg leading-relaxed text-gray-700">
-                {facebookGroupMonthlyHighlights.introduction}
+                {conversationStarters.introduction}
               </p>
             </div>
 
             <div className="grid gap-6 md:grid-cols-3">
-              {facebookGroupMonthlyHighlights.highlights.map((highlight) => (
+              {conversationStarters.highlights.map((highlight) => (
                 <article
                   key={highlight.title}
                   className="rounded-2xl border border-teal/15 bg-white p-6 shadow-sm"
                 >
                   <h3 className="text-xl font-semibold text-gray-900">{highlight.title}</h3>
                   <p className="mt-3 leading-relaxed text-gray-700">{highlight.description}</p>
+                  <Link href={highlight.href} className="mt-3 inline-flex min-h-11 items-center font-semibold text-teal underline underline-offset-4">{highlight.label}</Link>
                 </article>
               ))}
             </div>
@@ -234,7 +232,7 @@ const FacebookGroup = () => {
               ].map(({ step, title, description }) => (
                 <div key={step} className="border border-teal/15 rounded-xl p-6 space-y-3 bg-teal/5">
                   <div className="text-sm font-semibold uppercase tracking-[0.3em] text-teal">{step}</div>
-                  <h3 className="text-xl font-semibold text-gray-900">{title}</h3>
+                  <h2 className="text-xl font-semibold text-gray-900">{title}</h2>
                   <p className="text-gray-700 leading-relaxed">{description}</p>
                 </div>
               ))}

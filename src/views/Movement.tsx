@@ -118,7 +118,7 @@ const Movement = () => {
                   <p>
                     Through extensive research, I discovered the incredible power of a whole-food, plant-based diet. I immersed myself in the works of pioneers like Dr. Caldwell Esselstyn and Dr. T. Colin Campbell, whose groundbreaking studies showed how food can prevent and even reverse chronic disease.
                   </p>
-                  <p>What started as a personal experiment quickly became a transformative experience — for my body, mind, and outlook on life. This powerful shift from the Standard American Diet (Sad) to a plant-based lifestyle is central to my story. Not only did my cholesterol numbers become acceptable, my weight stabilized without ever giving it a second thought, the arthritis in my hands vanished, my energy accelerated and I remain, at 83, vibrant and drug free. Going from accepting the status quo to challenging it, is the essence of Rebellious Aging.</p>
+                  <p>What started as a personal experiment quickly became a transformative experience — for my body, mind, and outlook on life. This powerful shift from the Standard American Diet (Sad) to a plant-based lifestyle is central to my story. Not only did my cholesterol numbers become acceptable, my weight stabilized without ever giving it a second thought, the arthritis in my hands vanished, my energy accelerated and at 83 I was still vibrant and drug free. Going from accepting the status quo to challenging it, is the essence of Rebellious Aging.</p>
                   <h2 className="text-2xl sm:text-3xl font-bold text-teal">
                     Rebellious Aging
                   </h2>
@@ -190,7 +190,7 @@ const Movement = () => {
                   
                   <div className="bg-white rounded-lg p-4 sm:p-6 border-l-4 border-coral shadow-sm animate-scale-fade">
                     <p className="italic text-coral font-medium">
-                      I believe it is still me in 2025.
+                      At 84, I still see myself in that poster.
                     </p>
                   </div>
                   
@@ -214,7 +214,7 @@ const Movement = () => {
           <div className="max-w-5xl mx-auto space-y-10">
             <div className="space-y-4 text-gray-700 text-base sm:text-lg leading-relaxed animate-on-scroll">
               <div>
-                <p className="text-sm uppercase tracking-[0.3em] text-teal-600 font-semibold mb-2">Suz's CV</p>
+                <p className="text-sm uppercase tracking-[0.3em] text-teal font-semibold mb-2">Suz's CV</p>
                 <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">In Case You Are Curious</h2>
               </div>
               <p>My journey has been fuelled by curiosity. Curiosity about how food, mindset, style, and movement shape the way we age and thrive. Over the years, that curiosity led me from a degree in biochemistry to exploring mindfulness, coaching, sustainability, and the power of plants to transform health and confidence.</p>
@@ -226,7 +226,7 @@ const Movement = () => {
                 <p className="text-xs font-semibold uppercase tracking-[0.3em] text-teal">Why It Lands</p>
                 <h3 className="text-2xl sm:text-3xl font-bold text-gray-900">What people notice when Suz is in the room</h3>
                 <p className="text-base sm:text-lg leading-relaxed text-gray-600">
-                  These endorsements reinforce what the speaking archive is designed to show: Suz pairs lived warmth with research, curiosity, and a message people genuinely want to hear.
+                  Here’s what a few of the people who’ve heard Suz speak had to say.
                 </p>
               </div>
 

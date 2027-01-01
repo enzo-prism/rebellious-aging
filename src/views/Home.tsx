@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, BookOpen, ChefHat, Heart, Leaf, Search, Shirt, Sparkles } from 'lucide-react';
 import PillarCard from '@/components/home/PillarCard';
+import WhatsNew from '@/components/home/WhatsNew';
 import LatestBlogBadge from '@/components/home/LatestBlogBadge';
 import LivingRoomSection from '@/components/home/LivingRoomSection';
 import WallOfLoveSection from '@/components/home/WallOfLoveSection';
@@ -22,15 +23,15 @@ import { HeroPhotoDressing, HeroSnow, HeroWreath, JoyBand, LightsGarland, Season
 import { HeroStrand, HeroWrapUp } from '@/components/seasonal/SeasonalClient';
 
 const heroImages = [
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png', position: 'center 12%' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png', position: 'center top' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png', position: 'center 30%' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg', position: 'center 78%' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg', position: 'center bottom' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg', position: '45% center' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg', position: '58% center' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg', position: 'center 30%' },
-  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg', position: 'center 48%' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491548/IMG_4177_jgopw9.png', position: 'center 12%', alt: 'Suz in a red sweater with her dog Gabe' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491546/Screenshot_2026-04-06_at_9.05.25_AM_wchjhz.png', position: 'center top', alt: 'Suz in a polka-dot headband holding a book about vegetables' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1775491547/Screenshot_2026-04-06_at_9.04.56_AM_g0sot5.png', position: 'center 30%', alt: 'Suz sitting in the sunshine beside a stack of books' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621574/IMG_7297_cldamj.jpg', position: 'center 78%', alt: 'Suz smelling purple flowers with Gabe beside her' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621600/IMG_7191_d2qhec.jpg', position: 'center bottom', alt: 'Suz leaning down to Gabe beside her vegetable book' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621631/IMG_7082_a0qnyp.jpg', position: '45% center', alt: 'Suz in a red skirt and heels pointing toward Gabe in the living room' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621666/IMG_6962_hbovuu.jpg', position: '58% center', alt: 'Suz and Gabe dressed up for lunch at a garden table' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774622273/IMG_6573_s5hok3.jpg', position: 'center 30%', alt: 'Suz in jeans and a navy shirt seated on a low brick wall' },
+  { src: 'https://res.cloudinary.com/dhqpqfw6w/image/upload/v1774621518/IMG_7527_hrk5sa.jpg', position: 'center 48%', alt: 'Suz in a pink cap walking Gabe through a field of flowers' },
 ] as const;
 
 const HERO_IMAGE_WIDTHS = [480, 768, 1080] as const;
@@ -78,7 +79,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
 
   return (
     <>
-      <section className="ra-hero relative px-4 py-6 sm:px-6 sm:py-10 lg:py-14">
+      <section data-section="welcome" className="ra-hero relative px-4 py-6 sm:px-6 sm:py-10 lg:py-14">
         <HeroStrand />
         <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-14">
           <div className="space-y-5 lg:space-y-6">
@@ -110,7 +111,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
             <Carousel setApi={setApi} aria-label="Life with Suz" opts={{ align: 'start', loop: true }}>
               <div className="relative overflow-hidden rounded-3xl border border-gray-200 shadow-sm">
                 <CarouselContent className="ml-0">
-                  {heroImages.map(({ src, position }, index) => (
+                  {heroImages.map(({ src, position, alt }, index) => (
                     <CarouselItem key={src} className="basis-full pl-0">
                       <AspectRatio ratio={1} className="overflow-hidden bg-stone-100">
                         {requestedImages.has(index) && (
@@ -118,7 +119,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
                             src={getCloudinaryHeroUrl(src, 768)}
                             srcSet={HERO_IMAGE_WIDTHS.map((width) => `${getCloudinaryHeroUrl(src, width)} ${width}w`).join(', ')}
                             sizes="(min-width: 1280px) 608px, (min-width: 1024px) 50vw, (min-width: 640px) 672px, calc(100vw - 2rem)"
-                            alt={`Vibrant aging lifestyle ${index + 1}`}
+                            alt={alt}
                             className="h-full w-full object-cover"
                             style={{ objectPosition: position }}
                             width={768}
@@ -153,15 +154,16 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
         <HeroWrapUp />
       </section>
 
+      <WhatsNew story={latestPosts[0]} />
       <WallOfLoveSection />
 
-      <section id="library-section" className="relative border-y border-teal/10 bg-[#f5f9f8] px-4 py-12 sm:px-6 lg:py-16">
+      <section id="library-section" data-section="library" className="relative border-y border-teal/10 bg-[#f5f9f8] px-4 py-12 sm:px-6 lg:py-16">
         <LightsGarland />
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 max-w-2xl">
             <p className="mb-3 text-sm font-semibold tracking-wide text-teal">Make yourself at home</p>
             <h2 className="text-3xl font-bold sm:text-4xl">What would feel good today?</h2>
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start with <Link href="/blog/retirement-freedom-or-identity-crisis" className="text-teal underline">life after retirement</Link>, a <Link href="/blog/what-even-is-my-style-anymore" className="text-teal underline">little closet detective work</Link> or a <Link href="/guides/esselstyn-plant-based-jumpstart" className="text-teal underline">first plant-based meal</Link>. There is no right order.</p>
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">Start with <Link href="/retirement" className="text-teal underline">life after retirement</Link>, a <Link href="/blog/what-even-is-my-style-anymore" className="text-teal underline">little closet detective work</Link> or a <Link href="/guides/esselstyn-plant-based-jumpstart" className="text-teal underline">first plant-based meal</Link>. There is no right order.</p>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             {startingPoints.map(({ title, description, href, label, icon: Icon }) => (
@@ -231,7 +233,7 @@ export default function Home({ latestPosts, latestPost }: HomeProps) {
         </div>
       </section>
 
-      <section className="border-y border-gray-200 bg-stone-50 px-4 py-12 sm:px-6 lg:py-16">
+      <section data-section="notebook" className="border-y border-gray-200 bg-stone-50 px-4 py-12 sm:px-6 lg:py-16">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div><p className="mb-3 text-sm font-semibold tracking-wide text-teal">From Suz’s notebook</p><h2 className="text-3xl font-bold sm:text-4xl">A little perspective for your day</h2></div>

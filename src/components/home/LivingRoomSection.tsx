@@ -14,7 +14,7 @@ const houseRules = [
 ] as const;
 
 const LivingRoomSection = () => (
-  <section className="relative overflow-hidden bg-gradient-to-b from-coral/10 via-coral/5 to-teal/5 section-padding">
+  <section data-section="living_room" className="relative overflow-hidden bg-gradient-to-b from-coral/10 via-coral/5 to-teal/5 section-padding">
     <div
       aria-hidden
       className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-coral/15 blur-3xl"

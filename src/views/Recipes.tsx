@@ -1,5 +1,7 @@
 'use client';
 
+import RecipeImage from '@/components/recipes/RecipeImage';
+
 import React, { useMemo } from 'react';
 import Link from 'next/link';
 import { useUrlFilters, UrlFiltersSync, writeParam, readAllowedValues } from '@/hooks/useUrlFilters';
@@ -285,9 +287,7 @@ const Recipes = () => {
                 return (
                     <Link key={recipe.id} href={`/recipes/${slug}`} className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4">
                     <Card className="h-full overflow-hidden border-gray-200 hover:border-teal transition">
-                      {recipe.image && (
-                        <img src={recipe.image} alt={recipe.imageAlt ?? recipe.title} className="h-48 w-full object-cover" loading="lazy" />
-                      )}
+                      <RecipeImage recipe={recipe} size="list" />
                       <CardHeader>
                         <p className="mb-2 text-sm font-semibold text-teal">{categories.find((category) => category.id === recipe.category)?.name ?? recipe.category}</p>
                         <CardTitle className="text-xl group-hover:text-teal transition-colors">
@@ -302,7 +302,7 @@ const Recipes = () => {
                         <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
                           <div className="flex items-center gap-1">
                             <Users className="w-4 h-4" />
-                            <span>Serves {recipe.servings}</span>
+                            <span>{/^\d/.test(recipe.servings) && !recipe.servings.includes('cup') ? 'Serves ' : ''}{recipe.servings}</span>
                           </div>
                           {recipe.prepTime && (
                             <div className="flex items-center gap-1">

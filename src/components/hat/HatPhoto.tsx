@@ -32,8 +32,7 @@ const HatPhoto = ({ image, sizes, priority = false, className, imageClassName }:
       height={image.height}
       alt={image.alt}
       loading={priority ? 'eager' : 'lazy'}
-      // React 18 has no camelCase fetchPriority; pass the raw attribute.
-      {...(priority ? { fetchpriority: 'high' } : {})}
+      fetchPriority={priority ? 'high' : 'auto'}
       decoding="async"
       className={cn('h-auto max-h-full w-auto max-w-full object-contain drop-shadow-xl', imageClassName)}
     />

@@ -45,8 +45,8 @@ test.describe('Production behavior regressions', () => {
   test('homepage requests responsive hero images only as they are selected', async ({ page }) => {
     await page.goto('/');
 
-    const firstImage = page.getByRole('img', { name: 'Vibrant aging lifestyle 1' });
-    const secondImage = page.getByRole('img', { name: 'Vibrant aging lifestyle 2' });
+    const firstImage = page.getByRole('img', { name: 'Suz in a red sweater with her dog Gabe' });
+    const secondImage = page.getByRole('img', { name: 'Suz in a polka-dot headband holding a book about vegetables' });
     const photoStatus = page.getByRole('status', { name: 'Current photo' });
     const nextControl = page.getByRole('button', { name: 'Next photo', exact: true });
 

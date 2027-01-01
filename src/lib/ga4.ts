@@ -239,6 +239,7 @@ export function discoveryEvent(href: string, page: URL) {
   const target = new URL(href, page.origin);
   if (target.origin === page.origin && page.pathname.startsWith('/guides/') &&
       target.pathname.startsWith('/recipes/')) return 'guide_to_recipe';
+  if (target.origin === page.origin && target.pathname.startsWith('/video-series/')) return 'suz_video_click';
   const destination = (target.origin + target.pathname).replace(/\/$/, '');
   if (destination === FACEBOOK_GROUP_URL.replace(/\/$/, '')) return 'facebook_group_click';
   if (destination === SUBSTACK_URL) return 'substack_profile_click';

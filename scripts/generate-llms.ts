@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { getPublicBlogPosts, getBlogPostSeoTitle, getBlogPostSeoDescription } from '../src/data/blogPosts';
 import { seoRoutes } from '../src/data/seoRoutes';
 import { recipes, slugifyRecipeTitle } from '../src/data/recipes';
+import { suzVideos, videoPath } from '../src/data/suzVideos';
 import { homeFaqs } from '../src/data/faqs';
 import { guides, getGuidePath } from '../src/data/guides';
 import { getSpeakingEventPath, speakingEvents } from '../src/data/speakingEvents';
@@ -28,6 +29,7 @@ const toAbsoluteUrl = (path: string) => {
 const keyPaths = [
   '/',
   '/our-story',
+  '/retirement',
   '/starter-kit',
   '/pillars/confidence',
   '/pillars/style',
@@ -46,6 +48,7 @@ const keyPaths = [
   '/recipes',
   '/recipes-for-a-better-summer',
   '/video-series',
+  ...suzVideos.map(videoPath),
   '/video-series/plant-based-living',
   '/facebook-group',
   '/contact',

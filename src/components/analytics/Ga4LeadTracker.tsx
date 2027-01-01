@@ -172,7 +172,10 @@ const Ga4LeadTracker = () => {
       if (!typeformLink) return;
       if (process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === 'true') {
         const eventName = discoveryEvent(typeformLink.href, new URL(window.location.href));
-        if (eventName) window.gtag?.('event', eventName);
+        if (eventName) {
+          const section = typeformLink.closest<HTMLElement>('[data-section]')?.dataset.section ?? 'content';
+          window.gtag?.('event', eventName, { section });
+        }
       }
       if (!isContactTypeformHref(typeformLink.href, window.location.origin)) {
         return;

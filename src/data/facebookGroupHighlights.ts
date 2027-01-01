@@ -1,37 +1,22 @@
-export interface FacebookGroupMonthlyHighlight {
-  title: string;
-  description: string;
-}
+import type { HomeBlogCard } from './blogListing';
+import { featuredVideo, suzVideos, videoPath } from './suzVideos';
 
-export interface FacebookGroupMonthlyHighlights {
-  periodLabel: string;
-  introduction: string;
-  highlights: FacebookGroupMonthlyHighlight[];
-}
+export const openingQuestion = 'What are you making room for this year?';
 
-/**
- * Public, privacy-safe themes to feature on the Facebook Group page.
- * Refresh this single object each month; never include member names or private posts.
- */
-export const facebookGroupMonthlyHighlights: FacebookGroupMonthlyHighlights = {
-  periodLabel: 'August 2026',
-  introduction:
-    'A rotating snapshot of the public themes behind the private circle. Member names, stories, and conversations stay inside the group.',
+export const getConversationStarters = (story?: HomeBlogCard) => ({
+  introduction: 'Start with one of Suz’s stories, then pull up a chair. Member names, stories, and conversations stay inside the group.',
   highlights: [
-    {
-      title: 'Plant-Strong Possibilities',
-      description:
-        'Simple ways to add more whole plants to your plate without turning everyday meals into another source of pressure.',
-    },
-    {
-      title: 'Confidence, One Brave Choice at a Time',
-      description:
-        'Questions and encouragement for challenging limiting beliefs and letting your inner sparkle show.',
-    },
-    {
-      title: 'Style That Feels Like You',
-      description:
-        'Playful inspiration for expressing personality through color, accessories, and unapologetic self-expression.',
-    },
+    ...(story ? [{
+      title: story.id === 'give-your-dream-a-january' ? openingQuestion : 'What did Suz’s latest story bring to mind?',
+      description: story.excerpt,
+      href: '/blog/' + story.id,
+      label: 'Read ' + story.title,
+    }] : []),
+    ...[featuredVideo, suzVideos[0]].map(video => ({
+      title: video.question,
+      description: video.description,
+      href: videoPath(video),
+      label: 'Watch ' + video.title,
+    })),
   ],
-};
+});

@@ -1,3 +1,4 @@
+import RecipeImage from '@/components/recipes/RecipeImage';
 import React from 'react';
 import Link from 'next/link';
 import { Clock, ChefHat, Users } from 'lucide-react';
@@ -32,14 +33,7 @@ const Recipes = () => {
           return (
               <Link key={recipe.id} href={`/recipes/${slug}`} className="group">
               <Card className="h-full overflow-hidden border-gray-200 hover:border-teal transition">
-                {recipe.image && <div className="relative">
-                  <img
-                    src={recipe.image}
-                    alt={recipe.imageAlt ?? recipe.title}
-                    className="h-40 w-full object-cover"
-                    loading="lazy"
-                  />
-                </div>}
+                <RecipeImage recipe={recipe} size="small" />
                 <CardHeader>
                   <CardTitle className="text-lg group-hover:text-teal transition-colors">
                     {recipe.title}

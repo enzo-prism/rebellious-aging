@@ -15,7 +15,7 @@ const linkGroups = [
       ['/blog', 'Blog'], ['/guides', 'Free Booklets & Guides'], ['/video-series', 'Video Series'],
       ['/pillars/confidence', 'Confidence'], ['/pillars/style', 'Style'],
       ['/pillars/health', 'Health'], ['/pillars/gratitude', 'Gratitude'],
-      ['/dr-seuss', 'Dr. Seuss & Aging'],
+      ['/retirement', 'Life after retirement'], ['/dr-seuss', 'Dr. Seuss & Aging'],
     ],
   },
   {
@@ -43,8 +43,15 @@ const linkGroups = [
 
 const footerLinkClass = 'inline-flex min-h-11 items-center py-2 text-gray-600 transition-colors hover:text-teal hover:underline';
 
+// The exported page may be read in a later year. Keep the first client render identical.
+const CopyrightYear = () => {
+  const [year, setYear] = React.useState<number>();
+  React.useEffect(() => { setYear(new Date().getFullYear()); }, []);
+  return year ? <>{year} </> : null;
+};
+
 const Footer = () => (
-  <footer className="border-t border-teal/10 bg-[#f6f8f5] pb-8 pt-12 sm:pt-16">
+  <footer data-section="footer" className="border-t border-teal/10 bg-[#f6f8f5] pb-8 pt-12 sm:pt-16">
     <div className="container mx-auto px-4 sm:px-6">
       {/* Seasonal layer: plain markup, hidden unless <html data-ra-season> is set (src/seasonal.css). */}
       <p className="ra-season-only ra-show-flex ra-footer-greeting mb-10 rounded-2xl border border-coral/15 bg-white px-5 py-4 text-base leading-relaxed text-gray-700 shadow-sm">
@@ -87,7 +94,7 @@ const Footer = () => (
       </nav>
       <div className="mt-10 space-y-4 border-t border-teal/10 pt-6">
         <p className="max-w-4xl text-sm leading-relaxed text-gray-600"><strong>Medical Disclaimer:</strong> The information provided on this website is for educational purposes only and is not intended as medical advice. Always consult with a qualified healthcare professional before making significant changes to your diet or lifestyle.</p>
-        <p className="text-sm text-gray-600">&copy; {new Date().getFullYear()} Rebellious Aging. All rights reserved.</p>
+        <p className="text-sm text-gray-600">&copy; <CopyrightYear />Rebellious Aging. All rights reserved.</p>
       </div>
       <PrismSignature />
     </div>

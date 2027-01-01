@@ -12,7 +12,7 @@ export const videoSeriesData: VideoSeriesContent[] = [
   {
     id: "episode-1",
     title: "Introduction to Rebellious Aging",
-    description: "Challenge ageist stereotypes and embrace bold living after 50. Discover what it means to live rebelliously and unapologetically, breaking free from society's expectations about aging.",
+    description: "Meet Suz and hear what got her asking who gets to decide how a woman should act at her age.",
     youtubeId: "gOiIN6jx_tM",
     episodeNumber: 1,
     duration: "12:34",
@@ -21,7 +21,7 @@ export const videoSeriesData: VideoSeriesContent[] = [
   {
     id: "episode-2",
     title: "The Three Pillars of Rebellious Aging",
-    description: "Explore the foundation of rebellious living through our three core pillars: Confidence (A Rebel's Superpower), Style (Dazzle), and Health (Nourish to Flourish). Learn how to thrive boldly in every aspect of life.",
+    description: "In this early conversation, Suz introduces three of her favorite subjects, confidence, style and health. She’s since added a fourth, gratitude.",
     youtubeId: "Gj6QCF-1uaI",
     episodeNumber: 2,
     duration: "7:36",
@@ -48,7 +48,7 @@ export const videoSeriesData: VideoSeriesContent[] = [
 ];
 
 export const videoSeriesInfo = {
-  title: "Video Series",
+  title: "Videos with Suz",
   subtitle: "Your guide to rebellious aging",
-  description: "Join our empowering video journey that challenges everything you thought you knew about aging. Learn to live boldly, age unapologetically, and thrive after 50 with confidence, style, and vibrant health."
+  description: "A pair of dancing boots still in the box. A good dog with too many tricks. A few of the things rattling around in Suz’s head."
 };

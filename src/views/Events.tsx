@@ -23,7 +23,7 @@ const joinSteps = [
       'Every event lives inside the Rebellious Aging community on Facebook. Membership is free — just answer a couple of quick questions to be approved.',
   },
   {
-    title: 'Sign up and pick your times',
+    title: 'Email Suz your preferred times',
     description:
       'Fill out the short form and let us know which days and times work for you. The more responses we get, the better we can choose a slot that suits everyone.',
   },
@@ -34,7 +34,7 @@ const joinSteps = [
   },
 ];
 
-const SignupForm = () => {
+const AvailabilityForm = () => {
   const [facebookMember, setFacebookMember] = React.useState(false);
   const [emailDraft, setEmailDraft] = React.useState('');
   const draftRef = React.useRef<HTMLTextAreaElement>(null);
@@ -91,10 +91,10 @@ const SignupForm = () => {
       onSubmit={handleSubmit}
       className="flex h-full flex-col rounded-[2rem] border border-teal/20 bg-white p-6 shadow-sm md:p-8"
     >
-      <h3 className="text-2xl font-bold text-gray-900">Save your spot</h3>
+      <h3 className="text-2xl font-bold text-gray-900">When could you join us?</h3>
       <p className="mt-2 text-sm leading-relaxed text-gray-600">
-        The date is open on purpose — tell us when works and we&apos;ll schedule it for the time that suits the most
-        people.
+        This form prepares an email to Suz. Send it from your email account to share your preferences.
+        There’s no reservation or ticket to book.
       </p>
 
       <div className="mt-6 space-y-5">
@@ -191,7 +191,7 @@ const SignupForm = () => {
           </p>
         )}
         <p className="mt-2 text-center text-xs text-muted-foreground">
-          Use “Email my availability” to open your email app, or prepare a draft for webmail. Send the email to complete your registration.
+          Use “Email my availability” to open your email app, or prepare a draft for webmail. Send the email to share your availability.
         </p>
         {emailDraft && (
           <div className="mt-5 rounded-xl border border-teal/20 bg-teal/5 p-4">
@@ -251,8 +251,8 @@ const Events = () => {
                   <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#0548b8]">Members only</p>
                 </div>
                 <p className="mt-4 leading-relaxed text-gray-700">
-                  These calls are free, but they happen inside our private Facebook group — that is where the Zoom link
-                  is posted. Join the circle and you are in.
+                  We’ll share the date and Zoom link inside the private Facebook group once we have a time.
+                  You’re welcome to join the group even if you can’t make the call.
                 </p>
                 <FacebookGroupButton variant="primary" size="lg" className="mt-5 w-full px-3 sm:px-6">
                   Join the Facebook Group
@@ -261,7 +261,7 @@ const Events = () => {
             </div>
           </section>
 
-          {/* Next event + signup */}
+          {/* Proposed gathering */}
           <section className="grid gap-6 lg:grid-cols-2">
             {/* Event card */}
             <article className="flex flex-col rounded-[2rem] border border-gray-200 bg-white p-6 shadow-sm md:p-8">
@@ -316,8 +316,8 @@ const Events = () => {
               </p>
             </article>
 
-            {/* Signup form */}
-            <SignupForm />
+            {/* Availability form */}
+            <AvailabilityForm />
           </section>
 
           {/* How to join */}

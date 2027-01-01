@@ -33,7 +33,7 @@ describe('VideoCard', () => {
 
     expect(screen.getByTitle('Live Boldly')).toHaveAttribute(
       'src',
-      'https://www.youtube.com/embed/example-id?autoplay=1'
+      'https://www.youtube.com/embed/example-id?autoplay=1&cc_load_policy=1&enablejsapi=1&playsinline=1'
     );
   });
 });

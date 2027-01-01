@@ -9,6 +9,7 @@ export interface Recipe {
   tags: string[];
   image?: string;
   imageAlt?: string;
+  illustrated?: boolean;
   storageInstructions?: string;
   suzNotes?: string;
   prepTime?: string;
@@ -165,6 +166,9 @@ export const recipes: Recipe[] = [
     {
       id: 5,
       title: '3-2-1 Salad Dressing',
+      image: '/recipes/3-2-1-salad-dressing.webp',
+      imageAlt: 'A spoonful of balsamic dressing with Dijon mustard and maple syrup',
+      illustrated: true,
       seoTitle: 'Oil-Free 3-2-1 Salad Dressing with Balsamic & Dijon',
       description: 'Shake up three parts balsamic vinegar, two parts Dijon mustard and one part maple syrup. That’s it. Three ingredients, two minutes and no oil.',
       servings: 'Several servings',
@@ -254,6 +258,9 @@ export const recipes: Recipe[] = [
     {
       id: 7,
       title: 'Lo Mein Noodle Sauce',
+      image: '/recipes/lo-mein-noodle-sauce.webp',
+      imageAlt: 'Sesame and walnut sauce beside a bowl of brown rice noodles',
+      illustrated: true,
       seoTitle: 'Oil-Free Lo Mein Noodle Sauce with Sesame & Walnuts',
       description: 'Blend toasted sesame seeds, walnuts, tamari and ginger into a creamy, oil-free lo mein sauce in 10 minutes. Suz serves it with brown rice noodles.',
       author: 'Rip Esselstyn',
@@ -405,6 +412,9 @@ export const recipes: Recipe[] = [
     {
       id: 12,
       title: 'Super Salad',
+      image: '/recipes/super-salad.webp',
+      imageAlt: 'Shredded kale and Napa cabbage tossed with blueberries, edamame and vegetables',
+      illustrated: true,
       seoTitle: 'Ann Esselstyn’s Kale & Napa Cabbage Super Salad',
       description: 'Toss ribbons of kale and Napa cabbage with edamame, blueberries and Jane’s 3-2-1 dressing. Ann Esselstyn’s Super Salad serves four to six.',
       author: 'Ann Esselstyn',

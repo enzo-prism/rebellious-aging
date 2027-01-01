@@ -6,6 +6,7 @@ test.describe('Command palette', () => {
     page.on('pageerror', (error) => errors.push(error.message));
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
+    await expect(page.locator('footer')).toContainText(/© \d{4} Rebellious Aging/);
 
     await page.keyboard.press(process.platform === 'darwin' ? 'Meta+K' : 'Control+K');
     await expect(page.locator('[role=\"dialog\"]')).toBeVisible();
@@ -31,6 +32,8 @@ test('typing and keyboard navigation work while the palette index is loading', a
     }] });
   });
   await page.goto('/');
+  // The shortcut listener is attached during hydration, after the initial HTML loads.
+  await expect(page.locator('footer')).toContainText(/© \d{4} Rebellious Aging/);
   await page.keyboard.press(process.platform === 'darwin' ? 'Meta+K' : 'Control+K');
   const dialog = page.getByRole('dialog', { name: 'Search Rebellious Aging' });
   await expect(dialog.getByRole('status')).toContainText('Loading search');

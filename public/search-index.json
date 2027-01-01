@@ -40,11 +40,21 @@
     ]
   },
   {
+    "id": "page:/retirement",
+    "type": "page",
+    "title": "Life After Retirement | Finding Purpose with Suz",
+    "path": "/retirement",
+    "summary": "What do you miss about work? What are you happy to leave behind? Explore Suz’s stories about identity, friendship and trying something new after retirement.",
+    "tags": [
+      "page"
+    ]
+  },
+  {
     "id": "page:/events",
     "type": "page",
     "title": "Community Events",
     "path": "/events",
-    "summary": "Live Zoom gatherings Suz hosts for the Rebellious Aging community — free for members of our private Facebook group, where every meeting link is shared.",
+    "summary": "Tell Suz when you could join a free Zoom conversation and what you’d like to discuss. Look for dates in the private Facebook group.",
     "tags": [
       "page"
     ]
@@ -124,7 +134,7 @@
     "type": "page",
     "title": "Aging Boldly: Videos with Suz",
     "path": "/video-series",
-    "summary": "Stream short, rebellious conversations with Suz covering confidence, style, whole-food living, and community.",
+    "summary": "Watch Suz try line dancing at 84, talk about retirement and personal style, and spend time with Gabe. Read along with the transcripts.",
     "tags": [
       "page"
     ]
@@ -132,7 +142,7 @@
   {
     "id": "page:/blog",
     "type": "page",
-    "title": "Life After 55 with Suz | Retirement, Style & Plant-Based Living",
+    "title": "Stories by Suz | Retirement, Style & Plant-Based Living",
     "path": "/blog",
     "summary": "Read Suz’s stories about finding purpose after retirement, dressing like yourself, eating more plants and making room for joy.",
     "tags": [
@@ -170,16 +180,6 @@
     ]
   },
   {
-    "id": "page:/video-series/plant-based-living",
-    "type": "page",
-    "title": "Whole-Food, Plant-Based Living with Suz",
-    "path": "/video-series/plant-based-living",
-    "summary": "Watch Suzanne Meinhardt explore what goes on your plate, why she starts by adding plants and how a Dr. Seuss book got her thinking about aging.",
-    "tags": [
-      "page"
-    ]
-  },
-  {
     "id": "page:/guides",
     "type": "page",
     "title": "Free Plant-Based Booklets & Guides",
@@ -204,7 +204,7 @@
     "type": "pillar",
     "title": "Confidence - A Rebel's Superpower",
     "path": "/pillars/confidence",
-    "summary": "Rebels don't shrink back, they rise up. Confidence in your 50's, 60's, 70's, 80's, and beyond is about knowing your worth, owning your story, and most importantly embracing the power of your wisdom. At Rebellious Aging we are here to help you silence the inner critic, shake off limiting, and outdated beliefs and reignite your self-assurance. This is your time to show up boldly, speak your truth, and radiate the kind of confidence that does NOT ask permission.",
+    "summary": "“I think confidence is evidence wearing high heels.” That’s how Suz puts it. Think of something you do without a second thought today that used to make you nervous. There’s your evidence. And if you’d rather wear your tennis shoes, Suz wore hers to line dancing.",
     "tags": [
       "pillar",
       "confidence"
@@ -213,9 +213,9 @@
   {
     "id": "pillar:style",
     "type": "pillar",
-    "title": "Personal Style After 55",
+    "title": "Personal Style at Any Age",
     "path": "/pillars/style",
-    "summary": "Dazzle is Suz’s word for personal style. Style is not superficial—it is soulful, it is how you tell the world who you are without saying a word. Whether it is bright red lips, a daring scarf, or the perfect pair of vintage shoes and matching purse, style at Rebellious Aging is about expressing your true self—-bold, bright and unapologetically you. The time is now, so sparkle and shine with personality, play, panache and let your style dreams emerge.",
+    "summary": "Suz bought two pairs of pink flats, thirty years apart. The second pair replaced the first because she’d worn them out. That’s personal style. What’s the one thing you hope never wears out?",
     "tags": [
       "pillar",
       "style"
@@ -2849,16 +2849,128 @@
     "updatedAt": "2026-12-25T08:00:00.000Z"
   },
   {
+    "id": "video:leave-room-to-be-surprised",
+    "type": "video",
+    "title": "Leave a Little Room to Be Surprised",
+    "path": "/video-series/leave-room-to-be-surprised",
+    "summary": "Suz wrote a blog. Then she wrote another. By the time she looked up, she was 126 stories in and having a wonderful time.",
+    "tags": [
+      "video",
+      "Suz",
+      "Trying something new at 84"
+    ],
+    "content": "Hi everyone. I love this one for today. Leave a little room to be surprised. So, here I am at 84 and I'm still discovering things I like doing, things I'm willing to try, and things I have absolutely no interest in doing again. All three are valuable information. When I think about uncertainty, I tend to think about what could go wrong. But some of the best parts of my life started with something I couldn't predict. I didn't set out to call myself the accidental blogger. I wrote. Then I wrote again. Somewhere along the way, I looked up and realized I was having a very good time and I was 126 blogs in. So here's what I'd love you to consider. Where have you decided you already know something would go? Maybe you'd feel silly in that class. Maybe nobody would come to the thing you'd like to host. Maybe you'd be the oldest person in the room. Well, I've been the oldest person in plenty of rooms. I still like to see who shows up. What's one thing you'd try if you left a little room to be surprised? Leave a little room to be surprised. Put yourself out there. We're beginning a new year soon and you can just blossom in this new year if you don't fear failure. You must not fear failure. It is a data point. And if you host an event and nobody shows, that's a data point. That's not failure. It just means, oh, well, maybe you didn't frame the invitation quite right to make it really exciting. There's so many possibilities. And always remember the power of the pivot and always be extra. Do not quit. And I look forward to the next time. See you soon. Love you.",
+    "updatedAt": "2026-12-31T22:03:23Z"
+  },
+  {
+    "id": "video:gabe-shows-off-his-tricks",
+    "type": "video",
+    "title": "Gabe Shows Off His Tricks",
+    "path": "/video-series/gabe-shows-off-his-tricks",
+    "summary": "Shake, spin, crawl. Gabe knows so many tricks that Suz has a little trouble remembering them all.",
+    "tags": [
+      "video",
+      "Suz",
+      "Suz and Gabe"
+    ],
+    "content": "Go down, down, down stay. Okay, good boy. Good boy. Head down, head down, head down. Good boy. Okay, Gabe, down, down, over, over. Oh, good boy. Yay. Baby, what about spin? Oh, spin, spin. Oh, the other way. Good boy. Love you. Okay, how about... Oh. Good boy. Gabe, can you catch it? Catch it. Yay. Good boy. What else can you do that I can't think of all the things? Too many tricks. You know them all? Okay, Gabe, down. Down. Sit. Shake. Let's just shake. Shake. What else do you know? You know so many, but I can't remember. It's hard to remember. Okay, how about down? Down, down, down, down. Come on. Crawl, crawl, crawl. Oh. Oh, good boy, Gabey. Ah.",
+    "updatedAt": "2026-12-30T02:02:23Z"
+  },
+  {
+    "id": "video:give-it-a-tuesday",
+    "type": "video",
+    "title": "Give It a Tuesday",
+    "path": "/video-series/give-it-a-tuesday",
+    "summary": "The line dancing boots are still in the box. Suz is on lesson eleven or twelve. An illustrated story about going once, in the shoes you already own.",
+    "tags": [
+      "video",
+      "Suz",
+      "Trying something new at 84"
+    ],
+    "content": "I'm 84 years old and I still hear that voice that says, who the heck do you think you are? You can't do this. What are you thinking? I just don't argue with it anymore. I simply smile and keep going anyway. Maybe courage is refusing to let self-doubt drive. Have you ever wanted to try something new and somehow it turned into a five-year commitment before you even began? And I might like to line dance becomes, what if I buy the boots and I'm still terrible six months from now? Well, how about just giving it a Tuesday? Go once. Wear the shoes you already own. Find out if you like the music. See whether you spend half the class laughing at your feet and the other half forgetting you are nervous. Afterward, ask yourself one question. Would I like to do this again? I love that question because you get to answer it with something you actually experienced. I tried the line dancing. I'm on lesson 11 or 12. I have the boots. I've never taken them out of the box yet. And there are moments when my feet and the instructions appear to be attending two different classes. But here's the point. I keep showing up. Being a beginner gives you permission to be curious, to laugh, to get something wrong without making it be something terrible about yourself. Looking a little foolish might be part of having a very good time and learning a lot of new things. I'm willing to risk it. Are you?",
+    "updatedAt": "2026-12-23T22:03:06Z"
+  },
+  {
+    "id": "video:a-beginner-at-84",
+    "type": "video",
+    "title": "A Beginner at 84",
+    "path": "/video-series/a-beginner-at-84",
+    "summary": "“Which button do I press?” Suz remembers making her first videos and the pleasure of being brand new at something.",
+    "tags": [
+      "video",
+      "Suz",
+      "Trying something new at 84"
+    ],
+    "content": "Hi everyone, it's Suz here again and I'm on the second chat about my quote, don't fear failure, fear being in the same exact place next year as you are this year. And so today, day two, I'm talking about give yourself permission to be new. What a concept. At 84, I still walk into a room and be the beginner. My ego would like a word about that. I think that's one reason we put things off. We spent decades getting good at what we do. Then we try something new and suddenly we're the one asking, which button do I press? I've had plenty of those moments when I started making videos. Eventually, I pressed the button And here we are. So if there's something you've been wanting to try, give yourself permission to be a little awkward. Ask the question. Take the beginner class. Let somebody show you where the button is. Being new at something is one of the pleasures we get to keep at every age. Good advice, right? Love you guys. Don't quit. And press the follow button, please. Thank you. See you tomorrow. Bye. Thank you.",
+    "updatedAt": "2026-12-20T02:01:32Z"
+  },
+  {
+    "id": "video:two-pairs-of-pink-flats",
+    "type": "video",
+    "title": "Two Pairs of Pink Flats",
+    "path": "/video-series/two-pairs-of-pink-flats",
+    "summary": "A book on Suz’s shelf reminds her of a favorite pair of shoes and the second pair she bought thirty years later.",
+    "tags": [
+      "video",
+      "Suz",
+      "Confidence and personal style"
+    ],
+    "content": "Hi everyone, I'm Suz and welcome to One Minute with the Accidental Blogger. So this morning I was rummaging around in my private library that you can see in the back, looking for inspiration for my Facebook group. And I came upon a book that I really have enjoyed. I really like all things Coco Chanel. I love the brand. I don't buy it. Actually, I have bought it in my 80 years of life. two pairs of pink flats 30 years apart, one replacing the pair that wore out, and that was my splurge. But I digress because I found this book, like I said, and I love, love, love Coco Chanel. I love her story. I love the classiness of her. I love seeing her clothing. And I know there's a whole story behind the guy. His name is Karl Lagerfeld, and he's a German clothing designer, and he is responsible for single-handedly reviving and modernizing the French fashion house Chanel. But what I wanted to share for the ladies that are listening, actually, this is kind of good information for the guys too, but two quotes that were in the book that I want to share with you. A girl should be two things, classy and fabulous. And I say, duh, because aren't we, aren't we just by definition of girls or women? Classy and fabulous? I think so. But here's the other one. There was another one too that caught my attention. And this is for everybody. The most courageous act is still to think for yourself. Think aloud. Love that. Okay, you guys, remember, don't quit be extra be too much love you bye",
+    "updatedAt": "2026-12-16T19:02:56Z"
+  },
+  {
+    "id": "video:confidence-wearing-high-heels",
+    "type": "video",
+    "title": "Confidence Wearing High Heels",
+    "path": "/video-series/confidence-wearing-high-heels",
+    "summary": "Does confidence come first? Suz has a theory, and a pair of high heels has something to do with it.",
+    "tags": [
+      "video",
+      "Suz",
+      "Confidence and personal style"
+    ],
+    "content": "Hi everyone, I'm Suz. Welcome to One Minute with the Accidental Blogger. Here's what's been rattling around in my mind today, and I really want you to think about this one because it's pretty heavy. Confidence. People think confidence comes first. I don't. I think confidence is evidence wearing high heels. What do you think? Think about that. Confidence is evidence wearing high heels. To that point, I say to you, be too much. Be extra. Love you guys. See you soon.",
+    "updatedAt": "2026-11-23T02:02:26Z"
+  },
+  {
+    "id": "video:retirement-needs-something-to-move-toward",
+    "type": "video",
+    "title": "Retirement Needs Something to Move Toward",
+    "path": "/video-series/retirement-needs-something-to-move-toward",
+    "summary": "He retired. His wife had plans. He rearranged the kitchen cupboards. Suz tells the story of what happened next.",
+    "tags": [
+      "video",
+      "Suz",
+      "Retirement and reinvention"
+    ],
+    "content": "Hi, everyone. So glad that you're here. Welcome to One Minute with the Accidental Blogger. I am Suz, and I'm here to share with you just random thoughts that run through my head. I call them rattling in my brain. I have a good one for you today. What retirement really means. I know a man who retired and woke up the next morning asking his wife what they were going to do. She said, I don't know what you're going to do. I have plans. He didn't. Retirement isn't about leaving work. It's about having something meaningful to move toward. You're not lost. You're between identities. And as for that guy that didn't have anything to do that day while his wife was gone, he rearranged all the kitchen cupboards. And when she came home, she was not thrilled and said, you better get a life. And he did. And after that day, he started volunteering with his church community and did wonders, wonders for people who needed help and are still working at it. So again, I say to you, be too much, be extra. Yeah. Love you guys. See you next time. Bye.",
+    "updatedAt": "2026-11-20T02:02:44Z"
+  },
+  {
+    "id": "video:plant-based-living",
+    "type": "video",
+    "title": "Whole-Food, Plant-Based Living with Suz",
+    "path": "/video-series/plant-based-living",
+    "summary": "Watch Suzanne Meinhardt explore what goes on your plate, why she starts by adding plants and how a Dr. Seuss book got her thinking about aging.",
+    "tags": [
+      "video",
+      "Suz",
+      "Plant-based living"
+    ],
+    "content": "Hi everyone. I'm Suz, the accidental blogger. Today I want to talk to talk to you about something that's really important to me. Health, aging, and the choices we make before illness forces us to make them. Please sit back and relax. At the end, I will share with you free downloadable resources for all of you who are interested in learning more, and specifically how to begin a whole food plant-based lifestyle, which is so important for me to create awareness to you that you know that such a thing exists, and that you do have control, and that you can be the CEO of your own health. But, give me a chance here to explain and begin with the story. In 1986, at the age of 82, and in 1986, that was 40 years ago, Dr. Seuss published an unusual book called You Are Only Old Once. And this book amazing. It's an amazing amazing book. For sure, this wasn't The Cat in the Hat. It wasn't Green Eggs and Ham. Nope, none of that. This book was written when Dr. Seuss was in his early 80s, and by many accounts, his own health was on the decline. So, it made sense that instead of writing about mischievous cats or whimsical creatures, he wrote about something entirely different. His life in that moment, dealing with many illnesses, including oral cancer. He wrote about doctors, tests, waiting rooms, specialists, one after the other, procedures, pills, and bills. The art in this book is fabulous, and he wrote it from his own experiences of waiting in waiting rooms, and I love I love this picture of him where he actually did sit in a waiting room in his robe next to a fish tank, and this is Norval, the fish that helps him through his days when he goes to the doctor. Yep, the whole bewildering bewildering experience of being an older adult trying to navigate the medical system. Could we say medical monopoly? Here's a picture of him of him visualizing himself undergoing a stress test. I mean, the art is just incredible. So, the subtitle of the book says it all, \"A book for obsolete children.\" Classic Seuss right here. Funny, sharp, and just a bit edgy and uncomfortable. As I read the sub, I found myself laughing out loud. But not much has changed, I thought, really? Here we are, 40 years after the publication of You're Only Old Once, and Dr. Seuss's medical experiences were the same as folks experience today. Have we made any progress in our medical system? I don't think so. You know this. People are bounced from specialist to specialist, still waiting, still testing, still collecting prescriptions, still searching for answers. And here is a picture of Dr. Seuss where he where this is a picture of him with the pill the pill drill, and you can see he's so puzzled by all all pills and prescriptions that he's been offered here. Um he just did a wonderful job in this book, honestly. I love it so much. Um and we shouldn't forget about Oh my gosh, we did the pill drill, but what about the bill drill? And here he is facing all the bills at the end. I mean, we can laugh at this, but oh my gosh, I mean, this was 40 years ago and nothing has changed. So, one of my favorite lines from Dr. Seuss is, \"You have brains in your head. You have feet in your shoes. You can steer yourself in any direction you choose.\" That is not from this book, but that is from another book, Oh, the Places You Can Go, which is one of my very favorites of Dr. Seuss. So, Dr. Seuss was not talking about nutrition, but I think that a quote applies perfectly to us today. While we cannot control everything, we can control far more than we are often led to believe. And that brings me to the reason this book inspired me. As I turned the pages, I realized something. Most of the book is about what happens after after humans get sick. But how about this? What if we spent more time thinking about staying well? Or how about this one? What if we focused less on managing disease and more on preventing it? What a concept, right? What if we use those same brains in our heads and those feet in our shoes to walk a different direction? Rebellious aging asks us a different question. What if we focused on staying well long before you enter the waiting room and have to sit by Normal, the fish, for comfort. What is What is rebellious aging, you ask? For sure, I'll tell you what it's not. It's not about becoming invisible. It's not about fighting what comes naturally. Not about denying reality. Nope. It is about questioning outdated assumptions. You know, like the idea that decline is inevitable. It's not. That we must fade into the background, become invisible, or that more pills are the answer. Rebellious aging is about choosing curiosity over fear, and participation over resignation. Don't accept it all. One of the most powerful tools I have found in this approach is something so surprisingly simple. Can you guess it? I bet you can. It's how we eat. How we feed ourselves. A whole food plant-based lifestyle focuses on foods that come from the ground. You know, plants. Dirt, soil, um sun, water, time. You know, the real stuff from the ground, not the factory. Fruits, veggies, beans, whole grains, nuts, and seeds prepared as close to their natural form as possible. This is not about perfection. It's certainly not about judgement. It's certainly not about deprivation. >> [clears throat] >> It's about nourishment. Yay! I encourage you to stop and think as you reach for your next bite. switch out the word eat for the word nourish and watch your choices improve, your energy soar, your ailments heal, and your weight stabilize without counting one calorie. Just damn do it. When we support our bodies consistently over time, we reduce the need for what Dr. Seuss so humorously illustrated, endless tests, medications, and confusion. After all is said and done, the medical monopoly only has to offer us drugs, injections, tests, and surgeries. They use a reductionist philosophy to treat us. They treat the symptoms, not the cause. That's truth and that's reality. Remember this, there is no money to be had in well people. It seems like to me, I don't know what you think, but it seems to me that physicians have become legal drug dealers. Good at prescribing for symptoms, rather than the root cause, or even searching for the root cause. Drugs are prescribed easily, mostly without any offer of an alternative plan. We all know that. And the scariest part is that once you are on the drugs, and perhaps even the drugs prescribed to mitigate the effects of the first drug, or the second drug, or the third drug to mitigate the first and second drug, or the fourth and fifth, guess what? They've got you. Now, for sure, your fate is sealed. You are in their web, back for repeat visits and for more prescriptions. You can read all about it in Dr. Seuss's book. Probably referrals to different doctors because of the reductionist way of medicine today or a new procedure or wait a minute, a ride through a fancy diagnostic machine. Right, these are great at the moment but not always. Remember, those are million-dollar machines and somebody has to pay for them. Hmm. So, I say to you, you have absolutely nothing to lose and everything to gain by adopting more plants in your life and watching yourself soar as you are. Oh, as for me, aha, my arthritis disappeared, my cholesterol fell, my heart flutters disappeared, my eyesight improved, gone was the brain fog, my memory is great, my energy escalated, and my weight stabilized, and all with ever counting calories or even thinking about what I was eating because I was only eating nutrition because I began eating truckloads of fruits and veggies and beans and grains and nuts and seeds. I eliminated all animals and their byproducts. So inflammatory. Think about it. There is so much deliciousness in the veggies and the fruits and the nuts and the beans. So, I say to you, how about less time sitting in the waiting room with Norb the goldfish comforting you and more time dancing through your days? How to begin? Starting does not require a complete overhaul but a side note here, the results are dose reactive. So, So more veggies and plants that you put on your plate, the more result the better the results are that you're going to that you're going to see and feel and more consistent results. So here I would like to read a quote from Dr. Dean Ornish to this point about being dose reactive. Dr. Ornish serves as the founder and president of a nonprofit prevent nonprofit preventative medicine research institute and as a clinical professor of medicine at the University of California, San Francisco. And the reason I think this is important is because it's a very it's not easy to begin a whole food plant-based diet um because we're so there's so much tied up in food you know emotional things aside from this aside from just um you know the actual nourishment or or getting a full belly. So let me read what he has to say because before you begin you need to think about this. >> [clears throat] >> When people make only moderate changes in diet and lifestyle they have really have the worst of both worlds. They have the sense of deprivation because they are not able to do everything that they want to do that they want but they're not making big enough changes to make them feel much better or to have much effect on their weight, cholesterol or their health. On the other hand, when people make comprehensive changes in their diet and lifestyle they begin to feel so much better so quickly that the choices become clear and for many people definitely worth making. Yeah, but it can begin. Actually, you can begin with just one curious choice. I mean you don't have to clean out your fridge and your and your pantry and all of that but just start adding to your plate. You can do one meal at a time, one meal vegetarian, vegan, one swap, one day a week. The key here is to make a plan and to work your plan. Add before you subtract. Keep adding to your plate, adding more veggies and more fruits and grains and blah blah blah to your plate and that will automatically you'll eat less of the bad stuff, the animal products and the ultra-processed foods and all of that. Be intentional and remember, whenever you put something in your mouth, be intentional. When you reach for the chocolate chip cookie or the Doritos or the cheese or the M&M's or the steak, think nourish, think inflammation, think nourish rather than eat. This is not about being perfect and I'm definitely not being judgy here at all. It's about being present and aware because all I'm trying to do is make you aware that there is a way that is better than drugs and the faster you get on it, the less chance you're going to be sitting in that waiting room in a robe, in a gown looking for Norval the goldfish for support. Oh my gosh. Section seven, the reward. Oh the things that can happen when plants fill your plate. There are so many. Oh the things that can happen. Please I ask forgiveness of Dr. Seuss as I take a stab at my own rhyme explaining the explaining the rewards of plant strong living. Bear with me here. Oh the things that can happen, yes truly it's true, when plants fill your plate and you start feeding you. Not perfect, not rigid, no rule book, no fight, just small kind choices bite after bite. You might wake up one morning and this, well, I'll be damned. I don't feel tired. What's happening to me? Your energy rises, no crash, no regret. You move through your day with a lot more pep. Your heart might whisper, \"Thank you, how nice.\" As pressure softens and blood flows just right. No magic, no miracle, just bodies that know what to do when we finally let them just do what they do. Your weight, oh, your weight, it may stop the debate. No counting, no punishing, no wrestling fate. Your body remembers its natural place and it settles in gently at its own loving pace. Your thinking gets clearer, that fog, it retreats. You walk in a room and you actually recall why you are there. Your joints start to notice, your mornings feel kind, less stiffness, less ache, more ease in your spine. Inflammation quiets, the noise settles down, and movement feels friendly, not something to frown. Your doctor might notice, your numbers will change. Sometimes fewer meds with guidance arranged. No promise is made, just hope rooted deep in what bodies can do when they're nourished, not beat. Food becomes different, no guilt, no disguise, not an enemy lurking or a test to survive. Food becomes fuel and joy and a friend, something working with you, not against you. And then, here's the sneaky part, confidence grows. You realize one day, \"Hey, I chose this.\" And that feeling, it flows into how you stand, how you speak, how you age, how you show up center stage. And here's the best part, you're never too late. Your next chapter might start on your very next plate. Not all at once, not overnight, just one small green step and then another bite. Oh, the things that can happen when plants fill your plate. By Seuss, asking permission and forgiveness from Dr. Seuss. Now, remember, progress tastes much better than perfection. So, as Dr. Seuss says, you're off to great places, today is your day. Your mountain is waiting, so get on your way. And sometimes getting on your way begins with something simple and powerful as what you choose to put on your plate. And when you think things are bad, when you are feel sour and blue, when you start to get mad, you should do what I do. Just tell yourself, Ducky, you're really quite lucky. Dr. Seuss reminded us to notice our luck, and today I feel really lucky to be here with you. So, we can laugh at the way aging is often presented to us, and then we have the option to choose a different way. Treat your body right long before it starts sending reminders. My final favorite quote, well, not my favorite favorite, but one of my tops, and I keep it close to my heart, is from Michael Pollan. Eat food, not too much, mostly plants. So, people, if anything I share today sparked your curiosity, I'd love to help you take the next step. And I'm going to And Sue is going to help me to um share some free downloads um with you. And one of them is from the Esselstyn Foundation, and it's quite a significant booklet. Um and it's in it's entitled um Plant-Based Jumpstart, where you can get a where you'll get a lot of ideas from. And that is going to be a free download for you. And along with that, we have from the T. Colin Campbell Center for Nutrition Studies another booklet with a lot of the same information just in different ways. And it's a really excellent um Living of Living a Whole Food Plant-Based Life by the T. Colin Campbell Center for Nutrition Studies. We're also going to have um to download a paper um that I'm going to share books I'm I'm going to share the things that really helped me to um start thinking about nutrition when I ate and and what was going to what was going to nourish my body. And so, on this document, there'll be a list of books that I recommend that you read um documentaries that I meant that you read. And one book, if you're really interested, it's like a starter book for um for a whole food plant-based by written by a dear friend of mine, and it really is fabulous because she writes it about how she changed her family over to a whole food plant-based way of life. And the book is called For Fork's Sake by my friend Rachael J. Brown. And I really recommend recommend it as easy. And then all the other stuff, you know, like The China Study, the Colin Colin Campbell's books, The China Study Whole, and all the others. And Dr. Caldwell Esselstyn with Prevent and Reverse Heart Disease. And Dr. Greger. All these guys are so good. And here's the thing, you can always get in touch with me. You can reach me at suz@rebelwithsuz.com. Always happy to uh I'll always respond back to you. And um check out my website, which is rebelwithsuz.com. And all of this will be on the documents that Enzo is going to have for you, and you're going to be able to download at the end of this video, which is ending right now. And I just want to say to you, I love I love love love you guys. And let's remember one of Dr. Seuss's favorite quotes. Why fit in when you were born to stand out? So, I say to you, be too much, be extra. I love you. See you soon. >> Hey guys, I'm Enzo, the tech support for Rebellious Aging. And thank you so much for watching the video. We worked really hard on it, and I want to go and show you the website here. You can go to rebelwithsuz.com and kind of get all of the latest and greatest from Suz, all the latest documentation, or guides, and updates, and blog posts, and videos that she that uh Suz has shared over time. And so, you can kind of go up to the free guides section up here at the top in the top nav bar, the very top of the website. And if you click that, you can kind of see these you know, those guides that Suz has just mentioned. Um so, you have a few different uh three free guides there you can access super easily. And then on top of that, you can also go down to the talk page, or watch the talk, where you can rewatch, you know, uh this video if you'd like to. Of course, you can watch it on YouTube, too. Join our uh Facebook group, and then you have kind of all the other key materials and everything like that, too, and little rabbit holes you can jump down to to learn more. So, thanks again so much for watching, and best of luck with your journey.",
+    "updatedAt": "2026-07-05T15:27:46Z"
+  },
+  {
     "id": "video:episode-1",
     "type": "video",
     "title": "Introduction to Rebellious Aging (Episode 1)",
     "path": "/video-series",
-    "summary": "Challenge ageist stereotypes and embrace bold living after 50. Discover what it means to live rebelliously and unapologetically, breaking free from society's expectations about aging.",
+    "summary": "Meet Suz and hear what got her asking who gets to decide how a woman should act at her age.",
     "tags": [
       "video",
       "series"
     ],
-    "content": "Challenge ageist stereotypes and embrace bold living after 50. Discover what it means to live rebelliously and unapologetically, breaking free from society's expectations about aging. 12:34",
+    "content": "Meet Suz and hear what got her asking who gets to decide how a woman should act at her age. 12:34",
     "updatedAt": "2024-01-15"
   },
   {
@@ -2866,12 +2978,12 @@
     "type": "video",
     "title": "The Three Pillars of Rebellious Aging (Episode 2)",
     "path": "/video-series",
-    "summary": "Explore the foundation of rebellious living through our three core pillars: Confidence (A Rebel's Superpower), Style (Dazzle), and Health (Nourish to Flourish). Learn how to thrive boldly in every aspect of life.",
+    "summary": "In this early conversation, Suz introduces three of her favorite subjects, confidence, style and health. She’s since added a fourth, gratitude.",
     "tags": [
       "video",
       "series"
     ],
-    "content": "Explore the foundation of rebellious living through our three core pillars: Confidence (A Rebel's Superpower), Style (Dazzle), and Health (Nourish to Flourish). Learn how to thrive boldly in every aspect of life. 7:36",
+    "content": "In this early conversation, Suz introduces three of her favorite subjects, confidence, style and health. She’s since added a fourth, gratitude. 7:36",
     "updatedAt": "2024-01-22"
   },
   {
@@ -2946,7 +3058,7 @@
   {
     "id": "pillar:gratitude",
     "type": "pillar",
-    "title": "Gratitude & Purpose After 55",
+    "title": "Gratitude & Purpose with Suz",
     "path": "/pillars/gratitude",
     "summary": "Discover how gratitude becomes a rebellious daily practice that fuels joy, resilience, and purpose in every season of life.",
     "tags": [

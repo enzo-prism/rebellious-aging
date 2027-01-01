@@ -140,7 +140,7 @@ test('hat waitlist submit fires a generate_lead without PII', async ({ page }) =
     .fill('A neighbor asked about the green hat.');
   await page.getByRole('button', { name: 'Request the next batch' }).click();
 
-  await expect(page.getByRole('status')).toContainText('Suz has your request');
+  await expect(page.getByRole('main').getByRole('status')).toContainText('Suz has your request');
   await expect.poll(async () => (await getLeadEvents(page)).length).toBe(1);
 
   const [lead] = await getLeadEvents(page);

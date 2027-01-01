@@ -1,7 +1,7 @@
 export const communityEventsInfo = {
   title: 'Community Events',
   description:
-    'Suz hosts live Zoom gatherings for the Rebellious Aging community. The next one is open — sign up below and tell us when works best, and we will schedule it for the time that suits the most people. Free for members of our private Facebook group, where the meeting link is shared.',
+    'If we sat down together over a cup of tea, what would you want to talk about? Suz is gathering ideas and possible times for a free Zoom conversation with members of the private Facebook group. There’s no date yet.',
 };
 
 export interface NextEvent {

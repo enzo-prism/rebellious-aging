@@ -3,6 +3,7 @@ import { expect, test } from '@playwright/test';
 const routeMatrix = [
   '/',
   '/our-story',
+  '/retirement',
   '/welcome-letter',
   '/starter-kit',
   '/nutrition',
@@ -25,6 +26,7 @@ const routeMatrix = [
 ];
 
 const dynamicChecks = [
+  { path: '/video-series/give-it-a-tuesday', found: true },
   { path: '/blog/a-little-rebellion-on-purpose', found: true },
   { path: '/blog/5-classy-ways-to-rebel-against-aging', found: true },
   { path: '/blog/just-because-we-can-create-it-should-we-eat-it', found: true },

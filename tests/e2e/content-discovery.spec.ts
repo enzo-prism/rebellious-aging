@@ -4,7 +4,7 @@ test('blog search combines with year filters and resets cleanly', async ({ page 
   await page.goto('/blog', { waitUntil: 'networkidle' });
   const search = page.getByRole('searchbox', { name: 'Search articles' });
   await search.fill('What is on Your Plate');
-  await expect(page.getByRole('status')).toHaveText('1 article');
+  await expect(page.getByRole('main').getByRole('status')).toHaveText('1 article');
   await page.getByRole('radio', { name: '2026', exact: true }).click();
   await expect(page.getByText('No articles match your search.', { exact: false })).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters', exact: true }).click();

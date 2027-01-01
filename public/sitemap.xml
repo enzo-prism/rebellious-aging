@@ -21,6 +21,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.rebelwithsuz.com/retirement</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.rebelwithsuz.com/events</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -97,6 +102,41 @@
   </url>
   <url>
     <loc>https://www.rebelwithsuz.com/the-talk</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/leave-room-to-be-surprised</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/gabe-shows-off-his-tricks</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/give-it-a-tuesday</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/a-beginner-at-84</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/two-pairs-of-pink-flats</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/confidence-wearing-high-heels</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.rebelwithsuz.com/video-series/retirement-needs-something-to-move-toward</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

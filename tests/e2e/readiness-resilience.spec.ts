@@ -28,11 +28,11 @@ test.describe('Resilience readiness', () => {
     }
   });
 
-  test('Facebook group page shows the editable monthly highlights without private details', async ({ page }) => {
+  test('Facebook group page shows the conversation starters without private details', async ({ page }) => {
     await page.goto('/facebook-group');
 
-    await expect(page.getByRole('heading', { name: "What We're Spotlighting" })).toBeVisible();
-    await expect(page.getByText('August 2026')).toBeVisible();
+    await expect(page.getByRole('heading', { name: "What’s been on your mind?" })).toBeVisible();
+    await expect(page.getByText('August 2026')).toHaveCount(0);
     await expect(page.getByText(/Member names, stories, and conversations stay inside the group/)).toBeVisible();
   });
 });

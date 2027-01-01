@@ -14,7 +14,8 @@
     "allowJs": true,
     "strictNullChecks": false,
     "types": [
-      "node"
+      "node",
+      "youtube"
     ],
     "lib": [
       "dom",

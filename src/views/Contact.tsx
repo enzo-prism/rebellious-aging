@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Mail, MessageCircle } from 'lucide-react';
 import Seo from '@/components/seo/Seo';
 import PageShareButton from '@/components/share/PageShareButton';
@@ -46,7 +46,7 @@ const Contact = () => {
             {/* Typeform Embed */}
             <Card className="shadow-lg">
               <CardHeader>
-                <CardTitle className="text-2xl text-center">Get in Touch</CardTitle>
+                <h2 className="text-2xl font-semibold text-center">Get in Touch</h2>
               </CardHeader>
               <CardContent>
                 {showForm ? (

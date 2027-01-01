@@ -9,6 +9,8 @@ export const siteMetadata = {
   twitterHandle: '@rebelliousaging',
   socialProfiles: [
     FACEBOOK_GROUP_URL,
+    'https://www.youtube.com/@RebelliousAging-Suz',
+    'https://www.tiktok.com/@rebelwithsuz',
     'https://www.instagram.com/rebelliousaging',
   ],
 };

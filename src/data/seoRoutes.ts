@@ -1,4 +1,5 @@
 import { siteMetadata } from '../lib/siteMetadata';
+import { suzVideos, videoImage, videoPath } from './suzVideos';
 import { plantBasedTalk } from './plantBasedTalk';
 
 export interface SeoRouteConfig {
@@ -37,10 +38,16 @@ export const seoRoutes: SeoRouteConfig[] = [
       "Explore Suz's talks, community presentations, and future speaking appearances as Rebellious Aging keeps growing.",
   },
   {
+    path: '/retirement',
+    title: 'Life After Retirement | Finding Purpose with Suz',
+    description: 'What do you miss about work? What are you happy to leave behind? Explore Suz’s stories about identity, friendship and trying something new after retirement.',
+    image: '/videos/vVUSrHxsnKA.webp',
+  },
+  {
     path: '/events',
     title: 'Community Events',
     description:
-      'Live Zoom gatherings Suz hosts for the Rebellious Aging community — free for members of our private Facebook group, where every meeting link is shared.',
+      'Tell Suz when you could join a free Zoom conversation and what you’d like to discuss. Look for dates in the private Facebook group.',
   },
   {
     path: '/dr-seuss',
@@ -102,7 +109,7 @@ export const seoRoutes: SeoRouteConfig[] = [
     path: '/video-series',
     title: 'Aging Boldly: Videos with Suz',
     description:
-      'Stream short, rebellious conversations with Suz covering confidence, style, whole-food living, and community.',
+      'Watch Suz try line dancing at 84, talk about retirement and personal style, and spend time with Gabe. Read along with the transcripts.',
   },
   {
     path: '/wall-of-love',
@@ -112,7 +119,7 @@ export const seoRoutes: SeoRouteConfig[] = [
   },
   {
     path: '/blog',
-    title: 'Life After 55 with Suz | Retirement, Style & Plant-Based Living',
+    title: 'Stories by Suz | Retirement, Style & Plant-Based Living',
     description:
       'Read Suz’s stories about finding purpose after retirement, dressing like yourself, eating more plants and making room for joy.',
   },
@@ -139,6 +146,12 @@ export const seoRoutes: SeoRouteConfig[] = [
     ogType: 'article',
     image: plantBasedTalk.image,
   },
+  ...suzVideos.map(video => ({
+    path: videoPath(video),
+    title: video.title,
+    image: videoImage(video),
+    description: video.description,
+  })),
   {
     path: plantBasedTalk.path,
     title: plantBasedTalk.title,
@@ -167,26 +180,26 @@ export const seoRoutes: SeoRouteConfig[] = [
   },
   {
     path: '/pillars/confidence',
-    title: 'Confidence & Reinvention After 55',
+    title: 'Confidence & Reinvention with Suz',
     description:
-      'Ditch limiting beliefs and rebuild unshakable confidence with practical checklists, community inspiration, and personalized support.',
+      'Find small ways to build confidence with Suz, from taking a first dance class to challenging the voice that tells you it’s too late.',
   },
   {
     path: '/pillars/style',
-    title: 'Personal Style After 55',
+    title: 'Personal Style at Any Age',
     image: '/style/suz-pink-hat-denim-jacket.webp',
     description:
       'Express signature style with playful guidance, curated resources, and the Rebellious Aging style checklist.',
   },
   {
     path: '/pillars/health',
-    title: 'Healthy Aging & Plant-Based Living After 55',
+    title: 'Healthy Aging & Plant-Based Living',
     description:
       'Fuel longevity with Whole-Food, Plant-Based foundations, nutrition tools, and a daily health checklist.',
   },
   {
     path: '/pillars/gratitude',
-    title: 'Gratitude & Purpose After 55',
+    title: 'Gratitude & Purpose with Suz',
     description:
       'Discover how gratitude becomes a rebellious daily practice that fuels joy, resilience, and purpose in every season of life.',
   },

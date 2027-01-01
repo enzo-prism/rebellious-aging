@@ -79,7 +79,7 @@ const Header = () => {
   }, [isMobileMenuOpen]);
 
   return (
-    <header 
+    <header data-section="header"
       className={`fixed w-full top-0 left-0 z-50 transition-all duration-300 ${
         isScrolled ? 'bg-white/95 shadow-sm backdrop-blur-sm py-3' : 'bg-white/95 border-b border-border/60 py-4'
       }`}
@@ -261,6 +261,11 @@ const Header = () => {
               </DropdownMenuItem>
               <DropdownMenuSeparator />
               <DropdownMenuItem asChild className="focus:bg-accent focus:text-accent-foreground">
+                <Link href="/retirement" className="w-full flex items-center gap-2 px-3 py-2">
+                  Life after retirement
+                </Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem asChild className="focus:bg-accent focus:text-accent-foreground">
                 <Link href="/video-series" className="w-full flex items-center gap-2 px-3 py-2">
                   🎥 Video Series
                 </Link>
@@ -400,6 +405,7 @@ const Header = () => {
                     { to: '/nutrition?tab=dr-campbell', label: 'Nutrition: Dr. T. Colin Campbell', icon: '👨‍🔬' },
                     { to: '/nutrition?tab=foods', label: 'Nutrition: Why & How', icon: '🍎' },
                     { to: '/recipes-for-a-better-summer', label: 'Better Summer Recipes', icon: '☀️' },
+                    { to: '/retirement', label: 'Life after retirement', icon: '🌱' },
                     { to: '/video-series', label: 'Video Series', icon: '🎥' },
                     { to: '/contact', label: 'Contact', icon: '📧' },
                   ]}

@@ -1,3 +1,4 @@
+import RecipeImage from '@/components/recipes/RecipeImage';
 import PageBreadcrumbs from '@/components/seo/PageBreadcrumbs';
 import React from 'react';
 import Link from 'next/link';
@@ -154,7 +155,7 @@ const RecipeDetail = ({ slug }: RecipeDetailProps) => {
               </div>
             )}
           </div>
-          {recipe.image && <img src={recipe.image} alt={recipe.imageAlt ?? recipe.title} className="w-full rounded-2xl object-cover print:hidden" loading="eager" />}
+          <RecipeImage recipe={recipe} size="detail" />
         </div>
 
         <div id="recipe-instructions" className="space-y-6">

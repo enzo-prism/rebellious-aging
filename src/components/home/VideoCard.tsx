@@ -1,5 +1,6 @@
 'use client';
 
+import VideoPlayer from "@/components/common/VideoPlayer";
 import React from "react";
 import { ExternalLink, Play } from "lucide-react";
 import type { VideoSeriesContent } from "@/data/videoSeries";
@@ -9,27 +10,15 @@ interface VideoCardProps {
 }
 
 export const VideoCard = ({ video }: VideoCardProps) => {
-  const embedUrl = `https://www.youtube.com/embed/${video.youtubeId}`;
   const watchUrl = `https://www.youtube.com/watch?v=${video.youtubeId}`;
   const [isPlayerVisible, setIsPlayerVisible] = React.useState(false);
-  const playerRef = React.useRef<HTMLIFrameElement>(null);
-  React.useEffect(() => { if (isPlayerVisible) playerRef.current?.focus(); }, [isPlayerVisible]);
   const thumbUrl = `https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`;
 
   return (
     <div className="group">
       <div className="relative aspect-video bg-muted rounded-xl overflow-hidden mb-6">
         {isPlayerVisible ? (
-          <iframe
-            ref={playerRef}
-            tabIndex={0}
-            src={`${embedUrl}?autoplay=1`}
-            title={video.title}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-            className="h-full w-full border-0"
-            loading="lazy"
-          />
+          <VideoPlayer autoplay title={video.title} youtubeId={video.youtubeId} />
         ) : (
           <button
             type="button"

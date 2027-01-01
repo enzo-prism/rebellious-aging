@@ -27,22 +27,24 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
       title: 'Finding your feet after retirement',
       description: 'What do you miss about work? What are you delighted to leave behind? Start with those two lists.',
       links: [
+        { to: '/retirement', label: 'Explore life after retirement' },
         { to: '/blog/retirement-freedom-or-identity-crisis', label: 'Who am I after retirement?' },
         { to: '/blog/retirement-fade-or-focus', label: 'Retirement, fade or focus?' },
-        { to: '/pillars/gratitude', label: 'Visit Gratitude Pillar' },
+        { to: '/video-series/retirement-needs-something-to-move-toward', label: 'Watch Suz on life after work' },
+        { to: '/video-series/confidence-wearing-high-heels', label: 'Watch Confidence Wearing High Heels' },
         { to: '/blog/limiting-beliefs-not-boss', label: 'Read “Shhh… That Voice Is Not the Boss”' }
       ]
     },
     style: {
       badge: 'Looking for inspiration?',
-      title: 'Style Fuel',
-      description: 'Watch Suz riff on style and read how rebels remix their closets.',
+      title: 'What in my closet still feels like me?',
+      description: 'Take out the one thing you’d buy again in a heartbeat. Is it the color? The way it fits? Or the memory that goes with it?',
       links: [
         { to: '/blog/what-even-is-my-style-anymore', label: 'Try the five-step closet exercise' },
         { to: '/blog/fashion-vs-style-at-this-stage-of-life', label: 'Fashion vs. style' },
         { to: '/blog/thrifting-as-a-quiet-act-of-rebellion', label: 'Go thrifting with Suz' },
         { to: '/blog/unapologetic-style-2026-stop-asking-permission', label: 'Read Unapologetic Style' },
-        { to: '/video-series', label: 'Watch the Video Series' },
+        { to: '/video-series/two-pairs-of-pink-flats', label: 'Watch Two Pairs of Pink Flats' },
         { to: '/blog/the-new-classic-timeless-style', label: 'Read “The New Classic”' },
         { to: '/live-loud-hat', label: 'Request a Rebellious Aging hat' }
       ]
@@ -74,7 +76,6 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
       />
       <PillarHero content={content} />
 
-      <GallerySection content={content} />
 
       {pillarId === 'health' && (
         <div className="container mx-auto px-4 py-12">
@@ -120,6 +121,7 @@ const PillarPage = ({ pillarId }: PillarPageProps) => {
         </div>
       )}
 
+      <GallerySection content={content} />
       <ChecklistCTA content={content} />
       
       <ConnectCTA />

@@ -73,8 +73,6 @@ const eventPicks = [
     date: 'September 4-8, 2026',
     description:
       'A Center for Nutrition Studies gathering around Dr. T. Colin Campbell, his research, and the future of plant-based nutrition.',
-    href: 'https://retreats.nutritionstudies.org/coming-home-cornell-2026/',
-    buttonLabel: 'Learn more',
     imageSrc:
       'https://mcusercontent.com/51aa734ea43ee2d8487939510/images/a0c15703-9fa1-f130-9e79-75371ebae6aa.jpg',
   },
@@ -83,8 +81,6 @@ const eventPicks = [
     date: 'July 18-19, 2026',
     description:
       'A Center for Nutrition Studies class for building gluten-free skills inside a whole-food, plant-based kitchen.',
-    href: 'https://nutritionstudies.org/classes/whole-food-plant-based-gluten-free-cook-along/',
-    buttonLabel: 'Register',
     imageSrc:
       'https://mcusercontent.com/51aa734ea43ee2d8487939510/images/874487aa-41e3-37ae-50f0-9cabdf2be9d5.jpg',
   },
@@ -93,17 +89,15 @@ const eventPicks = [
     date: 'October 28 - November 1, 2026',
     description:
       'A Center for Nutrition Studies retreat with plant-based comfort food, hands-on cooking, and time in nature.',
-    href: 'https://nutritionstudies.org/cooking-retreats/',
-    buttonLabel: 'Learn more',
     imageSrc:
       'https://mcusercontent.com/51aa734ea43ee2d8487939510/images/4fdad645-b8c0-be1c-b1ed-32dbfa7c9e03.jpg',
   },
 ];
 
 const takeaways = [
-  'The source is the Center for Nutrition Studies newsletter, not a Rebellious Aging recipe rewrite.',
-  'The page keeps visitors moving to the original CNS recipe, video, and event pages.',
-  'Suz is framing the resources for the Rebellious Aging health pillar.',
+  'Set out the fillings and let everyone roll their own summer rolls.',
+  'Try a plant-based burger the next time you have friends over.',
+  'Save a little room for the berries.',
 ];
 
 const SourceLogo = ({ className = '' }: { className?: string }) => (
@@ -158,7 +152,7 @@ const RecipesForBetterSummer = () => {
                 <p className="text-lg font-semibold text-gray-950">{sourceName}</p>
                 <p className="leading-relaxed text-gray-700">
                   This page is a Rebellious Aging guide to a Center for Nutrition Studies newsletter. The recipe,
-                  video, and event buttons take you back to their original pages.
+                  and video buttons take you back to their original pages.
                 </p>
               </div>
             </div>
@@ -200,8 +194,8 @@ const RecipesForBetterSummer = () => {
               </div>
 
               <p className="rounded-lg border border-coral/15 bg-coral/5 p-4 text-sm leading-relaxed text-gray-700">
-                Suz&apos;s note: these resources fit the Health pillar because they bring plant-based science into
-                everyday meals, gatherings, and learning.
+                Having friends over? Set out a few bowls of fillings and let everyone roll their own.
+                The first one might look a little funny. It’ll still taste good.
               </p>
             </div>
 
@@ -253,8 +247,7 @@ const RecipesForBetterSummer = () => {
             <p className="text-xs font-semibold uppercase tracking-[0.32em] text-teal">CNS recipe links</p>
             <h2 className="text-3xl font-bold text-gray-950 sm:text-4xl">Original recipes and video from the Center</h2>
             <p className="text-lg leading-relaxed text-gray-700">
-              These are source links from NutritionStudies.org and the Center&apos;s YouTube channel. Rebellious Aging is
-              pointing readers to the originals.
+              You’ll find the full recipes and video at the Center for Nutrition Studies.
             </p>
           </div>
 
@@ -293,10 +286,10 @@ const RecipesForBetterSummer = () => {
           <div className="grid gap-6 lg:grid-cols-[0.75fr_1.25fr] lg:items-end">
             <div className="space-y-3">
               <p className="text-xs font-semibold uppercase tracking-[0.32em] text-coral">CNS events</p>
-              <h2 className="text-3xl font-bold text-gray-950 sm:text-4xl">Events from the Center for Nutrition Studies</h2>
+              <h2 className="text-3xl font-bold text-gray-950 sm:text-4xl">Past events from 2026</h2>
             </div>
             <p className="text-lg leading-relaxed text-gray-700">
-              Each event comes from the original newsletter and links back to the Center for details or registration.
+              These gatherings have ended. The recipes and cooking video above are still here whenever you’re hungry.
             </p>
           </div>
 
@@ -314,12 +307,6 @@ const RecipesForBetterSummer = () => {
                   <p className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">
                     Source: Center for Nutrition Studies
                   </p>
-                  <Button asChild variant="outline" className="mt-6 border-teal text-teal hover:bg-teal hover:text-white">
-                    <a href={event.href} target="_blank" rel="noopener noreferrer">
-                      {event.buttonLabel} at source
-                      <ExternalLink className="h-4 w-4" />
-                    </a>
-                  </Button>
                 </div>
               </article>
             ))}

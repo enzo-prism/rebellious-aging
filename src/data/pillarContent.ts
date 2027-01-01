@@ -14,7 +14,7 @@ export interface PillarContent {
 export const pillarContent: Record<string, PillarContent> = {
   confidence: {
     title: "Confidence - A Rebel's Superpower",
-    description: "Rebels don't shrink back, they rise up. Confidence in your 50's, 60's, 70's, 80's, and beyond is about knowing your worth, owning your story, and most importantly embracing the power of your wisdom. At Rebellious Aging we are here to help you silence the inner critic, shake off limiting, and outdated beliefs and reignite your self-assurance. This is your time to show up boldly, speak your truth, and radiate the kind of confidence that does NOT ask permission.",
+    description: "“I think confidence is evidence wearing high heels.” That’s how Suz puts it. Think of something you do without a second thought today that used to make you nervous. There’s your evidence. And if you’d rather wear your tennis shoes, Suz wore hers to line dancing.",
     checklistTitle: "7-Day Confidence Boosting Checklist",
     checklistUrl: "https://drive.google.com/file/d/1DnpdOVC4Nih7w79CftOvbqgPgVJKw_LL/view?usp=sharing",
     galleryImages: [
@@ -39,8 +39,8 @@ export const pillarContent: Record<string, PillarContent> = {
     ],
   },
   style: {
-    title: "Personal Style After 55",
-    description: "Dazzle is Suz’s word for personal style. Style is not superficial—it is soulful, it is how you tell the world who you are without saying a word. Whether it is bright red lips, a daring scarf, or the perfect pair of vintage shoes and matching purse, style at Rebellious Aging is about expressing your true self—-bold, bright and unapologetically you. The time is now, so sparkle and shine with personality, play, panache and let your style dreams emerge.",
+    title: "Personal Style at Any Age",
+    description: "Suz bought two pairs of pink flats, thirty years apart. The second pair replaced the first because she’d worn them out. That’s personal style. What’s the one thing you hope never wears out?",
     checklistTitle: "The Rebellious Style Essentials Checklist",
     checklistUrl: "https://drive.google.com/file/d/1oa-nYeacG8s1A0qABH86tO3A7f1gWK37/view?usp=sharing",
     galleryImages: [

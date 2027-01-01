@@ -12,7 +12,7 @@ export const BlogPostFacebookCta: React.FC<BlogPostFacebookCtaProps> = ({ cta })
   }
 
   return (
-    <aside className="my-12 overflow-hidden rounded-2xl border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-6 shadow-sm">
+    <section data-section="story" className="my-12 overflow-hidden rounded-2xl border border-[#0866ff]/20 bg-gradient-to-br from-[#0866ff]/10 via-white to-teal/10 p-6 shadow-sm">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
         <FacebookLogoMark size="lg" />
         <div className="min-w-0">
@@ -24,7 +24,7 @@ export const BlogPostFacebookCta: React.FC<BlogPostFacebookCtaProps> = ({ cta })
           </FacebookGroupButton>
         </div>
       </div>
-    </aside>
+    </section>
   );
 };
 

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T21:59:10.327Z",
-  "totalRoutes": 189,
-  "validRoutes": 189,
+  "generatedAt": "2027-01-01T19:15:22.188Z",
+  "totalRoutes": 197,
+  "validRoutes": 197,
   "failedRoutes": 0,
   "records": [
     {
@@ -105,6 +105,31 @@
       }
     },
     {
+      "path": "/retirement",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Life After Retirement | Finding Purpose with Suz",
+        "description": "What do you miss about work? What are you happy to leave behind? Explore Suz’s stories about identity, friendship and trying something new after retirement.",
+        "canonical": "/retirement",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/vVUSrHxsnKA.webp"
+      }
+    },
+    {
       "path": "/events",
       "source": "seo-routes",
       "hasMeta": true,
@@ -122,7 +147,7 @@
       "issues": [],
       "metadata": {
         "title": "Community Events",
-        "description": "Live Zoom gatherings Suz hosts for the Rebellious Aging community — free for members of our private Facebook group, where every meeting link is shared.",
+        "description": "Tell Suz when you could join a free Zoom conversation and what you’d like to discuss. Look for dates in the private Facebook group.",
         "canonical": "/events",
         "ogType": "website",
         "noindex": false,
@@ -372,7 +397,7 @@
       "issues": [],
       "metadata": {
         "title": "Aging Boldly: Videos with Suz",
-        "description": "Stream short, rebellious conversations with Suz covering confidence, style, whole-food living, and community.",
+        "description": "Watch Suz try line dancing at 84, talk about retirement and personal style, and spend time with Gabe. Read along with the transcripts.",
         "canonical": "/video-series",
         "ogType": "website",
         "noindex": false,
@@ -421,7 +446,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Life After 55 with Suz | Retirement, Style & Plant-Based Living",
+        "title": "Stories by Suz | Retirement, Style & Plant-Based Living",
         "description": "Read Suz’s stories about finding purpose after retirement, dressing like yourself, eating more plants and making room for joy.",
         "canonical": "/blog",
         "ogType": "website",
@@ -502,6 +527,181 @@
         "ogType": "article",
         "noindex": false,
         "image": "https://i.ytimg.com/vi/vGDZRW8FTWw/maxresdefault.jpg"
+      }
+    },
+    {
+      "path": "/video-series/leave-room-to-be-surprised",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Leave a Little Room to Be Surprised",
+        "description": "Suz wrote a blog. Then she wrote another. By the time she looked up, she was 126 stories in and having a wonderful time.",
+        "canonical": "/video-series/leave-room-to-be-surprised",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/HlGHfEnm1Qw.webp"
+      }
+    },
+    {
+      "path": "/video-series/gabe-shows-off-his-tricks",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Gabe Shows Off His Tricks",
+        "description": "Shake, spin, crawl. Gabe knows so many tricks that Suz has a little trouble remembering them all.",
+        "canonical": "/video-series/gabe-shows-off-his-tricks",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/zUrzZ3VAwNA.webp"
+      }
+    },
+    {
+      "path": "/video-series/give-it-a-tuesday",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Give It a Tuesday",
+        "description": "The line dancing boots are still in the box. Suz is on lesson eleven or twelve. An illustrated story about going once, in the shoes you already own.",
+        "canonical": "/video-series/give-it-a-tuesday",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/tcvkSPqW9Gs.webp"
+      }
+    },
+    {
+      "path": "/video-series/a-beginner-at-84",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "A Beginner at 84",
+        "description": "“Which button do I press?” Suz remembers making her first videos and the pleasure of being brand new at something.",
+        "canonical": "/video-series/a-beginner-at-84",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/kzbhxzxsmMM.webp"
+      }
+    },
+    {
+      "path": "/video-series/two-pairs-of-pink-flats",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Two Pairs of Pink Flats",
+        "description": "A book on Suz’s shelf reminds her of a favorite pair of shoes and the second pair she bought thirty years later.",
+        "canonical": "/video-series/two-pairs-of-pink-flats",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/SxQGivX_X8c.webp"
+      }
+    },
+    {
+      "path": "/video-series/confidence-wearing-high-heels",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Confidence Wearing High Heels",
+        "description": "Does confidence come first? Suz has a theory, and a pair of high heels has something to do with it.",
+        "canonical": "/video-series/confidence-wearing-high-heels",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/T-QDbWemjzE.webp"
+      }
+    },
+    {
+      "path": "/video-series/retirement-needs-something-to-move-toward",
+      "source": "seo-routes",
+      "hasMeta": true,
+      "hasTitle": true,
+      "hasDescription": true,
+      "computedKeys": [
+        "path",
+        "title",
+        "description",
+        "canonical",
+        "image",
+        "ogType",
+        "noindex"
+      ],
+      "issues": [],
+      "metadata": {
+        "title": "Retirement Needs Something to Move Toward",
+        "description": "He retired. His wife had plans. He rearranged the kitchen cupboards. Suz tells the story of what happened next.",
+        "canonical": "/video-series/retirement-needs-something-to-move-toward",
+        "ogType": "website",
+        "noindex": false,
+        "image": "/videos/vVUSrHxsnKA.webp"
       }
     },
     {
@@ -621,8 +821,8 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Confidence & Reinvention After 55",
-        "description": "Ditch limiting beliefs and rebuild unshakable confidence with practical checklists, community inspiration, and personalized support.",
+        "title": "Confidence & Reinvention with Suz",
+        "description": "Find small ways to build confidence with Suz, from taking a first dance class to challenging the voice that tells you it’s too late.",
         "canonical": "/pillars/confidence",
         "ogType": "website",
         "noindex": false,
@@ -646,7 +846,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Personal Style After 55",
+        "title": "Personal Style at Any Age",
         "description": "Express signature style with playful guidance, curated resources, and the Rebellious Aging style checklist.",
         "canonical": "/pillars/style",
         "ogType": "website",
@@ -671,7 +871,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Healthy Aging & Plant-Based Living After 55",
+        "title": "Healthy Aging & Plant-Based Living",
         "description": "Fuel longevity with Whole-Food, Plant-Based foundations, nutrition tools, and a daily health checklist.",
         "canonical": "/pillars/health",
         "ogType": "website",
@@ -696,7 +896,7 @@
       ],
       "issues": [],
       "metadata": {
-        "title": "Gratitude & Purpose After 55",
+        "title": "Gratitude & Purpose with Suz",
         "description": "Discover how gratitude becomes a rebellious daily practice that fuels joy, resilience, and purpose in every season of life.",
         "canonical": "/pillars/gratitude",
         "ogType": "website",
@@ -3991,7 +4191,7 @@
         "description": "Shake up three parts balsamic vinegar, two parts Dijon mustard and one part maple syrup. That’s it. Three ingredients, two minutes and no oil.",
         "canonical": "/recipes/3-2-1-salad-dressing",
         "ogType": "website",
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/recipes/3-2-1-salad-dressing.webp"
       }
     },
     {
@@ -4037,7 +4237,7 @@
         "description": "Blend toasted sesame seeds, walnuts, tamari and ginger into a creamy, oil-free lo mein sauce in 10 minutes. Suz serves it with brown rice noodles.",
         "canonical": "/recipes/lo-mein-noodle-sauce",
         "ogType": "website",
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/recipes/lo-mein-noodle-sauce.webp"
       }
     },
     {
@@ -4152,7 +4352,7 @@
         "description": "Toss ribbons of kale and Napa cabbage with edamame, blueberries and Jane’s 3-2-1 dressing. Ann Esselstyn’s Super Salad serves four to six.",
         "canonical": "/recipes/super-salad",
         "ogType": "website",
-        "image": "/lovable-uploads/a1a9d206-a3d9-4f72-aa2b-aea608628d3c.png"
+        "image": "/recipes/super-salad.webp"
       }
     },
     {

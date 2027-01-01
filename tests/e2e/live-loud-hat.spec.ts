@@ -44,8 +44,8 @@ test.describe('Live Loud hat waitlist', () => {
     await page.getByLabel(/Size note/).fill('I like a looser fit');
     await page.getByRole('button', { name: 'Request the next batch' }).click();
 
-    await expect(page.getByRole('status')).toContainText('Suz has your request');
-    await expect(page.getByRole('status')).toContainText('You asked for: The R');
+    await expect(page.getByRole('main').getByRole('status')).toContainText('Suz has your request');
+    await expect(page.getByRole('main').getByRole('status')).toContainText('You asked for: The R');
     expect(postedBody).toMatchObject({
       name: 'Playwright Neighbor',
       email: 'playwright@example.com',

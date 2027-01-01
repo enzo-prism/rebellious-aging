@@ -14,6 +14,9 @@ import { nutritionGuideSections } from '../src/data/nutritionGuideSections';
 import { pillarContent } from '../src/data/pillarContent';
 import { seoRoutes } from '../src/data/seoRoutes';
 import { getSpeakingEventPath, speakingEvents } from '../src/data/speakingEvents';
+import { suzVideos } from '../src/data/suzVideos';
+import { plantBasedTalk } from '../src/data/plantBasedTalk';
+import { readCaptions } from '../src/lib/captions';
 import { videoSeriesData } from '../src/data/videoSeries';
 import type { SearchDocument } from '../src/data/searchRecords';
 
@@ -25,6 +28,7 @@ const outputPath = join(projectRoot, 'public', 'search-index.json');
 const STATIC_PATHS = new Set([
   '/',
   '/our-story',
+  '/retirement',
   '/welcome-letter',
   '/events',
   '/speaking-events',
@@ -34,7 +38,6 @@ const STATIC_PATHS = new Set([
   '/starter-kit',
   '/nutrition',
   '/video-series',
-  '/video-series/plant-based-living',
   '/recipes',
   '/recipes-for-a-better-summer',
   '/blog',
@@ -122,8 +125,20 @@ const buildBlogDocs = (): SearchDocument[] =>
     };
   });
 
-const buildVideoDocs = (): SearchDocument[] =>
-  videoSeriesData.map<SearchDocument>((video) => ({
+const buildVideoDocs = (): SearchDocument[] => [
+  ...[...suzVideos, {
+    ...plantBasedTalk, slug: 'plant-based-living', topic: 'Plant-based living', published: plantBasedTalk.uploadDate,
+  }].map<SearchDocument>(video => ({
+    id: 'video:' + video.slug,
+    type: 'video',
+    title: video.title,
+    path: '/video-series/' + video.slug,
+    summary: video.description,
+    tags: ['video', 'Suz', video.topic],
+    content: readCaptions(video.slug).map(cue => cue.text).join(' '),
+    updatedAt: video.published,
+  })),
+  ...videoSeriesData.map<SearchDocument>((video) => ({
     id: `video:${video.id}`,
     type: 'video',
     title: `${video.title} (Episode ${video.episodeNumber})`,
@@ -132,7 +147,8 @@ const buildVideoDocs = (): SearchDocument[] =>
     tags: ['video', 'series'],
     content: `${video.description} ${video.duration}`,
     updatedAt: video.publishedDate,
-  }));
+  })),
+];
 
 const buildSpeakingEventDocs = (): SearchDocument[] =>
   speakingEvents.map<SearchDocument>((event) => ({
